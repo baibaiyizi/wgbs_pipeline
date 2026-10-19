@@ -1,0 +1,41 @@
+feature,label,dimension,adjusted_p,precision,intersection,query_size,status
+Natural Killer CL0000623,Natural Killer,2,1.53353585056092e-13,0.238095238095238,10,42,reported
+Natural Killer CL0000623,Natural Killer,33,,,,,not in author significant-results table
+Natural Killer CL0000623,Natural Killer,44,,,,,not in author significant-results table
+Natural Killer CL0000623,Natural Killer,49,0.0104438267058371,0.0975609756097561,4,41,reported
+CD56-dim Natural Killer 2 CL0000939,CD56-dim Natural Killer 2,2,2.6154965143827e-06,0.142857142857143,6,42,reported
+CD56-dim Natural Killer 2 CL0000939,CD56-dim Natural Killer 2,33,,,,,not in author significant-results table
+CD56-dim Natural Killer 2 CL0000939,CD56-dim Natural Killer 2,44,,,,,not in author significant-results table
+CD56-dim Natural Killer 2 CL0000939,CD56-dim Natural Killer 2,49,,,,,not in author significant-results table
+CD56-dim Natural Killer CL0000939,CD56-dim Natural Killer,2,2.6154965143827e-06,0.142857142857143,6,42,reported
+CD56-dim Natural Killer CL0000939,CD56-dim Natural Killer,33,,,,,not in author significant-results table
+CD56-dim Natural Killer CL0000939,CD56-dim Natural Killer,44,,,,,not in author significant-results table
+CD56-dim Natural Killer CL0000939,CD56-dim Natural Killer,49,,,,,not in author significant-results table
+B Cell CL0000785,B Cell,2,,,,,not in author significant-results table
+B Cell CL0000785,B Cell,33,6.61663796025342e-08,0.148936170212766,7,47,reported
+B Cell CL0000785,B Cell,44,4.51215405131877e-08,0.152173913043478,7,46,reported
+B Cell CL0000785,B Cell,49,,,,,not in author significant-results table
+B CL0000236,B,2,,,,,not in author significant-results table
+B CL0000236,B,33,4.63587129402032e-06,0.127659574468085,6,47,reported
+B CL0000236,B,44,3.24200376736081e-06,0.130434782608696,6,46,reported
+B CL0000236,B,49,,,,,not in author significant-results table
+Dendritic Cell CL0000451,Dendritic Cell,2,,,,,not in author significant-results table
+Dendritic Cell CL0000451,Dendritic Cell,33,4.63587129402032e-06,0.127659574468085,6,47,reported
+Dendritic Cell CL0000451,Dendritic Cell,44,3.24200376736081e-06,0.130434782608696,6,46,reported
+Dendritic Cell CL0000451,Dendritic Cell,49,,,,,not in author significant-results table
+"Memory B Cell, Kappa Light Chain CL0000787","Memory B Cell, Kappa Light Chain",2,,,,,not in author significant-results table
+"Memory B Cell, Kappa Light Chain CL0000787","Memory B Cell, Kappa Light Chain",33,0.0001111752772987,0.106382978723404,5,47,reported
+"Memory B Cell, Kappa Light Chain CL0000787","Memory B Cell, Kappa Light Chain",44,1.32387443125224e-06,0.130434782608696,6,46,reported
+"Memory B Cell, Kappa Light Chain CL0000787","Memory B Cell, Kappa Light Chain",49,,,,,not in author significant-results table
+CD8+ Effector Memory T 3 CL0001050,CD8+ Effector Memory T 3,2,0.0050594249384772,0.0952380952380952,4,42,reported
+CD8+ Effector Memory T 3 CL0001050,CD8+ Effector Memory T 3,33,,,,,not in author significant-results table
+CD8+ Effector Memory T 3 CL0001050,CD8+ Effector Memory T 3,44,,,,,not in author significant-results table
+CD8+ Effector Memory T 3 CL0001050,CD8+ Effector Memory T 3,49,2.11475763193496e-10,0.195121951219512,8,41,reported
+CD8+ Effector Memory T CL0001050,CD8+ Effector Memory T,2,0.0050594249384772,0.0952380952380952,4,42,reported
+CD8+ Effector Memory T CL0001050,CD8+ Effector Memory T,33,,,,,not in author significant-results table
+CD8+ Effector Memory T CL0001050,CD8+ Effector Memory T,44,,,,,not in author significant-results table
+CD8+ Effector Memory T CL0001050,CD8+ Effector Memory T,49,2.72918111438902e-08,0.170731707317073,7,41,reported
+CD4+ Cytotoxic T CL0000934,CD4+ Cytotoxic T,2,0.0006750624568477,0.119047619047619,5,42,reported
+CD4+ Cytotoxic T CL0000934,CD4+ Cytotoxic T,33,,,,,not in author significant-results table
+CD4+ Cytotoxic T CL0000934,CD4+ Cytotoxic T,44,,,,,not in author significant-results table
+CD4+ Cytotoxic T CL0000934,CD4+ Cytotoxic T,49,1.73890005845529e-05,0.146341463414634,6,41,reported

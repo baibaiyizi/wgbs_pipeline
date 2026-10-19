@@ -1,0 +1,47 @@
+{
+  "receipt_schema": "table-figure-v1",
+  "status": "COMPLETED",
+  "statistics_recomputed": false,
+  "data_kind": "synthetic_fixture",
+  "visual_review": "NOT_CHECKED",
+  "scientific_validation": "NOT_CHECKED",
+  "input_sha256": {
+    "input.tsv": "f4ae4c07b6d5783c93de208bed2e1e3a3116a4d9badc0d0cb17618be9aa4ba84",
+    "source.tsv": "6e767e5cd917c105a21c729573a789a98ff9cb26d5ef76a3ad9b158d009e1c7b"
+  },
+  "script_sha256": "61103212bce80413430d8b5795d1e84f0fa5fc0ff74f5066a9e43d94bcdb26d7",
+  "font_sha256": "36efda825bcd7d1de846204c3adad51ced9d9b5cb7df571fb33edc21207e324a",
+  "font_path": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+  "dpi": 300,
+  "input_rows": 9,
+  "plotted_rows": 9,
+  "display_transformation": "count / within-sample total; fraction stored in source.tsv",
+  "parameters": {
+    "kind": "composition",
+    "input": "/home/h1028/workspace/templates/figures/examples/table_composition.tsv",
+    "outdir": "/home/h1028/workspace/templates/figures/previews/table_composition",
+    "title": "Synthetic example: composition",
+    "value_label": null,
+    "x_label": null,
+    "interval_label": null,
+    "scope": "descriptive",
+    "data_kind": "synthetic_fixture",
+    "p_column": null,
+    "p_cutoff": null,
+    "effect_cutoff": null,
+    "top": 20,
+    "width_mm": 160,
+    "height_mm": 110,
+    "font": "Liberation Sans"
+  },
+  "versions": {
+    "python": "3.13.2",
+    "matplotlib": "3.10.6",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3"
+  },
+  "outputs": {
+    "figure.pdf": "08133415e2b17226d4f4d63f2938989fb3c9461fad97ce3018b9cf52946e4777",
+    "figure.png": "d9668d9381f3037bf3bb87857c7fa665755ea107d7e7ceda733c4cc1e52c87bd"
+  }
+}

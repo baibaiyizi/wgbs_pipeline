@@ -1,7 +1,31 @@
-# 多时期RNA：真实扰动参照与同坐标剪接事件
+# 多时期 RNA：扰动参照、剪接事件与阶段转换
 
 
-本模板包含两个独立入口，均复制到项目本地运行。一个把公开真实干预的基因响应投影到本项目各时期的完整差异排序；另一个把同坐标剪接事件跨期对齐。它们回答不同问题，不合成“机制总分”。
+本模板包含三个独立入口，均复制到项目本地运行。真实干预签名投影到本项目各时期的完整差异排序，同坐标剪接事件跨期对齐，描述性阶段转换比较固定阶段顺序的表达响应。三个入口分别回答对应问题。
+
+## 描述性阶段转换
+
+科学问题是“处理如何改变正常阶段转换”。输入为长表 `feature_id/sample_id/stage/condition/tpm`、独立样本表及固定程序成员表。配置文件中的相对路径以本模块根目录为基准，启动目录不影响输入。
+
+```bash
+# 首次显式下载和解析公开作者表；核对固定 SHA256。
+bash examples/public_stage/run_example.sh
+# 自己的数据：修改配置中的三个表、来源元数据、阶段顺序和输出目录。
+python3 scripts/stage_response.py run --config config/stage_response_public.json
+# 只从冻结结果表重画，不重算统计，也不联网。
+python3 scripts/stage_response.py render --config config/stage_response_public.json
+python3 -m unittest discover -s tests -v
+```
+
+先计算每文库 `log2(TPM+1)`，再按阶段×条件平均；后期减前期给出转换，DKO 减 Ctrl 给出阶段效应。转换差仅为描述性量，`interaction_status=not_reported`，不由 TPM 重建标准误、区间或交互 P 值。重复基因×样本、缺少观测、负值、组别冲突直接报错；rep 标签不用于配对。
+
+公开示例来自 [Maeda 等的作者补表](https://www.nature.com/articles/s41594-026-01811-w)：只读取 Supplementary Table 5 的 A:M 和 Table 1 的 A:B，忽略右侧独立排序的显著基因列表。源表有 24,412 个表达行，其中 27 个 Gene 值已经被 Excel 保存成日期；无法确认其身份，全部排除出主效应表、图和程序匹配。完整原行与排除原因保留，不能猜测恢复 March/Sept 基因名。主分析包含 24,385 个唯一命名基因，12 个文库；Table 1 的 `minor` 明确规范为 `Minor`。
+
+四面板依次展示两段转换平面、两个胚胎阶段的 DKO−Ctrl 效应，以及六个展示基因×12 文库的原尺度热图。每程序按对照两段转换绝对幅度最大值选前两名，平分按标识排序；可用成员不足时少展示，不补造。英文图注、Results 的每个数字均有行级来源。实际输出见 [公开示例结果](examples/public_stage/result/README.md)。
+
+绘图仅调用中心 `figures/scripts/stage_effect.py` 与现有主题，在同一原生画布生成 183 mm PDF、300 dpi PNG 和 `figure-set-v1` 回执。复制到项目时同时冻结整套 `figures` 模块，并把配置 `figure_scripts` 指向项目本地副本；不依赖中心实时更新。依赖为 Python、pandas、numpy、openpyxl、matplotlib 和公开下载所用 curl。
+
+运行先在受管理的同级候选目录完成全部产物，成功后替换目标，普通失败保留原结果并清理候选。独立 `render` 核对当前配置、实际分析输入（含来源元数据）、分析入口源码和冻结结果表的 SHA256，改变后报告 `STALE_OUTPUTS`。本入口源码包含分析与成图调度，修改它需重新 `run`；中心独立图型函数及主题可更新后只 `render`，新依赖签名进入回执，新媒体的视觉状态重新置为未审阅。
 
 ## 真实扰动签名
 

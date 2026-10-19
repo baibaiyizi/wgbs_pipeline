@@ -1,0 +1,145 @@
+model,workload,method_source,measurement,baseline_measurement,speedup,status,measurement_scope
+resnet,BS1,PyTorch-Inductor,3.428807259,1.851392,0.539952193329161,reported,reported model benchmark
+resnet,BS128,PyTorch-Inductor,12.08203793,16.895967,1.39843684466897,reported,reported model benchmark
+resnet,BS1,ONNXRuntime,3.1441,1.851392,0.588846410737572,reported,reported model benchmark
+resnet,BS128,ONNXRuntime,42.8913,16.895967,0.393925271558568,reported,reported model benchmark
+resnet,BS1,TensorRT,1.33123,1.851392,1.39073788901993,reported,reported model benchmark
+resnet,BS128,TensorRT,11.9807,16.895967,1.41026542689492,reported,reported model benchmark
+resnet,BS1,AMOS,2.84198,1.851392,0.651444415513128,reported,reported model benchmark
+resnet,BS128,AMOS,96.20838,16.895967,0.175618454442326,reported,reported model benchmark
+resnet,BS1,TensorIR,1.597476,1.851392,1.15894824084994,reported,reported model benchmark
+resnet,BS128,TensorIR,17.47901487,16.895967,0.966642978775611,reported,reported model benchmark
+resnet,BS1,Welder,1.851392,1.851392,1,reported,reported model benchmark
+resnet,BS128,Welder,16.895967,16.895967,1,reported,reported model benchmark
+resnet,BS1,Bitter,1.1293,1.851392,1.6394155671655,reported,reported model benchmark
+resnet,BS128,Bitter,7.9936,16.895967,2.11368682445957,reported,reported model benchmark
+resnet,BS1,Bitter_W$_{FP8}$A$_{FP8}$,1.1293,1.851392,1.6394155671655,reported,reported model benchmark
+resnet,BS128,Bitter_W$_{FP8}$A$_{FP8}$,7.9936,16.895967,2.11368682445957,reported,reported model benchmark
+resnet,BS1,Bitter-W$_{MXFP8}$A$_{MXFP8}$,2.090630394,1.851392,0.885566384815507,reported,reported model benchmark
+resnet,BS128,Bitter-W$_{MXFP8}$A$_{MXFP8}$,9.535129626,16.895967,1.77197035202634,reported,reported model benchmark
+resnet,BS1,Bitter_W$_{INT1}$A$_{INT4}$,1.1293,1.851392,1.6394155671655,reported,reported model benchmark
+resnet,BS128,Bitter_W$_{INT1}$A$_{INT4}$,7.316121701,16.895967,2.30941579302742,reported,reported model benchmark
+shufflenet,BS1,PyTorch-Inductor,4.203529358,0.369664,0.0879413389361655,reported,reported model benchmark
+shufflenet,BS128,PyTorch-Inductor,3.97033453,4.110336,1.03526188257995,reported,reported model benchmark
+shufflenet,BS1,ONNXRuntime,2.0505,0.369664,0.18027993172397,reported,reported model benchmark
+shufflenet,BS128,ONNXRuntime,7.4594,4.110336,0.551027696597582,reported,reported model benchmark
+shufflenet,BS1,TensorRT,1.143,0.369664,0.323415573053368,reported,reported model benchmark
+shufflenet,BS128,TensorRT,5.12898,4.110336,0.801394429301733,reported,reported model benchmark
+shufflenet,BS1,AMOS,0.69928,0.369664,0.528635167600961,reported,reported model benchmark
+shufflenet,BS128,AMOS,21.73223,4.110336,0.189135491387676,reported,reported model benchmark
+shufflenet,BS1,TensorIR,0.5235584,0.369664,0.706060680145711,reported,reported model benchmark
+shufflenet,BS128,TensorIR,5.187819268,4.110336,0.792305164783547,reported,reported model benchmark
+shufflenet,BS1,Welder,0.369664,0.369664,1,reported,reported model benchmark
+shufflenet,BS128,Welder,4.110336,4.110336,1,reported,reported model benchmark
+shufflenet,BS1,Bitter,0.3212,0.369664,1.15088418430884,reported,reported model benchmark
+shufflenet,BS128,Bitter,3.3497,4.110336,1.22707585753948,reported,reported model benchmark
+shufflenet,BS1,Bitter_W$_{FP8}$A$_{FP8}$,0.3212,0.369664,1.15088418430884,reported,reported model benchmark
+shufflenet,BS128,Bitter_W$_{FP8}$A$_{FP8}$,3.3531816,4.110336,1.22580178777075,reported,reported model benchmark
+conformer,BS1,PyTorch-Inductor,7.941379547,1.953792,0.246026775126002,reported,reported model benchmark
+conformer,BS128,PyTorch-Inductor,70.78004599,84.503944,1.19389501402611,reported,reported model benchmark
+conformer,BS1,ONNXRuntime,5.8839,1.953792,0.332057308927752,reported,reported model benchmark
+conformer,BS128,ONNXRuntime,220.7129,84.503944,0.382868169463588,reported,reported model benchmark
+conformer,BS1,TensorRT,2.04296,1.953792,0.956353526256021,reported,reported model benchmark
+conformer,BS128,TensorRT,60.245,84.503944,1.40267149141008,reported,reported model benchmark
+conformer,BS1,AMOS,0,1.953792,,unsupported,reported model benchmark
+conformer,BS128,AMOS,0,84.503944,,unsupported,reported model benchmark
+conformer,BS1,TensorIR,0,1.953792,,unsupported,reported model benchmark
+conformer,BS128,TensorIR,0,84.503944,,unsupported,reported model benchmark
+conformer,BS1,Welder,1.953792,1.953792,1,reported,reported model benchmark
+conformer,BS128,Welder,84.503944,84.503944,1,reported,reported model benchmark
+conformer,BS1,Bitter,2.06128,1.953792,0.947853760770007,reported,reported model benchmark
+conformer,BS128,Bitter,60.2678,84.503944,1.4021408446965,reported,reported model benchmark
+conformer,BS1,Bitter-W$_{INT4}$A$_{INT8}$,1.844756129,1.953792,1.05910584563777,reported,reported model benchmark
+conformer,BS128,Bitter-W$_{INT4}$A$_{INT8}$,56.28604248,84.503944,1.50133035254747,reported,reported model benchmark
+conformer,BS1,Bitter-W$_{INT4}$A$_{INT4}$,1.707495592,1.953792,1.14424424235937,reported,reported model benchmark
+conformer,BS128,Bitter-W$_{INT4}$A$_{INT4}$,53.98872026,84.503944,1.56521480029614,reported,reported model benchmark
+vit,BS1,PyTorch-Inductor,3.427624702,1.190912,0.347445272904326,reported,reported model benchmark
+vit,BS128,PyTorch-Inductor,4.535059929,5.554176,1.22471942751696,reported,reported model benchmark
+vit,BS1,ONNXRuntime,2.605,1.190912,0.457163915547025,reported,reported model benchmark
+vit,BS128,ONNXRuntime,12.0053,5.554176,0.46264366571431,reported,reported model benchmark
+vit,BS1,TensorRT,0.667603,1.190912,1.78386256502742,reported,reported model benchmark
+vit,BS128,TensorRT,3.07507,5.554176,1.80619498092726,reported,reported model benchmark
+vit,BS1,AMOS,0,1.190912,,unsupported,reported model benchmark
+vit,BS128,AMOS,0,5.554176,,unsupported,reported model benchmark
+vit,BS1,TensorIR,1.2807664,1.190912,0.92984325635026,reported,reported model benchmark
+vit,BS128,TensorIR,6.145351825,5.554176,0.903801142418726,reported,reported model benchmark
+vit,BS1,Welder,1.190912,1.190912,1,reported,reported model benchmark
+vit,BS128,Welder,5.554176,5.554176,1,reported,reported model benchmark
+vit,BS1,Bitter,1.210912,1.190912,0.983483523162707,reported,reported model benchmark
+vit,BS128,Bitter,4.2378,5.554176,1.31062721223276,reported,reported model benchmark
+vit,BS1,Bitter-W$_{FP8}$A$_{FP8}$,1.210912,1.190912,0.983483523162707,reported,reported model benchmark
+vit,BS128,Bitter-W$_{FP8}$A$_{FP8}$,4.080552524,5.554176,1.36113331891522,reported,reported model benchmark
+vit,BS1,Bitter-W$_{INT4}$A$_{INT4}$,1.210912,1.190912,0.983483523162707,reported,reported model benchmark
+vit,BS128,Bitter-W$_{INT4}$A$_{INT4}$,3.49672571,5.554176,1.58839338873966,reported,reported model benchmark
+llama2,BS1 SEQ1,PyTorch-Inductor,1.488471031,1.206272,0.810410128835084,reported,single decoder proxy
+llama2,BS32 SEQ1,PyTorch-Inductor,1.450066566,1.313792,0.906021854999448,reported,single decoder proxy
+llama2,BS1 SEQ4096,PyTorch-Inductor,37.87029266,35.486721,0.937059592293101,reported,single decoder proxy
+llama2,BS1 SEQ1,ONNXRuntime,1.4079,1.206272,0.856788124156545,reported,single decoder proxy
+llama2,BS32 SEQ1,ONNXRuntime,1.5685,1.313792,0.837610455849538,reported,single decoder proxy
+llama2,BS1 SEQ4096,ONNXRuntime,57.3798,35.486721,0.618453201300806,reported,single decoder proxy
+llama2,BS1 SEQ1,TensorRT,1.16595,1.206272,1.03458295810283,reported,single decoder proxy
+llama2,BS32 SEQ1,TensorRT,1.25757,1.313792,1.0447068552844,reported,single decoder proxy
+llama2,BS1 SEQ4096,TensorRT,50.5559,35.486721,0.70193035827668,reported,single decoder proxy
+llama2,BS1 SEQ1,Welder,1.206272,1.206272,1,reported,single decoder proxy
+llama2,BS32 SEQ1,Welder,1.313792,1.313792,1,reported,single decoder proxy
+llama2,BS1 SEQ4096,Welder,35.486721,35.486721,1,reported,single decoder proxy
+llama2,BS1 SEQ1,vLLM,1.151266098,1.206272,1.04777861703351,reported,single decoder proxy
+llama2,BS32 SEQ1,vLLM,1.255710125,1.313792,1.04625420616084,reported,single decoder proxy
+llama2,BS1 SEQ4096,vLLM,30.373981,35.486721,1.1683263053335,reported,single decoder proxy
+llama2,BS1 SEQ1,vLLM-W$_{INT4}$A$_{FP16}$,0.634393692,1.206272,1.90145648547842,reported,single decoder proxy
+llama2,BS32 SEQ1,vLLM-W$_{INT4}$A$_{FP16}$,1.188759804,1.313792,1.1051786875526,reported,single decoder proxy
+llama2,BS1 SEQ4096,vLLM-W$_{INT4}$A$_{FP16}$,126.0491967,35.486721,0.281530719187836,reported,single decoder proxy
+llama2,BS1 SEQ1,Bitter,1.0305,1.206272,1.17056962639495,reported,single decoder proxy
+llama2,BS32 SEQ1,Bitter,1.3976,1.313792,0.940034344590727,reported,single decoder proxy
+llama2,BS1 SEQ4096,Bitter,33.7857,35.486721,1.05034736589741,reported,single decoder proxy
+llama2,BS1 SEQ1,Bitter-W$_{INT4}$A$_{FP16}$,0.3437,1.206272,3.50966540587722,reported,single decoder proxy
+llama2,BS32 SEQ1,Bitter-W$_{INT4}$A$_{FP16}$,1.233927747,1.313792,1.06472360573313,reported,single decoder proxy
+llama2,BS1 SEQ4096,Bitter-W$_{INT4}$A$_{FP16}$,29.94758645,35.486721,1.18496096702978,reported,single decoder proxy
+llama2,BS1 SEQ1,Bitter-W$_{NF4}$A$_{FP16}$,0.5152,1.206272,2.34136645962733,reported,single decoder proxy
+llama2,BS32 SEQ1,Bitter-W$_{NF4}$A$_{FP16}$,1.3209758,1.313792,0.994561747459719,reported,single decoder proxy
+llama2,BS1 SEQ4096,Bitter-W$_{NF4}$A$_{FP16}$,32.03680507,35.486721,1.10768601683164,reported,single decoder proxy
+llama2,BS1 SEQ1,Bitter-W$_{FP8}$A$_{FP8}$,0.584,1.206272,2.06553424657534,reported,single decoder proxy
+llama2,BS32 SEQ1,Bitter-W$_{FP8}$A$_{FP8}$,1.163299968,1.313792,1.12936648855818,reported,single decoder proxy
+llama2,BS1 SEQ4096,Bitter-W$_{FP8}$A$_{FP8}$,29.25529448,35.486721,1.2130016679292,reported,single decoder proxy
+llama2,BS1 SEQ1,Bitter-W$_{MXFP8}$A$_{MXFP8}$,0.8467,1.206272,1.42467461910948,reported,single decoder proxy
+llama2,BS32 SEQ1,Bitter-W$_{MXFP8}$A$_{MXFP8}$,1.40422857,1.313792,0.93559697336168,reported,single decoder proxy
+llama2,BS1 SEQ4096,Bitter-W$_{MXFP8}$A$_{MXFP8}$,36.6284164,35.486721,0.968830336874733,reported,single decoder proxy
+llama2,BS1 SEQ1,Bitter-W$_{INT1}$A$_{INT8}$,0.1571,1.206272,7.67837046467218,reported,single decoder proxy
+llama2,BS32 SEQ1,Bitter-W$_{INT1}$A$_{INT8}$,0.717229423,1.313792,1.83175976594033,reported,single decoder proxy
+llama2,BS1 SEQ4096,Bitter-W$_{INT1}$A$_{INT8}$,24.44975112,35.486721,1.45141440605388,reported,single decoder proxy
+bloom,BS1 SEQ1,PyTorch-Inductor,3.263437748,3.23072,0.989974453160612,reported,single decoder proxy
+bloom,BS32 SEQ1,PyTorch-Inductor,3.431208134,3.418464,0.99628581726835,reported,single decoder proxy
+bloom,BS1 SEQ4096,PyTorch-Inductor,96.05407238,119.161346,1.24056526753582,reported,single decoder proxy
+bloom,BS1 SEQ1,ONNXRuntime,3.2469,3.23072,0.995016785241307,reported,single decoder proxy
+bloom,BS32 SEQ1,ONNXRuntime,3.9225,3.418464,0.871501338432122,reported,single decoder proxy
+bloom,BS1 SEQ4096,ONNXRuntime,166.2338,119.161346,0.716829826425191,reported,single decoder proxy
+bloom,BS1 SEQ1,TensorRT,3.09532,3.23072,1.04374345786542,reported,single decoder proxy
+bloom,BS32 SEQ1,TensorRT,3.15014,3.418464,1.08517843651393,reported,single decoder proxy
+bloom,BS1 SEQ4096,TensorRT,114.608,119.161346,1.03972973963423,reported,single decoder proxy
+bloom,BS1 SEQ1,Welder,3.23072,3.23072,1,reported,single decoder proxy
+bloom,BS32 SEQ1,Welder,3.418464,3.418464,1,reported,single decoder proxy
+bloom,BS1 SEQ4096,Welder,119.161346,119.161346,1,reported,single decoder proxy
+bloom,BS1 SEQ1,vLLM,3.150303364,3.23072,1.02552663242498,reported,single decoder proxy
+bloom,BS32 SEQ1,vLLM,3.419222832,3.418464,0.999778068866148,reported,single decoder proxy
+bloom,BS1 SEQ4096,vLLM,96.04342937,119.161346,1.24070274022536,reported,single decoder proxy
+bloom,BS1 SEQ1,vLLM-W$_{INT4}$A$_{FP16}$,1.50655508,3.23072,2.14444200739079,reported,single decoder proxy
+bloom,BS32 SEQ1,vLLM-W$_{INT4}$A$_{FP16}$,3.269190788,3.418464,1.04566059972637,reported,single decoder proxy
+bloom,BS1 SEQ4096,vLLM-W$_{INT4}$A$_{FP16}$,400.1646352,119.161346,0.297780801995268,reported,single decoder proxy
+bloom,BS1 SEQ1,Bitter,2.845,3.23072,1.13557820738137,reported,single decoder proxy
+bloom,BS32 SEQ1,Bitter,3.1374,3.418464,1.08958500669344,reported,single decoder proxy
+bloom,BS1 SEQ4096,Bitter,97.4431,119.161346,1.22288131227352,reported,single decoder proxy
+bloom,BS1 SEQ1,Bitter-W$_{INT4}$A$_{FP16}$,0.83263518,3.23072,3.88011469801216,reported,single decoder proxy
+bloom,BS32 SEQ1,Bitter-W$_{INT4}$A$_{FP16}$,2.271361856,3.418464,1.50502835599261,reported,single decoder proxy
+bloom,BS1 SEQ4096,Bitter-W$_{INT4}$A$_{FP16}$,90.92834427,119.161346,1.31049725975616,reported,single decoder proxy
+bloom,BS1 SEQ1,Bitter-W$_{NF4}$A$_{FP16}$,1.306951993,3.23072,2.4719500159942,reported,single decoder proxy
+bloom,BS32 SEQ1,Bitter-W$_{NF4}$A$_{FP16}$,2.665507017,3.418464,1.28248171105828,reported,single decoder proxy
+bloom,BS1 SEQ4096,Bitter-W$_{NF4}$A$_{FP16}$,106.2114859,119.161346,1.12192523238205,reported,single decoder proxy
+bloom,BS1 SEQ1,Bitter-W$_{FP8}$A$_{FP8}$,1.514414341,3.23072,2.13331313137638,reported,single decoder proxy
+bloom,BS32 SEQ1,Bitter-W$_{FP8}$A$_{FP8}$,2.241219281,3.418464,1.5252697623031,reported,single decoder proxy
+bloom,BS1 SEQ4096,Bitter-W$_{FP8}$A$_{FP8}$,91.7849889,119.161346,1.29826616997063,reported,single decoder proxy
+bloom,BS1 SEQ1,Bitter-W$_{MXFP8}$A$_{MXFP8}$,1.983047948,3.23072,1.62916887776634,reported,single decoder proxy
+bloom,BS32 SEQ1,Bitter-W$_{MXFP8}$A$_{MXFP8}$,3.184281855,3.418464,1.07354315844632,reported,single decoder proxy
+bloom,BS1 SEQ4096,Bitter-W$_{MXFP8}$A$_{MXFP8}$,105.1573525,119.161346,1.13317179604726,reported,single decoder proxy
+bloom,BS1 SEQ1,Bitter-W$_{INT1}$A$_{INT8}$,0.324935987,3.23072,9.94263525510949,reported,single decoder proxy
+bloom,BS32 SEQ1,Bitter-W$_{INT1}$A$_{INT8}$,1.227464451,3.418464,2.78498004338539,reported,single decoder proxy
+bloom,BS1 SEQ4096,Bitter-W$_{INT1}$A$_{INT8}$,67.368804,119.161346,1.76879117521516,reported,single decoder proxy

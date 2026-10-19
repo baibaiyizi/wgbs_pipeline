@@ -10,13 +10,13 @@
   "atomic_panel_geometry_comparison": "not_run",
   "statistics_recomputed": false,
   "input_sha256": {
-    "source.tsv": "46dc609c081455fb42b4e314b5faf4f41d74fb5ed9667a99f1739621ef5da15f"
+    "source.tsv": "25db3bd4df2dc690ab6d05d1152007bd90d2519a25c5c03b9c11c75ffea9023d"
   },
   "script_sha256": "668f365418beb28fcae46e7273267123c725a42b567bacb0195c06bd7d75b77f",
   "profile_sha256": "e22153228d724956351f4964f014e3720877d8591dbf4b5ecf61ab8a8183c227",
   "style_sha256": "87bcd37747de36c361ae62e6591e5a4382e1f2ec2c2c9c607e24baaba3f4aa3e",
   "outputs": {
-    "pdf": "af04ac84e63e9ad64ab061a5f8335dc5d829130618288c66e79e26b9b69b157d",
-    "png": "5d0a8e33405cad1bf4647563c803e1777f0fa1a5528b1dd383e02195d17013b2"
+    "pdf": "fab3ffe032e9130e13e1c5c779f031d3316daaac82a8b51fe636f11d3b05696e",
+    "png": "9e57d7bc699071f35d979ef1642240a34538bf7f7eb15394a10e934b903d5cf5"
   }
 }

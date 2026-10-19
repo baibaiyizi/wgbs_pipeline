@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "scope": "Project-local copies with current host dependencies and frozen processed inputs; no model calls or fresh environment installation",
+  "modules": [
+    {
+      "module": "figures",
+      "copied_files_verified": 120,
+      "excluded_environments_caches_runtime_results": true,
+      "snapshot_hashes_verified": true
+    },
+    {
+      "module": "scrnaseq/composition_state",
+      "copied_files_verified": 30,
+      "excluded_environments_caches_runtime_results": true,
+      "snapshot_hashes_verified": true
+    },
+    {
+      "module": "integration/multistage_rnaseq",
+      "copied_files_verified": 55,
+      "excluded_environments_caches_runtime_results": true,
+      "snapshot_hashes_verified": true
+    },
+    {
+      "module": "integration/effect_level_multiomics",
+      "copied_files_verified": 6,
+      "excluded_environments_caches_runtime_results": true,
+      "snapshot_hashes_verified": true
+    },
+    {
+      "module": "ai_research_harness",
+      "copied_files_verified": 79,
+      "excluded_environments_caches_runtime_results": true,
+      "snapshot_hashes_verified": true
+    }
+  ],
+  "runs": [
+    {
+      "module": "integration/multistage_rnaseq",
+      "working_directory": "/",
+      "commands": [
+        "run",
+        "render"
+      ],
+      "frozen_inputs_copied_explicitly": true,
+      "result_tables_byte_identical": 12,
+      "png_sha256": "26a173abefbfa4bd3719e7656345caee909ec1e1ddc2354736d1a5fbcfa6497f",
+      "png_byte_identical": true,
+      "central_runtime_paths_in_figure_receipt": false
+    },
+    {
+      "module": "integration/effect_level_multiomics",
+      "working_directory": "/",
+      "commands": [
+        "run",
+        "render"
+      ],
+      "frozen_inputs_copied_explicitly": true,
+      "result_tables_byte_identical": 7,
+      "png_sha256": "8739dbcd78abd39de0ef431a9edaf5e98ce7a893d8626a0ae63cedc14e01e65f",
+      "png_byte_identical": true,
+      "central_runtime_paths_in_figure_receipt": false
+    }
+  ],
+  "temporary_root": "/tmp/sci-template-copy-wgwi07h_",
+  "temporary_root_removed": true
+}

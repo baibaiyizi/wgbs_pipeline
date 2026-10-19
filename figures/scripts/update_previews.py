@@ -1,162 +1,192 @@
 #!/usr/bin/env python3
-"""从 recipe_catalog.tsv 和既有成图回执生成图册；不执行绘图或统计。"""
+"""从根 catalog.tsv 生成能力矩阵与可筛选图册；只核验、不重算或改写成图回执。"""
 from pathlib import Path
-import csv
-import hashlib
 import html
 import json
-import shlex
+import math
+import os
+import sys
 
 import fitz
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from find_template import SEARCH_FIELDS, check_receipt, local_path, read_catalog, sha, visual_review_status, write_navigation
 
 
-def sha(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def local_path(root, value):
-    """Catalog artifacts must remain inside this template, including symlinks."""
-    path = (root / value).resolve()
-    if not path.is_relative_to(root.resolve()):
-        raise ValueError(f'模板路径越界：{value}')
-    return path
-
-
-def read_catalog(root):
-    with (root / 'recipe_catalog.tsv').open(encoding='utf-8', newline='') as handle:
-        reader = csv.DictReader(handle, delimiter='\t')
-        required = {'family', 'variant', 'entrypoint', 'inputs', 'meaning', 'question',
-                    'prerequisites', 'limitations', 'method_ref', 'validation_state',
-                    'execution_state', 'preview', 'preview_title',
-                    'preview_distribution', 'preview_data_kind'}
-        if not required <= set(reader.fieldnames or []):
-            raise ValueError('recipe_catalog 缺少必要字段')
-        rows = list(reader)
-    if not rows:
-        raise ValueError('recipe_catalog 不能为空')
-    seen, previews = set(), set()
-    for row in rows:
-        key = (row['family'], row['variant'])
-        if key in seen or any(not row[name] for name in required - {
-                'preview', 'preview_title', 'preview_distribution', 'preview_data_kind'}):
-            raise ValueError(f'重复或不完整 recipe：{key}')
-        seen.add(key)
-        if not local_path(root, shlex.split(row['entrypoint'])[0]).is_file():
-            raise ValueError(f'入口不存在：{key}')
-        if row['preview']:
-            if row['execution_state'] != 'COMPLETED' or row['validation_state'] not in {
-                    'example_executed', 'project_validated'}:
-                raise ValueError(f'未执行条目不能附带预览：{key}')
-            preview = local_path(root, row['preview'])
-            if preview in previews or preview.name != 'figure.png' or not preview.is_relative_to(root / 'previews'):
-                raise ValueError(f'重复或无效预览路径：{key}')
-            previews.add(preview)
-            if not all(row[name] for name in ('preview_title', 'preview_distribution', 'preview_data_kind')):
-                raise ValueError(f'预览缺少说明或来源：{key}')
-        elif any(row[name] for name in ('preview_title', 'preview_distribution', 'preview_data_kind')):
-            raise ValueError(f'无图条目不能附带预览说明：{key}')
-    return rows
-
-
-def check_receipt(root, row, folder):
-    receipt = json.loads((folder / 'figure.json').read_text(encoding='utf-8'))
-    if receipt['status'] != 'COMPLETED' or receipt['statistics_recomputed'] is not False:
-        raise ValueError(f'{folder.name}：回执未完成或重算了统计')
-    checks = {
-        local_path(root, shlex.split(row['entrypoint'])[0]): receipt['script_sha256'],
-        root / 'config/figure_style.json': receipt['profile_sha256'],
-    }
-    # These are the three existing producer receipt formats, not migration fallbacks.
-    if 'output_sha256' in receipt:
-        checks.update({folder / name: receipt['output_sha256'][name]
-                       for name in ('figure.pdf', 'figure.png')})
-        checks[root / 'scripts/render_examples.R'] = receipt['runner_sha256']
-        checks[root / 'scripts/figure_style.R'] = receipt['style_sha256']
-        checks.update({local_path(root, 'examples/' + name): digest
-                       for name, digest in receipt['input_sha256'].items()})
-    else:
-        for suffix in ('pdf', 'png'):
-            output = receipt['outputs'][suffix]
-            checks[folder / f'figure.{suffix}'] = output['sha256'] if isinstance(output, dict) else output
-        inputs = receipt['input_sha256']
-        if isinstance(inputs, str):
-            checks[folder / 'source.tsv'] = inputs
-        else:
-            checks.update({local_path(folder, name): digest for name, digest in inputs.items()})
-    for path, expected in checks.items():
-        if not path.is_file() or sha(path) != expected:
-            raise ValueError(f'{folder.name}：回执 hash 不符：{path.name}')
-    if 'data_kind' in receipt and receipt['data_kind'] != row['preview_data_kind']:
-        raise ValueError(f'{folder.name}：来源分类与回执不符')
-    return receipt
+def inspect_media(png, pdf, receipt):
+    """核验该 producer 声明的物理尺寸及真实字体；不改变媒体。"""
+    schema = receipt.get('receipt_schema')
+    table = schema == 'table-figure-v1'
+    complete = schema == 'figure-set-v1'
+    parameters = receipt['parameters'] if table else receipt
+    width = float(parameters.get('width_mm', 183))
+    height = parameters.get('height_mm')
+    height = float(height) if height is not None else None
+    dpi = float(receipt.get('dpi', 300))
+    if not math.isfinite(width) or width <= 0 or (height is not None and (not math.isfinite(height) or height <= 0)):
+        raise ValueError('图件尺寸必须为正数')
+    issues = []
+    with Image.open(png) as im:
+        media = {'mode': im.mode, 'size': list(im.size), 'dpi': list(im.info.get('dpi', ()))}
+        if (im.mode != 'RGB' or abs(im.width - width / 25.4 * dpi) > 2
+                or (height is not None and abs(im.height - height / 25.4 * dpi) > 2)
+                or len(media['dpi']) != 2 or any(abs(value - dpi) > 1 for value in media['dpi'])):
+            issues.append('PNG规格')
+    with fitz.open(pdf) as doc:
+        if len(doc) != 1:
+            raise ValueError('预览 PDF 必须恰有一页')
+        fonts = [{'name': font[3], 'type': font[2], 'embedded': bool(doc.extract_font(font[0])[3])}
+                 for font in doc.get_page_fonts(0)]
+        text = doc[0].get_text()
+        width_mm, height_mm = doc[0].rect.width * 25.4 / 72, doc[0].rect.height * 25.4 / 72
+        if (abs(width_mm - width) > .4 or (height is not None and abs(height_mm - height) > .4)
+                or not fonts or not all(font['embedded'] for font in fonts) or not text.strip()):
+            issues.append('PDF规格/字体/文本')
+        if table or complete:
+            normalize = lambda value: ''.join(c for c in value.casefold() if c.isalnum())
+            family = normalize(parameters['font'])
+            if not family or any(family not in normalize(font['name']) for font in fonts):
+                issues.append('PDF字体与参数不符')
+        sizes = [span['size'] for block in doc[0].get_text('dict')['blocks'] if block.get('type') == 0
+                 for line in block['lines'] for span in line['spans'] if span['text'].strip()]
+    return {'media': media, 'pdf_width_mm': width_mm, 'pdf_height_mm': height_mm,
+            'pdf_fonts': fonts, 'pdf_text_characters': len(text),
+            'pdf_min_text_pt': min(sizes) if sizes else None}, issues
 
 
 def build(root=ROOT):
-    root = root.resolve()
+    root = Path(root).resolve()
     rows = read_catalog(root)
-    figures, unrendered, issues = [], [], []
+    refs = {row['id']: row for row in rows if row['kind'] == 'reference'}
+    target = root / 'figures/previews'
+    target.mkdir(parents=True, exist_ok=True)
+    figures, unrendered, stale = [], [], []
     escape = html.escape
-    lines = ["<!doctype html><html lang='zh'><meta charset='utf-8'><title>生信绘图模板预览</title>",
-             "<style>body{font:16px sans-serif;max-width:1100px;margin:auto;padding:28px;color:#263445}img{max-width:100%;border:1px solid #e4e7eb}figure{margin:40px 0}p{line-height:1.6}</style>",
-             "<h1>生信绘图模板：来源与执行状态</h1><p>目录由 recipe_catalog.tsv 生成；只有目录与真实回执一致的已执行图件显示预览。示例执行不代表上游论文复现或项目科学验证。<a href='../README.md'>使用说明</a> · <a href='../recipe_catalog.tsv'>完整目录与输入前提</a></p>"]
-    for row in rows:
-        if not row['preview']:
-            unrendered.append({name: row[name] for name in (
-                'family', 'variant', 'entrypoint', 'validation_state', 'execution_state')})
-            continue
-        png = local_path(root, row['preview'])
-        folder, pdf = png.parent, png.with_suffix('.pdf')
-        receipt = check_receipt(root, row, folder)
-        key = folder.name
-        with Image.open(png) as im:
-            media = {'mode': im.mode, 'size': list(im.size), 'dpi': list(im.info.get('dpi', ()))}
-            if im.mode != 'RGB' or abs(im.width - 183 / 25.4 * 300) > 2 or len(media['dpi']) != 2 or any(abs(dpi - 300) > 1 for dpi in media['dpi']):
-                issues.append(f'{key}:PNG规格')
-        with fitz.open(pdf) as doc:
-            font_records = []
-            for font in doc.get_page_fonts(0):
-                extracted = doc.extract_font(font[0])
-                font_records.append({'name': font[3], 'type': font[2], 'embedded': bool(extracted[3])})
-            text, width_mm = doc[0].get_text(), doc[0].rect.width * 25.4 / 72
-            # Cairo rounds its PDF media box to whole points (518pt = 182.74mm).
-            if len(doc) != 1 or abs(width_mm - 183) > .4 or not font_records or not all(f['embedded'] for f in font_records) or len(text) < 30:
-                issues.append(f'{key}:PDF规格/字体/文本')
-        figures.append({'recipe': key, 'title': row['preview_title'],
-                        'validation_state': row['validation_state'], 'data_kind': row['preview_data_kind'],
-                        'png': str(png.relative_to(root / 'previews')), 'pdf': str(pdf.relative_to(root / 'previews')),
-                        'png_sha256': sha(png), 'pdf_sha256': sha(pdf), 'profile_sha256': receipt['profile_sha256'],
-                        'statistics_recomputed': False, 'media': media, 'pdf_width_mm': width_mm,
-                        'pdf_fonts': font_records, 'pdf_text_characters': len(text)})
-        lines.append(f"<figure id='{escape(key)}'><h2>{escape(row['preview_title'])}</h2>"
-                     f"<img src='{escape(key)}/figure.png' alt='{escape(row['preview_title'])}'><figcaption>"
-                     f"<p>生物学意义：{escape(row['question'])}</p>"
-                     f"<p>数据分布特征：{escape(row['preview_distribution'])}</p>"
-                     f"<p>最终结论：{escape(row['limitations'])}</p>"
-                     f"<p>输入前提：{escape(row['prerequisites'])}</p>"
-                     f"<p>来源：{escape(row['preview_data_kind'])}；验证状态：{escape(row['validation_state'])}</p>"
-                     f"<a href='{escape(key)}/figure.pdf'>原生PDF</a> · <a href='{escape(key)}/figure.json'>执行回执</a></figcaption></figure>")
-    lines.append('<h2>尚无预览的条目</h2><ul>')
-    for row in unrendered:
-        label = ' / '.join(row[name] for name in ('family', 'variant', 'validation_state', 'execution_state'))
-        lines.append(f'<li>{escape(label)}；未附预览</li>')
-    lines.append('</ul></html>')
-    manifest = {'status': 'COMPLETED' if not issues else 'FAILED', 'recipe_count': len(rows),
-                'figure_pairs': len(figures), 'figures': figures, 'unrendered_recipes': unrendered}
-    validation = {'status': 'PASS' if not issues else 'FAIL', 'figure_pairs': len(figures),
-                  'issues': issues, 'receipt_hashes_checked': True, 'scientific_model_rerun': False,
+    def href(value):
+        if value.startswith('ref:'):
+            ref, _, anchor = value[4:].partition('#')
+            return refs[ref]['source_ref'] + ('#' + anchor if anchor else '')
+        if value.startswith(('https://', 'http://')) or Path(value).is_absolute():
+            return value
+        path, _, anchor = value.partition('#')
+        return os.path.relpath(root / path, target) + ('#' + anchor if anchor else '')
+    def link(value, label):
+        return f"<a href='{escape(href(value))}'>{escape(label)}</a>" if value else ''
+    kinds = {'figure': '完整 Figure', 'panel': '单面板与模块内图形', 'analysis': '分析模块', 'reference': '外部参考'}
+    tasks = sorted({task for row in rows for task in row['task'].split(';')})
+    lines = ["<!doctype html><html lang='zh'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>分析与绘图模板库</title>",
+             "<style>body{font:16px sans-serif;max-width:1180px;margin:auto;padding:28px;color:#263445;background:#fafbfc}img{max-width:100%;height:auto}.recipe{margin:24px 0;padding:22px;background:white;border:1px solid #dce2e8;border-radius:8px}p,li{line-height:1.6}code{overflow-wrap:anywhere}input,select{font:inherit;padding:8px;margin:6px 12px 6px 0}input{width:min(90%,500px)}.meta{color:#536277;font-size:14px}.status{padding:8px 12px;background:#f0f5f6}.stale{background:#fff1d9;color:#714800}details{border-top:1px solid #eee;padding-top:12px}summary{cursor:pointer;font-weight:bold}figure{margin:16px 0}.filters{position:sticky;top:0;background:#fafbfc;border-bottom:1px solid #dde4e8;padding:10px 0;z-index:1}[hidden]{display:none!important}</style>",
+             "<h1>分析与绘图模板库</h1><p>按科学问题找到分析、输入协议和图形。先看完整 Figure 的证据组织，再按需要展开实现。目录登记、自动规格核验和人工视觉审阅分别记录。</p>",
+             f"<p>{link('README.md','使用说明')} · {link('catalog.tsv','唯一目录')} · {link('analysis_capability_matrix.md','能力矩阵')}</p>",
+             "<div class='filters' role='search'><label for='query'>问题或关键词</label><input id='query' type='search' placeholder='效应 区间 / motif / 成本 / 空间'>",
+             "<label for='domain'>领域</label><select id='domain'><option value=''>全部</option><option value='biomedical'>医学生物与生物信息学</option><option value='ai'>计算机与 AI</option><option value='shared'>跨领域通用</option></select>",
+             "<label for='kind'>类型</label><select id='kind'><option value=''>全部</option>" + ''.join(f"<option value='{key}'>{name}</option>" for key,name in kinds.items()) + "</select>",
+             "<label for='task'>任务</label><select id='task'><option value=''>全部</option>" + ''.join(f"<option value='{escape(task)}'>{escape(task)}</option>" for task in tasks) + "</select><p id='match-count' aria-live='polite'></p></div>"]
+    reference_group = False
+    for row in sorted(rows, key=lambda row: (list(kinds).index(row['kind']), row['variant'] != 'public_complete_figure', row['id'])):
+        if row['kind'] == 'reference' and not reference_group:
+            lines.append("<details id='reference-group'><summary>外部参考：具体教程与资产（展开或直接搜索）</summary>")
+            reference_group = True
+        title = row['preview_title'] or row['family'] + ' / ' + row['variant']
+        search = ' '.join(row[name] for name in SEARCH_FIELDS).casefold()
+        status, note, record = row['execution_state'], '', None
+        review = visual_review_status(root, row)
+        if row['preview']:
+            png = local_path(root, row['preview'])
+            folder, pdf = png.parent, png.with_suffix('.pdf')
+            try:
+                receipt = check_receipt(root, row, folder)
+                media, problems = inspect_media(png, pdf, receipt)
+                if problems:
+                    raise ValueError('；'.join(problems))
+                status = 'COMPLETED'
+                record = {'id': row['id'], 'family': row['family'], 'variant': row['variant'],
+                          'kind': row['kind'], 'domain': row['domain'], 'task': row['task'],
+                          'title': title, 'question': row['question'], 'analysis_step': row['analysis_step'],
+                          'input_contract': row['input_contract'], 'analysis_ref': row['analysis_ref'],
+                          'data_kind': row['preview_data_kind'], 'validation_state': row['validation_state'],
+                          'execution_state': status, 'png': row['preview'], 'pdf': str(pdf.relative_to(root)),
+                          'png_sha256': sha(png), 'pdf_sha256': sha(pdf),
+                          'receipt_schema': receipt.get('receipt_schema', 'native-historical'),
+                          'statistics_recomputed': receipt['statistics_recomputed'],
+                          'analysis_status': receipt.get('parameters', {}).get('analysis_status', 'frozen_source_redraw'),
+                          'visual_review': review, **media}
+                figures.append(record)
+            except (OSError, ValueError, KeyError, TypeError, RuntimeError) as error:
+                status, note = 'STALE', str(error)
+                stale.append({'id': row['id'], 'kind': row['kind'], 'variant': row['variant'], 'preview': row['preview'], 'execution_state': status, 'reason': note})
+        else:
+            unrendered.append({name: row[name] for name in ('id','kind','family','variant','domain','task','question','analysis_ref','analysis_step','input_contract','entrypoint','validation_state','execution_state')})
+        lines.append(f"<article class='recipe' id='{escape(row['id'])}' data-domain='{escape(row['domain'])}' data-kind='{escape(row['kind'])}' data-task='{escape(row['task'])}' data-search='{escape(search)}'>"
+                     f"<h2>{escape(title)}</h2><p class='meta'>{escape(kinds[row['kind']])} · {escape(row['domain'])} · {escape(row['task'])}</p>"
+                     f"<p><strong>科学问题：</strong>{escape(row['question'])}</p>"
+                     f"<p><strong>分析步骤：</strong>{escape(row['analysis_step'])}</p>")
+        status_class = 'status stale' if status == 'STALE' else 'status'
+        lines.append(f"<p class='{status_class}'>状态：{escape(row['validation_state'])} / {escape(status)} {escape(note)}</p>")
+        if row['visual_review']:
+            lines.append(f"<p class='meta'>视觉审阅：{escape(review['status'])} · {escape(review['note'])} {link(row['visual_review'], '审阅记录')}</p>")
+        if row['preview']:
+            if local_path(root, row['preview']).is_file():
+                lines.append(f"<figure><img loading='lazy' src='{escape(href(row['preview']))}' alt='{escape(title)}'><figcaption><p>{escape(row['preview_distribution'])}</p><p class='meta'>来源：{escape(row['preview_data_kind'])}</p>")
+                if status == 'STALE':
+                    lines.append("<p class='stale'>历史图件仅供查看；当前源码或输入与回执不一致，不能作为当前执行成功证据。</p>")
+                lines.append(link(str(local_path(root,row['preview']).with_suffix('.pdf').relative_to(root)), '原生 PDF') + ' · ' + link(str((local_path(root,row['preview']).parent/'figure.json').relative_to(root)), '原始执行回执') + '</figcaption></figure>')
+        elif row['kind'] in {'panel','figure'}:
+            lines.append("<p>尚无执行预览；按输入协议完成分析及绘图后登记。</p>")
+        lines.append("<details><summary>输入、实现与来源</summary>"
+                     f"<p><strong>结果表：</strong><code>{escape(row['inputs'])}</code> {link(row['input_contract'],'详细输入协议')}</p>"
+                     f"<p><strong>实现入口：</strong><code>{escape(row['entrypoint'])}</code></p>"
+                     f"<p><strong>输入前提：</strong>{escape(row['prerequisites'])}</p>"
+                     f"<p><strong>解释范围：</strong>{escape(row['limitations'])}</p>"
+                     f"<p>{link(row['analysis_ref'],'上游分析')} · {link(row['method_ref'],'方法与学习依据')} · {link(row['source_ref'],'来源资料')}</p></details></article>")
+    if reference_group:
+        lines.append("</details>")
+    lines.append(r"""<script>
+const controls = ['query','domain','kind','task'].map(id => document.getElementById(id));
+const cards = Array.from(document.querySelectorAll('.recipe'));
+function filterTemplates() {
+  const [query,domain,kind,task] = controls;
+  const terms = query.value.toLocaleLowerCase().trim().split(/\s+/u).filter(Boolean);
+  let shown = 0;
+  let references = 0;
+  for (const card of cards) {
+    const domainMatch = !domain.value || card.dataset.domain === domain.value || card.dataset.domain === 'shared';
+    const match = domainMatch && (!kind.value || card.dataset.kind === kind.value)
+      && (!task.value || card.dataset.task.split(';').includes(task.value))
+      && terms.every(term => card.dataset.search.includes(term));
+    card.hidden = !match;
+    if (match) { shown += 1; if (card.dataset.kind === 'reference') references += 1; }
+  }
+  const referenceGroup = document.getElementById('reference-group');
+  if (referenceGroup) {
+    referenceGroup.hidden = references === 0;
+    if (query.value || kind.value === 'reference' || task.value) referenceGroup.open = references > 0;
+  }
+  document.getElementById('match-count').textContent = `显示 ${shown} / ${cards.length} 个条目`;
+}
+controls.forEach(control => control.addEventListener('input', filterTemplates));
+filterTemplates();
+</script></html>""")
+    manifest = {'status': 'COMPLETED_WITH_STALE' if stale else 'COMPLETED', 'catalog_count': len(rows),
+                'kind_counts': {kind: sum(row['kind'] == kind for row in rows) for kind in kinds},
+                'figure_pairs': len(figures), 'public_figure_pairs': sum(row['variant'] == 'public_complete_figure' for row in figures),
+                'stale_pairs': len(stale), 'stale_public_figures': sum(row['variant'] == 'public_complete_figure' for row in stale), 'figures': figures,
+                'stale_previews': stale, 'unrendered_entries': unrendered}
+    validation = {'status': 'PASS_WITH_STALE' if stale else 'PASS', 'figure_pairs': len(figures), 'stale_pairs': len(stale),
+                  'receipt_hashes_checked': True, 'scientific_model_rerun': False,
+                  'visual_reviews_passed': sum(row['visual_review']['status'] == 'PASS' for row in figures),
+                  'visual_review_binding': 'review file SHA256 + PNG SHA256; PDF SHA256 when recorded',
                   'manual_visual_review': 'not_run_by_updater；自动规格通过不等同视觉或投稿通过'}
-    # All receipts are checked before replacing any derived navigation files.
-    (root / 'previews/index.html').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+    # Derived navigation only; PNG/PDF/source tables/receipts remain byte-identical.
+    (target / 'index.html').write_text('\n'.join(lines) + '\n', encoding='utf-8')
     for filename, record in (('manifest.json', manifest), ('validation.json', validation)):
-        (root / 'previews' / filename).write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    if issues:
-        raise ValueError(issues)
+        (target / filename).write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    write_navigation(root)
     return manifest
 
 
 if __name__ == '__main__':
     result = build()
-    print(f"PASS {result['recipe_count']} recipes; {result['figure_pairs']} preview pairs; receipts, RGB300dpi, 183mm PDF, embedded fonts and text.")
+    print(f"{result['status']}: {result['catalog_count']} entries; {result['figure_pairs']} valid preview pairs; {result['stale_pairs']} stale historical previews.")

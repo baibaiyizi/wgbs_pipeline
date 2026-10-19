@@ -1,0 +1,7 @@
+method,mean_hns,source,run_level_available
+SimPLe,0.332182825641903,paper Table 1 reported per-game means,False
+TWM,0.956248151148922,paper Table 1 reported per-game means,False
+IRIS,1.04614130420732,paper Table 1 reported per-game means,False
+DreamerV3,1.12962172315246,paper Table 1 reported per-game means,False
+STORM,1.26575349670488,paper Table 1 reported per-game means,False
+DIAMOND,1.45907030543151,paper Table 1 reported per-game means,True

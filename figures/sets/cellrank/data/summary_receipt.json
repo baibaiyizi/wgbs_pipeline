@@ -1,0 +1,47 @@
+{
+  "status": "COMPLETED",
+  "input_cell_sha256": "19a302344c8b76a5af5a3ff55438db99bc943778f6a89de32e6667828637f4fc",
+  "summary_producer_sha256": "f0c5da6dff5d09a0b332ff20db0d85eb58df5237fb833e59daec034bc1c51c00",
+  "parameters": {
+    "bins": 20,
+    "range": [
+      0,
+      1
+    ],
+    "edges": [
+      0.0,
+      0.05,
+      0.1,
+      0.15000000000000002,
+      0.2,
+      0.25,
+      0.30000000000000004,
+      0.35000000000000003,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6000000000000001,
+      0.65,
+      0.7000000000000001,
+      0.75,
+      0.8,
+      0.8500000000000001,
+      0.9,
+      0.9500000000000001,
+      1.0
+    ],
+    "interval": "(left,right], first bin includes 0",
+    "aggregation": "arithmetic mean over all observed cells in each bin",
+    "CI": "not estimated",
+    "GAM": "not fitted",
+    "empty_bins": "NaN, shown as gaps"
+  },
+  "n_cells": 24440,
+  "interpretation": "descriptive mixture of cell states, not a cell-level or donor-level independent replicate comparison",
+  "mean_table_rounding_tolerance": 1e-07,
+  "outputs": {
+    "mean_fates.tsv": "3e5ffb14b1756f8bd6443ad951b1700bce9e3944ee6f4cbaa8e42cee969a0fbf",
+    "dpt_binned_fates.tsv": "fce18f6c4aadacb9f3b4df96092535efa95ef4fbe639b8a44a3e8855c1e49700"
+  }
+}

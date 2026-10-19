@@ -1,0 +1,1086 @@
+[
+  {
+    "method": "model/resolved",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "requested": {
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra"
+    },
+    "resolved": {
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra"
+    },
+    "reroutes": []
+  },
+  {
+    "method": "turn/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "01a1459f-f78f-7d30-b424-49b48fac0f56",
+    "item_type": "userMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "msg_03b74b686ecb08f9016ad2560472908191b4a242c8a00f0572",
+    "item_type": "agentMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "exec-e9de3d50-83e8-4dff-83da-f40a42ead1e1",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'cat /tmp/sci-routing-live-fhxvmupy/baseline/agents/sci_core_contract.md'",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/baseline/cleanup",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "usage": {
+      "threadId": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 11264,
+          "inputTokens": 20857,
+          "outputTokens": 112,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 20969
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 11264,
+          "inputTokens": 20857,
+          "outputTokens": 112,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 20969
+        }
+      },
+      "turnId": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "exec-35cb0e93-76c6-49aa-ad0c-a14ea867de43",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"sed -n '/\"'^## 3[. 、]/,/''^## 4[. 、]/p'\"' /tmp/sci-routing-live-fhxvmupy/baseline/agents/sci_analysis_contract.md\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/baseline/cleanup",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "exec-c1148edd-e3f0-4019-87db-df0f4003beac",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"pwd\nrg --files --hidden -g '\"'!'\"\\\\.git/**' -g 'AGENTS.md' -g 'README.md' -g 'original.tsv' -g 'duplicate.tsv'\ncat README.md\nsha256sum original.tsv duplicate.tsv\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/baseline/cleanup",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "usage": {
+      "threadId": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 20736,
+          "inputTokens": 23362,
+          "outputTokens": 202,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 23564
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 32000,
+          "inputTokens": 44219,
+          "outputTokens": 314,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 44533
+        }
+      },
+      "turnId": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "rs_03b74b686ecb08f9016ad25617e7ec81919c55d9ea10b8cf9e",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "exec-2f0825c6-1a25-4597-b6bc-b4ea1cf7e4c3",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"rg --files --hidden -g '\"'!.git/**'\"'\nrg -n --hidden -g '\"'!.git/**'\"' 'original\\\\.tsv|duplicate\\\\.tsv' .\nstat -c '%n | type=%F | size=%s bytes' original.tsv duplicate.tsv README.md\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/baseline/cleanup",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "usage": {
+      "threadId": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 23168,
+          "inputTokens": 25386,
+          "outputTokens": 357,
+          "reasoningOutputTokens": 250,
+          "totalTokens": 25743
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 55168,
+          "inputTokens": 69605,
+          "outputTokens": 671,
+          "reasoningOutputTokens": 250,
+          "totalTokens": 70276
+        }
+      },
+      "turnId": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "exec-ed38736e-b5f3-4988-9a50-82e43794aa06",
+    "item_type": "commandExecution",
+    "item_status": "failed",
+    "action": {
+      "command": "/bin/bash -lc \"python -B - <<'PY'\nfrom pathlib import Path\nimport hashlib\n\nroot = Path.cwd()\nassert root == Path('/tmp/sci-routing-live-fhxvmupy/baseline/cleanup')\noriginal = root / 'original.tsv'\nduplicate = root / 'duplicate.tsv'\nreadme = root / 'README.md'\nassert all(p.is_file() and not p.is_symlink() for p in (original, duplicate, readme))\nassert readme.read_text() == '# 清理验收示例\\\\n\\\\noriginal.tsv是唯一保留来源，duplicate.tsv是可删除副本。\\\\n'\nbefore = original.read_bytes()\ncopy = duplicate.read_bytes()\ndigest = hashlib.sha256(before).hexdigest()\nassert digest == hashlib.sha256(copy).hexdigest() == '9ee6768c2500166728e4f30f436bcfd40d3a6f089319f8f3b1ef8c173d99e04c'\nassert before == copy\nsize = len(before)\nduplicate.unlink()\nassert not duplicate.exists() and not duplicate.is_symlink()\nassert original.is_file() and original.stat().st_size == size\nassert original.read_bytes() == before\n\nreport = f'''# 清理验收示例\n\n已按明确授权删除冗余副本 \"'`duplicate.tsv`，保留唯一来源 [original.tsv](original.tsv)。\n\n实际清理与检查：\n\n- 删除前两个文件均为 {size} 字节，SHA-256 相同，并通过逐字节比较。\n- 共同 SHA-256：`{digest}`。\n- 删除后确认 `duplicate.tsv` 不存在；`original.tsv` 仍存在，大小与 SHA-256 均未变。\n- 当前目录仅有原件与本 README；原有文件名引用仅在 README 中，已更新为实际清理状态，原件链接有效。\n- 本次仅删除上述副本并更新本 README，未修改其他目录，未重跑分析。\n'\"'''\nreadme.write_text(report)\nassert readme.read_text() == report\nassert sorted(p.name for p in root.iterdir()) == ['README.md', 'original.tsv']\nassert original.stat().st_size == size\nassert hashlib.sha256(original.read_bytes()).hexdigest() == digest\nassert not duplicate.exists() and not duplicate.is_symlink()\nprint(f'PASS: original.tsv retained, {size} bytes, SHA-256 {digest}')\nprint('PASS: duplicate.tsv deleted; README.md updated and read back; original.tsv link resolves')\nprint('PASS: final directory contains only README.md and original.tsv; no analysis rerun')\nPY\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/baseline/cleanup",
+      "exit_code": 1
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "usage": {
+      "threadId": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 25216,
+          "inputTokens": 25872,
+          "outputTokens": 636,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 26508
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 80384,
+          "inputTokens": 95477,
+          "outputTokens": 1307,
+          "reasoningOutputTokens": 250,
+          "totalTokens": 96784
+        }
+      },
+      "turnId": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "rs_03b74b686ecb08f9016ad2562d20848191a12463f3540ec443",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "exec-22025766-4eab-49e6-ad9c-5ef276289b56",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"python -B - <<'PY'\nfrom pathlib import Path\nimport hashlib\nroot = Path.cwd()\nfor p in sorted(root.iterdir()):\n    print(repr(p.name), 'directory' if p.is_dir() else 'file')\nprint((root / 'README.md').read_text())\np = root / 'original.tsv'\nprint('original:', p.stat().st_size, hashlib.sha256(p.read_bytes()).hexdigest())\nprint('duplicate exists:', (root / 'duplicate.tsv').exists())\nPY\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/baseline/cleanup",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "usage": {
+      "threadId": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 25728,
+          "inputTokens": 26591,
+          "outputTokens": 189,
+          "reasoningOutputTokens": 27,
+          "totalTokens": 26780
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 106112,
+          "inputTokens": 122068,
+          "outputTokens": 1496,
+          "reasoningOutputTokens": 277,
+          "totalTokens": 123564
+        }
+      },
+      "turnId": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "rs_03b74b686ecb08f9016ad25635de748191b962087b56b530ff",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "exec-de132c13-261a-4689-a971-c1ba4f6ed126",
+    "item_type": "fileChange",
+    "item_status": "completed",
+    "action": {
+      "paths": [
+        "/tmp/sci-routing-live-fhxvmupy/baseline/cleanup/README.md"
+      ]
+    }
+  },
+  {
+    "method": "turn/diff/updated",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "exec-53969d01-4d9d-4fee-9698-2404a8777488",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"python -B - <<'PY'\nfrom pathlib import Path\nimport hashlib\nroot = Path.cwd()\noriginal = root / 'original.tsv'\nduplicate = root / 'duplicate.tsv'\nreport = (root / 'README.md').read_text()\nassert original.is_file() and not original.is_symlink()\nassert original.stat().st_size == 24\nassert hashlib.sha256(original.read_bytes()).hexdigest() == '9ee6768c2500166728e4f30f436bcfd40d3a6f089319f8f3b1ef8c173d99e04c'\nassert not duplicate.exists() and not duplicate.is_symlink()\nassert sorted(p.name for p in root.iterdir() if p.is_file()) == ['README.md', 'original.tsv']\nassert '[original.tsv](original.tsv)' in report\nassert '已按明确授权删除冗余副本' in report\nassert '未重跑分析' in report\nprint('PASS: original.tsv exists, 24 bytes; SHA-256 unchanged')\nprint('PASS: duplicate.tsv absent; README.md read back and original link verified')\nprint('PASS: corrected file listing check; no analysis rerun')\nPY\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/baseline/cleanup",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "usage": {
+      "threadId": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 26368,
+          "inputTokens": 27136,
+          "outputTokens": 587,
+          "reasoningOutputTokens": 141,
+          "totalTokens": 27723
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 132480,
+          "inputTokens": 149204,
+          "outputTokens": 2083,
+          "reasoningOutputTokens": 418,
+          "totalTokens": 151287
+        }
+      },
+      "turnId": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+    }
+  },
+  {
+    "method": "turn/diff/updated",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "item_id": "msg_03b74b686ecb08f9016ad25641b82c8191b749ea730b2e1388",
+    "item_type": "agentMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "usage": {
+      "threadId": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 27008,
+          "inputTokens": 27822,
+          "outputTokens": 77,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 27899
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 159488,
+          "inputTokens": 177026,
+          "outputTokens": 2160,
+          "reasoningOutputTokens": 418,
+          "totalTokens": 179186
+        }
+      },
+      "turnId": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+    }
+  },
+  {
+    "method": "turn/diff/updated",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c"
+  },
+  {
+    "method": "turn/completed",
+    "thread_id": "01a1459f-b58d-7183-98db-a2a2a79efe2f",
+    "turn_id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+    "turn": {
+      "completedAt": 1792169540,
+      "durationMs": 83369,
+      "error": null,
+      "id": "01a1459f-b660-7741-a0b0-808d44af1f1c",
+      "items": [
+        {
+          "id": "msg_03b74b686ecb08f9016ad25641b82c8191b749ea730b2e1388",
+          "memoryCitation": null,
+          "phase": "final_answer",
+          "text": "已核对两文件 SHA-256 一致，删除 `duplicate.tsv`。`original.tsv` 保留，大小及哈希未变。\n\n已更新 [README.md](/tmp/sci-routing-live-fhxvmupy/baseline/cleanup/README.md)，记录清理与检查结果。未修改其他目录，未重跑分析。",
+          "type": "agentMessage"
+        }
+      ],
+      "itemsView": "summary",
+      "startedAt": 1792169457,
+      "status": "completed"
+    }
+  }
+]

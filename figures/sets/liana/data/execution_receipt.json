@@ -1,0 +1,36 @@
+{
+  "scope": "execution context for the specifically hashed completed analysis receipt; not inferred metadata for later runs",
+  "evidence_basis": "actual functions.exec exec_command invocation; launcher context transcribed after completion, not captured by prepare.py",
+  "context_recorded_at_utc": "2026-10-16T09:26:59.482555+00:00",
+  "command": "OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 NUMBA_NUM_THREADS=8 /home/h1028/miniconda3/envs/sci_figure_repro/bin/python templates/figures/sets/liana/prepare.py > templates/figures/sets/liana/.cache/prepare_source_bound.log 2>&1",
+  "argv": [
+    "/home/h1028/miniconda3/envs/sci_figure_repro/bin/python",
+    "templates/figures/sets/liana/prepare.py"
+  ],
+  "cwd": "/home/h1028/workspace",
+  "explicit_environment": {
+    "OMP_NUM_THREADS": "8",
+    "OPENBLAS_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8",
+    "NUMBA_NUM_THREADS": "8"
+  },
+  "python_version": "Python 3.13.2",
+  "software_versions": {
+    "liana": "1.10.0",
+    "scanpy": "1.12.4",
+    "anndata": "0.12.3",
+    "numpy": "2.3.3",
+    "scipy": "1.16.2",
+    "scikit-learn": "1.7.2"
+  },
+  "started_at_utc": "2026-10-16T09:19:07.923474+00:00",
+  "completed_at_utc": "2026-10-16T09:26:15.284924+00:00",
+  "time_source": "prepare.py recorded UTC at analysis entry and completion",
+  "exit_code": 0,
+  "analysis_producer_sha256": "5de7b628de946e9d230a771b1edd90436c22dd35c04425cb09ef1f7d5582b096",
+  "analysis_receipt_sha256": "d16256df61a9c8f45df6ab68701420f188815271900f56d3d51dc3cc92e4b646",
+  "captured_source_snapshot_sha256": "5de7b628de946e9d230a771b1edd90436c22dd35c04425cb09ef1f7d5582b096",
+  "execution_log_sha256": "cf1f98a4061b4f9bb28ac1856cd6421902b5db6174545ea09c4e6f4d443b2ddd",
+  "upstream_cache_reused": false,
+  "downloaded_public_input_reused": true
+}

@@ -1,0 +1,88 @@
+{
+  "status": "INSTALLED",
+  "date": "2026-10-17",
+  "original_files_checked": 34,
+  "changed_files": [
+    {
+      "path": "/home/h1028/.codex/agents/sci.toml",
+      "before_sha256": "0cbcb2fe7d1a709bd476e9118745acde01a1dd246c09b6a13ba5a40c63fcb8ac",
+      "after_sha256": "b72cc93086078e8604b8e2e5a2c7fde007a1d2cb7a0a65d0d1d93d6d45a22970"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_analyst.toml",
+      "before_sha256": "e3991960eaa05b21f18a90c5dc533ac6f04565e258bc603555cc0980d164bd31",
+      "after_sha256": "f6cd81f2c2e4e4888d99c1e4068019b5dfb853ef5b38e9b21ad12ea6d86c37c8"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_epigenomics.toml",
+      "before_sha256": "b258885d0f666ceeb5219476aff18e6dfc419142cfc9905ba42c8ed582d99d2b",
+      "after_sha256": "36b735d0e22915534f0364992dfdf355430934d593a3e0307c2530ec5084f1df"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_metabolomics.toml",
+      "before_sha256": "6f6a858680b87dfa6606cad4f5069aab230a707bc05c723f31ca02ac270a2f28",
+      "after_sha256": "f839542751eeb67651dee617786ea3f59c9437b923ee0c202c9722aef2513f92"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_molecular_modeling.toml",
+      "before_sha256": "d9ea1c435b58f6cfca5a7736dea59fd72784607a3cf18d4a3d4173ae4af2a314",
+      "after_sha256": "e8d0e31c905e25e299b4edd6106908d08a9429c48b3383bbcb6d61ed55294f08"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_multiomics.toml",
+      "before_sha256": "0ebcf2c3002076c4c65d1c0e64c22816e4174680020de7ea43620ec2f2a49ad5",
+      "after_sha256": "a54ef66c17ce66328001fe561b19e3481f7411cd532be241318bef846b361c31"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_network_pharmacology.toml",
+      "before_sha256": "1264a3a32da7048f08a269d8fcdc26a24b4b66539fa38c89561f5917ccd33428",
+      "after_sha256": "81c2378974617bd5f69026a1ce14aa813c3fa4651e5f0956eeaeee9295643620"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_singlecell.toml",
+      "before_sha256": "a70254d80e77aa66c49f8bfaed6c59875623c23cced010c28ba05fbd7a57b91f",
+      "after_sha256": "1ac4ba83b4246092f827f8e626d54a5a44472ec335f5f69abfc6c726833b641a"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_spatialomics.toml",
+      "before_sha256": "a3cce6b9cb868e773e4ed7a4301ec7b84e68a97ed4ab48bc5530a43719a12e80",
+      "after_sha256": "5bb76e90a1a75072d0f1b7cdf87cd1770a03c1618c2e5f06f1d2abe1b563f007"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_transcriptomics.toml",
+      "before_sha256": "bf0c3c5fbe02e816c6dcb91f7b05f29cb6d44a9218c49f9da430ee54220f2927",
+      "after_sha256": "ac9f94390a52f91889b96001515ae2023aef16c0537c886a32dbd8951d54afba"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_analysis_contract.md",
+      "before_sha256": "95bf9baada31525a6b6d2af0f2cd469754533b53ebecce93a1c598e31af3849e",
+      "after_sha256": "cd1887d8bc7253ba6a36d241a52c93343ce2210323cff99a0bdadaebe247a18a"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_biomedical_figure_contract.md",
+      "before_sha256": "c9c878950a6631943b8e4f07ea2fde0cea9ca0e7da961fb288532fdd9b17f34c",
+      "after_sha256": "96a0c9e4d0db5c4f81121068e4eaded0a5769855e4afe03c44c97fc2c90b2e9a"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_core_contract.md",
+      "before_sha256": "f7a47107eb72af6408f5be0e5da05fa82163e8fdea5518d4ab4b0c03db28f424",
+      "after_sha256": "9f90786a4443b90d913c5bc3f3a934333f5e2ae8c76616d0b07c188d5a1512d9"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_figure_contract.md",
+      "before_sha256": "b67d91b85b0d40e682e83605d7a604d0cd7e32fe91e5ddd0c88368feb421aa77",
+      "after_sha256": "c3d896c962ef1eef0ca13a6c393333f18a4b746709407a96cf973ed35a7f3511"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_harness_contract.md",
+      "before_sha256": "58b9be16b7ff7445ae9245b19dcfb2f67256e3a42faaf0d8783dc782938e0399",
+      "after_sha256": "b73cb8da3dbc93aba6ea2817554c1d753e2ad56bc7cc0aae7883a1ff55ccc8af"
+    }
+  ],
+  "static_tests": 16,
+  "live_routing_turns": 20,
+  "routing_review": "routing_review.json",
+  "installation": "all originals checked before first mutation; same-directory atomic replacement per file; rollback on exception",
+  "existing_sessions": "not hot reloaded; applies to future reads/agent loads",
+  "global_model_proxy_mcp_or_plugins_changed": false
+}

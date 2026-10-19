@@ -15,6 +15,7 @@ dependencies = [
 
 [project.optional-dependencies]
 test = ["pytest>=8,<10"]
+examples = ["scikit-learn>=1.6,<2"]
 
 [project.scripts]
 ai-research-harness = "ai_research_harness.cli:main"

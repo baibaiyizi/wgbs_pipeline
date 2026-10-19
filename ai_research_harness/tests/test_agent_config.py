@@ -1,94 +1,66 @@
 from __future__ import annotations
 
-import os
-
-import tomllib
 from collections import Counter
+import os
 from pathlib import Path
 
+import pytest
+
+from ai_research_harness.cli import configuration_checks
 from ai_research_harness.gate import load_qualification_tasks
-from ai_research_harness.runtime import ASSETS
+from ai_research_harness.runtime import ASSETS, HARNESS_CONTRACTS, SCI_ROLES, agent_directory, load_agent_config
+from tests.fakes import write_agent_configs
 
 
-AGENT_DIR = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")).expanduser() / "agents"
+def test_installed_or_selected_sci_roles_load_without_retired_entrypoints() -> None:
+    directory = agent_directory()
+    paths = sorted(directory.glob("sci*.toml"))
+    configs = [load_agent_config(path.stem, directory) for path in paths]
+    assert {config["name"] for config in configs} == SCI_ROLES
+    assert len(configs) == 21
+    assert not list(directory.glob("ai_research*.toml"))
+    assert all("model" not in config and "model_reasoning_effort" not in config for config in configs)
 
 
-def test_agent_family_is_complete_and_unique() -> None:
-    parsed = [tomllib.loads(path.read_text(encoding="utf-8")) for path in sorted(AGENT_DIR.glob("ai_research*.toml"))]
-    expected = {
-        "ai_research",
-        "ai_research_evidence",
-        "ai_research_methodologist",
-        "ai_research_ml",
-        "ai_research_engineer",
-        "ai_research_systems",
-        "ai_research_theory",
-        "ai_research_security",
-        "ai_research_hci",
-        "ai_research_writer",
-        "ai_research_reviewer",
-        "ai_research_memory_evolver",
-    }
-    assert {item["name"] for item in parsed} == expected
-    assert len(parsed) == 12
-    assert all(item["model"] == "gpt-5.6-sol" for item in parsed)
-    assert all("ai_research_contract.md" in item["developer_instructions"] for item in parsed)
+@pytest.mark.parametrize("missing", HARNESS_CONTRACTS)
+def test_missing_harness_contract_stops_loading(tmp_path: Path, missing: str) -> None:
+    directory = write_agent_configs(tmp_path / "agents")
+    (directory / missing).unlink()
+    with pytest.raises(FileNotFoundError, match=missing):
+        load_agent_config("sci", directory)
 
 
-def test_router_names_roles_and_bounds_delegation() -> None:
-    router = tomllib.loads((AGENT_DIR / "ai_research.toml").read_text(encoding="utf-8"))["developer_instructions"]
-    for role in [
-        "ai_research_evidence",
-        "ai_research_methodologist",
-        "ai_research_ml",
-        "ai_research_engineer",
-        "ai_research_systems",
-        "ai_research_theory",
-        "ai_research_security",
-        "ai_research_hci",
-        "ai_research_writer",
-        "ai_research_reviewer",
-        "ai_research_memory_evolver",
-    ]:
-        assert role in router
-    assert "最多同时运行三个" in router
-    assert "只有 `ai_research` 可以创建子 agent" in router
+def test_selected_agent_dir_and_name_are_verified(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    directory = write_agent_configs(tmp_path / "agents")
+    monkeypatch.setenv("SCI_AGENT_DIR", str(directory))
+    assert agent_directory() == directory.resolve()
+    assert "fixture instruction for sci_memory_evolver" in load_agent_config("sci_memory_evolver")["developer_instructions"]
+    default = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")).expanduser() / "agents"
+    (directory / "sci_core_contract.md").write_text(f"Load {default}/sci_analysis_contract.md")
+    instructions = load_agent_config("sci")["developer_instructions"]
+    assert f"{directory}/sci_analysis_contract.md" in instructions
+    assert str(default) not in instructions
+    path = directory / "sci.toml"
+    path.write_text(path.read_text().replace('name = "sci"', 'name = "incorrect"'))
+    with pytest.raises(ValueError, match="name does not match"):
+        load_agent_config("sci")
 
 
-def test_sandbox_boundaries() -> None:
-    configs = {
-        data["name"]: data
-        for data in [tomllib.loads(path.read_text(encoding="utf-8")) for path in AGENT_DIR.glob("ai_research*.toml")]
-    }
-    for name in {
-        "ai_research_evidence",
-        "ai_research_methodologist",
-        "ai_research_theory",
-        "ai_research_security",
-        "ai_research_hci",
-        "ai_research_reviewer",
-        "ai_research_memory_evolver",
-    }:
-        assert configs[name]["sandbox_mode"] == "read-only"
-    assert "不得委派" in configs["ai_research_reviewer"]["developer_instructions"]
-    assert "不得直接修改 champion" in configs["ai_research_memory_evolver"]["developer_instructions"]
-
-
-def test_shared_contract_has_domain_and_claim_gates() -> None:
-    contract = (AGENT_DIR / "ai_research_contract.md").read_text(encoding="utf-8")
-    for token in [
-        "independent_reproduction",
-        "预训练语料不可知范围",
-        "额外重试",
-        "服务延迟主张",
-        "证明义务",
-        "威胁模型",
-        "参与者",
-        "E（Experiential memory）",
-        "rho（Invocation policy）",
-        "item/completed",
-    ]:
-        assert token in contract
+def test_doctor_requires_unified_index_and_ai_routes(tmp_path: Path) -> None:
+    directory = write_agent_configs(tmp_path / "agents")
+    learning = tmp_path / "learning"
+    for relative in ("README.md", "index.md", "methods_index.md", "ai/playbooks/README.md"):
+        path = learning / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("fixture learning entry")
+    assert all(check["passed"] for check in configuration_checks(directory, learning))
+    (learning / "index.md").unlink()
+    (learning / "ai/index.md").write_text("retired separate index")
+    checks = {check["check"]: check for check in configuration_checks(directory, learning)}
+    assert not checks["learning:index.md"]["passed"]
+    (directory / "ai_research.toml").write_text('name = "ai_research"')
+    checks = {check["check"]: check for check in configuration_checks(directory, learning)}
+    assert not checks["retired-agent-configs"]["passed"]
 
 
 def test_frozen_qualification_distribution() -> None:

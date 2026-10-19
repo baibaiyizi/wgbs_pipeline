@@ -12,7 +12,7 @@ Usage:
   bash run.sh second [options]
   bash run.sh check [options]
 
-Use metabo_first.sh --help or metabo_second.sh --help for step and method switches.
+Use run.sh first --help or run.sh second --help for step and method switches.
 EOF
 }
 
@@ -25,16 +25,21 @@ case "${MODE}" in
     exec "${PYTHON_BIN:-python3}" "${ROOT_DIR}/scripts/replot.py" --config "${CONFIG_FILE}" "$@"
     ;;
   all)
-    "${RSCRIPT_BIN:-Rscript}" "${ROOT_DIR}/scripts/pipeline.R" --config "${CONFIG_FILE}" --module all "$@"
+    if [[ " $* " == *" --dry-run "* ]]; then
+      "${RSCRIPT_BIN:-Rscript}" "${ROOT_DIR}/scripts/pipeline.R" --config "${CONFIG_FILE}" --module all "$@"
+    else
+      exec "${PYTHON_BIN:-python3}" "${ROOT_DIR}/scripts/produce.py" --config "${CONFIG_FILE}" "$@"
+    fi
     ;;
   first)
-    METABO_CONFIG_FILE="${CONFIG_FILE}" bash "${ROOT_DIR}/metabo_first.sh" "$@"
+    METABO_CONFIG_FILE="${CONFIG_FILE}" bash "${ROOT_DIR}/scripts/metabo_first.sh" "$@"
     ;;
   second)
-    METABO_CONFIG_FILE="${CONFIG_FILE}" bash "${ROOT_DIR}/metabo_second.sh" "$@"
+    METABO_CONFIG_FILE="${CONFIG_FILE}" bash "${ROOT_DIR}/scripts/metabo_second.sh" "$@"
     ;;
   check)
     "${RSCRIPT_BIN:-Rscript}" "${ROOT_DIR}/scripts/pipeline.R" --config "${CONFIG_FILE}" --check "$@"
+    "${PYTHON_BIN:-python3}" "${ROOT_DIR}/scripts/check_outputs.py" --config "${CONFIG_FILE}" "$@"
     ;;
   -h|--help) usage ;;
   *) echo "Unknown mode: ${MODE}" >&2; usage >&2; exit 1 ;;

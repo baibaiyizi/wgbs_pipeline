@@ -1,0 +1,51 @@
+{
+  "active_unit": null,
+  "anchor_sha256": "22b8e42861b6f22c857659fbf1691b4939009c87a0d5830625f70e6ce5ac9397",
+  "attempts": [
+    {
+      "decision": {},
+      "evaluation": null,
+      "id": "attempt-01",
+      "input_anchor_sha256": "22b8e42861b6f22c857659fbf1691b4939009c87a0d5830625f70e6ce5ac9397",
+      "model_configuration": {},
+      "parent": null,
+      "role": "sci_ml",
+      "source_sha256": {
+        "train.py": "18e72667e656cce029f4e85512985ca9d7a918664a24f16b14a34d74e6fbc480"
+      },
+      "started_at": 1792168756.7122529,
+      "status": "running",
+      "usage": {},
+      "worker_returncode": 0
+    }
+  ],
+  "current_attempt": null,
+  "deadline_at": 1792171155.2750897,
+  "effort": "ultra",
+  "error_counts": {},
+  "last_attempt": "attempt-01",
+  "launches": 1,
+  "model": "gpt-6-astra",
+  "next_role": "sci_ml",
+  "preflight": {
+    "deadline_probe_seconds": 0.869,
+    "detached_descendant_terminated": true,
+    "hanging_process_terminated": true,
+    "read_only_frozen_file": true,
+    "writable_candidate": true
+  },
+  "project": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification",
+  "reason": "explicit stop; attempt retained for reconciliation",
+  "run_id": "continuous-1649347fa027",
+  "runner_unit": "sci-runner-d0a95a97d2e9.service",
+  "stagnation": 0,
+  "started_at": 1792168755.2750897,
+  "status": "stopped",
+  "updated_at": 1792168864.7375896,
+  "usage_by_turn": {},
+  "version": 1,
+  "remaining_seconds": 2289.6,
+  "remaining_attempts": 2,
+  "runner_active": false,
+  "usage_total": {}
+}

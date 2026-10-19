@@ -1,3 +1,110 @@
+# SCI统一路由、学习库与安装核验
+
+## 2026-10-17：按任务读取与连续执行
+
+15份现役规则已安装，覆盖前核对34份原文件SHA；安装后16项声明/引用检查通过。设计、落盘和清理读取不同范围；已知所需规则合并读取，当前上下文已读内容不重复加载。现役写作、绘图仍各一个入口，没有新增skill。
+
+完成8场景旧/候选对照及4场景定向复测，共20个实际 `gpt-6-astra / ultra` SDK回合。小任务分段读取曾增加消耗，已据此修订；最终结果不宣称普遍节省额度。详见[实际路由比较](continuous_research/routing_review.md)、[逐案例证据](continuous_research/routing_review.json)和[安装指纹](continuous_research/config_install.json)。已运行会话不据此声称热加载。
+
+连续研究复用[原Harness](../../ai_research_harness/README.md)，科研/图件实际验收与历史AI经验资格门分别记录；本轮模板、公开数据与独立审查的汇总见[当前验收](continuous_research/README.md)。以下日期为各次历史验收，不改写原运行证据。
+
+## 2026-10-15：统一SCI
+
+当前入口：[SCI用法与21角色](../../../skills/skill.md)、[统一学习库](../../../sci_learning/README.md)、[方法索引](../../../sci_learning/methods_index.md)。实际调用的提示、答复、线程、命令、修订前失败和安装指纹见[本轮结构化回执](sci_routing_cases.json)。
+
+### 已安装状态
+
+- 唯一编排入口 `sci`；两逻辑领域 `biomedical / ai`，无第二层领域编排。全局21个角色、12份契约及原图形validator共34文件，全部安装SHA与候选一致；32文件更新，13个旧AI角色/契约移除，无兼容入口。
+- 两领域共用问题、来源、分析执行、写作、审校和学习接口；临床/Meta、组学及AI评测/系统/理论/安全/HCI按实际问题分流。未知领域保留 `domains: []`；调用共享ML角色不自动追加AI领域。医学与AI均可进入同一NSFC工作稿契约。
+- 学习库346条唯一正式记录（生医325、AI21），102个稳定方法条目；根索引与三种公共模板统一维护。已学、源码审阅、示例运行和项目验证分开，未知日期/研究设计未补造。
+- 图形共用真实性、可追溯性和可读性要求；生医物理尺寸/字体规则单独加载，AI按项目或venue样式。此次没有新增科研管线、运行科研分析或重画图形。
+- Harness保留原包、入口和记忆路径，实际加载sci/sci_memory_evolver模型与规则。普通学习不触发gate；旧AI资格不代表医学准入。
+
+### 已完成的检查及边界
+
+| 检查 | 结果与范围 |
+| --- | --- |
+| 角色/契约/知识接口静态检查 | 13项PASS；安装后以正式目录再测PASS。只证明声明与引用，不能证明模型行为或硬沙箱 |
+| 学习目录行为测试 | 19项PASS；身份去重、两域单卡、分类不推断设计、未知日期、只读check和幂等 |
+| Harness离线测试 | 48项PASS；SDK模型参数、start/resume/turn权限传递、缺契约失败及candidate不能冒充champion。使用参数捕获，非SDK联网科研验证 |
+| 绘图入口与溯源测试 | 13项PASS；既有输入/recipe/来源回执边界；没有重新渲染图件 |
+| 目录与doctor | catalogue --check PASS；正式目录doctor --offline PASS；不把offline结果写成模型认证 |
+| 本地导航 | 366份现役文档、1027个本地链接存在性检查，无悬空；历史记录中的旧路径不改写 |
+| 保存边界 | 375文件SHA不变：228份原始sources/collections、109份图形实现/资产、18份Harness冻结资源/历史报告、20份正式memory |
+
+自动检查合计93项。生成器补齐survey、position_commentary、software_artifact、rebuttal的形式映射，不改变研究设计；方法表的AI新增行恢复为同一可渲染表格。独立审校指出的evolver字段与宿主JSON schema冲突已修正，实际调用仅按EVOLUTION_SCHEMA返回五字段，公共报告接口不再叠加。
+
+### 真实模型场景调用
+
+[固定场景](../../tests/sci_routing_scenarios.md)覆盖19项：母龄/非配对组学、单文库、跨组学坐标、Research Letter、读卡、新方法沉淀、临床生存、试验分母、临床预测、Meta、实验生物学、LLM预算、理论、系统、安全、HCI、医学AI及两领域NSFC。
+
+每项为独立CLI会话，实际请求候选配置的 `gpt-5.6-sol / xhigh`，采用 `read-only`、`approval_policy=never`、禁联网检索；均获得exit 0与turn.completed。它们注入准确候选指令，不冒充原生具名调用。
+
+结果是**首轮16项通过，3项修订后定向复测通过**。不能描述成19项均在最终同一契约快照跑过。复测三项的34文件启动快照逐一匹配最终安装候选；首轮错误和原答保留在结构化回执：
+
+| 场景 | 首轮问题 | 修订及复测 |
+| --- | --- | --- |
+| Research Letter | 工具已读取index.md，答案却误报缺失 | 定向读索引；截断/未读不等于MISSING；复测状态与工具一致 |
+| 新方法学习 | 未给领域却默认为生医 | 未定domains为空，继续共同学习流程；复测通过 |
+| 普通临床预测 | 因使用ML直接扩为双域 | 按科学问题与实际证据职责定领域；复测仅biomedical，防泄漏要求保留 |
+
+security预期由强制第二角色改为按需要加入evaluation，以遵守最小团队规则；授权、威胁、预算、留出测试和成功条件仍完整检查。systems回答自行提出10→30次重复及5%CI半宽，未有精度依据；本次通过只覆盖路由与状态边界，不认证完整统计协议。上述演练不证明真实科研有效性、长期模型质量或性能提升。
+
+### 安装后原生注册
+
+新CLI会话的工具枚举显示21个sci角色、无ai_research角色，并实际返回两个具名sci子任务：临床生存→sci_analyst；LLM公平评测→sci_evaluation。两次使用agent_type=sci、fork_turns=none，无模型覆盖。
+
+服务返回规范任务名，但没有独立agent id或子模型字段，因此二者记not_reported；CLI事件也没有导出完整spawn参数。父CLI请求gpt-5.6-sol/xhigh与磁盘配置不能替代服务端子模型证明。该项与前述指定模型的候选调用分别记录，不合并宣称“子模型已独立认证”。旧会话工具快照可能尚未刷新，后续在新会话调用SCI。
+
+### 资料保真与仍有的缺口
+
+4项既有PANDORA历史回执当前无法定位：`pandoraseq/implementation_20261011/README.md`、`scientific_validation.tsv`、`validation/enrichment_guard_preflight/README.md`和`pandoraseq/docs/methods_and_evidence.md`。相关卡保留历史路径与原数值，标明MISSING且本次未重新核验，不伪造新位置回执。其余实际源码/学习入口已经更新；冻结方案、来源缓存和历史运行路径作为当时证据保留。
+
+模型请求最初因Codex运行目录只读无法初始化；获得系统授权后启动，模型工具仍受read-only与never审批控制。全局安装另获授权，并在覆盖前核对36份原配置哈希；只处理研究角色家族。临时安装与调用脚本、候选及原配置副本在最终回执保存后清理，不保留迁移或旧入口。
+
+### 当前安装指纹
+
+| 文件（~/.codex/agents/） | SHA-256 |
+| --- | --- |
+| `sci.toml` | `e53d94efc91f01da77fb0ed20ea9070129db02267020768daeb617ed09ff6ca1` |
+| `sci_ai_contract.md` | `168e8fbe2825d3dafb33d00b56c7f5610b7ac405bacc634f9ac268220d9dffe1` |
+| `sci_analysis_contract.md` | `95bf9baada31525a6b6d2af0f2cd469754533b53ebecce93a1c598e31af3849e` |
+| `sci_analyst.toml` | `8bb0dae1fec1b2e2be486c7ce357f76de2381e094372d190953133e89f9a55f1` |
+| `sci_article_contract.md` | `af2d8b8b41dd391a0b649a5425b12441b42ecc7aae148d066dd8a0c477796e3f` |
+| `sci_biomedical_contract.md` | `0b2255b8ac8e611289cd9fd51fbe22f20ead0bad2fa095d883a909bd9ad736d6` |
+| `sci_biomedical_figure_contract.md` | `c9c878950a6631943b8e4f07ea2fde0cea9ca0e7da961fb288532fdd9b17f34c` |
+| `sci_core_contract.md` | `d7fe68aea7db6b5b79f5f01f7596f3c2ec84f56a7cba36ea06e98d01e8ee84fd` |
+| `sci_engineer.toml` | `e637b700e9b795185855c2664cc9a620101ebba61b2d4fc097871e3a75347bc7` |
+| `sci_epigenomics.toml` | `af4465e61556fd5b2e99bf81239adca31cc5ba45384ed9878d7099c915e06ed7` |
+| `sci_evaluation.toml` | `a5db3a2efd3ac8227abb4681842d31fefcbb0448470121c6a152cbb3183f6221` |
+| `sci_evidence.toml` | `bd9290d8bfaf1f72bdc592e1fbc99ec8ba71ed47d3a8794112d7dd736f246fe1` |
+| `sci_figure_contract.md` | `f57afedd827d7d951e96f1efa6268bc6171b26f0e45a89eab6bb2a7000d022fb` |
+| `sci_harness_contract.md` | `4b5aa7525032b8799b496c14cf5985b696ca4fbea93dccbb01af7d9ae11556ec` |
+| `sci_hci.toml` | `92b86baf379f4741fed980c62b02cffa55220defaa8f4a32e274d41d0e98f215` |
+| `sci_manuscript_typography_contract.md` | `2aef8e0ab9dc9461ed00a5a13fffe43ff0ad9756c6c8883090d2c3c5b1449637` |
+| `sci_memory_evolver.toml` | `3ad5e665c021d58c10a17a746da17a8c607c71ac5330814c5858746c7f0e2fc9` |
+| `sci_metabolomics.toml` | `1a0537eecea275ff4420892ff10446ac1af06257bf8377f41d391006f0bad90d` |
+| `sci_ml.toml` | `8966eac91bc9ac8f48881a9e9ed73ff1e8f91d16248180ab5061fbb01a312f01` |
+| `sci_molecular_modeling.toml` | `ca2542f42d835486adecf6cb636065b44a92eddcbcaf2a31ecee23845ba6c90c` |
+| `sci_multiomics.toml` | `dbb1a5be1f8b668e683d7d70432b9a220b8ad2f2e4e3d7682c659e877aa2cc0b` |
+| `sci_network_pharmacology.toml` | `810c78b8e6d63cd8cc289f86be47928cd2dbcb83803113e4ebdfd34272c9b252` |
+| `sci_nsfc_contract.md` | `10938d3312977662ba75a7b135facc7e4f2f10d2eac054e8b239a0b596ae7141` |
+| `sci_review_figure_contract.md` | `0d4ff96cafd6f6dde1f2ebf7b5449ba49275a11e89c03cd5d0cc66051dd5eac9` |
+| `sci_review_writing_contract.md` | `ae1b0634b4028d4ec4eed7b5323650d40b0d5bb9879eeb80a6afbd44045d5510` |
+| `sci_reviewer.toml` | `a206f717235ce9ac9ffa24a599b163e8fe772d71fd2e61eeac5aae05176a67c0` |
+| `sci_security.toml` | `1ad34825590f3d71b89716ae32cb845c1146df137fdc8eed993077785b247e6e` |
+| `sci_singlecell.toml` | `79573476a34be03d4b5136be60af9c1222164d6053d847941002056882753c4c` |
+| `sci_spatialomics.toml` | `6705910b00ce15c6c5daa4853bd7945d296bcaf1e20faf2d57f1683ddffe4902` |
+| `sci_systems.toml` | `49b68f7f4bc20307863484a04162e4a30a4f0ede6a24ef83a2b4c4a4381ca58e` |
+| `sci_theory.toml` | `3b08b4b09a67f88d73b5e0830fb7e689fd743c56458484edac2ff0671a03e1b8` |
+| `sci_transcriptomics.toml` | `21cde04b0a20c5821d0051c7db24f7c093244c194e32a7009aa2bd3abd946ff6` |
+| `sci_writer.toml` | `78fad085da5c827cfabe520145f856b1aa95ebc595ad547f1896b039a99aa0d7` |
+| `validate_sci_figures.py` | `8dd081be29478edc6fb9583bc4b5412fe595c923cf1a6ac8df44d24fffab386a` |
+
+## 2026-10-14历史核验（原记录保留）
+
+下文的角色数量、哈希及默认模型演练仅表示当时状态。旧记录中“reviewer只读”属于当时TOML声明检查，不能据此证明实际进程沙箱；当前权限以本轮真实运行器设置和上述边界为准。
+
 # SCI 路由与学习入口核验
 
 核验日期：2026-10-14。状态：配置安装及本地验收通过。范围为 SCI 规则分工、学习导航、方法到绘图实现的连接；未执行真实项目分析或重新绘制科研图件。

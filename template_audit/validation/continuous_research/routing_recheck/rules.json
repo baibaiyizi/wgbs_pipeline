@@ -1,0 +1,140 @@
+{
+  "candidate": {
+    "sci.toml": {
+      "source_sha256": "b72cc93086078e8604b8e2e5a2c7fde007a1d2cb7a0a65d0d1d93d6d45a22970",
+      "view_sha256": "52c6d56f44529ac6a60ed212e2c4cc63a992a3af5d5f99d1bf8eaf941fb98a59"
+    },
+    "sci_ai_contract.md": {
+      "source_sha256": "168e8fbe2825d3dafb33d00b56c7f5610b7ac405bacc634f9ac268220d9dffe1",
+      "view_sha256": "168e8fbe2825d3dafb33d00b56c7f5610b7ac405bacc634f9ac268220d9dffe1"
+    },
+    "sci_analysis_contract.md": {
+      "source_sha256": "cd1887d8bc7253ba6a36d241a52c93343ce2210323cff99a0bdadaebe247a18a",
+      "view_sha256": "cd1887d8bc7253ba6a36d241a52c93343ce2210323cff99a0bdadaebe247a18a"
+    },
+    "sci_analyst.toml": {
+      "source_sha256": "f6cd81f2c2e4e4888d99c1e4068019b5dfb853ef5b38e9b21ad12ea6d86c37c8",
+      "view_sha256": "f07d3d7fffa9acaa2946ba0156c6f0f1b12f0ae4640a8960172c8b0a89557a0f"
+    },
+    "sci_article_contract.md": {
+      "source_sha256": "c1ba1b7a5b367759f41f779bfdb98af741969c6bca8acb8340873b6e0751dc49",
+      "view_sha256": "c1ba1b7a5b367759f41f779bfdb98af741969c6bca8acb8340873b6e0751dc49"
+    },
+    "sci_biomedical_contract.md": {
+      "source_sha256": "0b2255b8ac8e611289cd9fd51fbe22f20ead0bad2fa095d883a909bd9ad736d6",
+      "view_sha256": "0b2255b8ac8e611289cd9fd51fbe22f20ead0bad2fa095d883a909bd9ad736d6"
+    },
+    "sci_biomedical_figure_contract.md": {
+      "source_sha256": "96a0c9e4d0db5c4f81121068e4eaded0a5769855e4afe03c44c97fc2c90b2e9a",
+      "view_sha256": "aeb4ff74d39f1dd766a8baabc2b69f5283f2440bc10825735e126b2b1e62420f"
+    },
+    "sci_core_contract.md": {
+      "source_sha256": "9f90786a4443b90d913c5bc3f3a934333f5e2ae8c76616d0b07c188d5a1512d9",
+      "view_sha256": "a376fc6304f64ec6357ebf7742c4d90101cc4b08b584b6f00ce1bfec10a872d0"
+    },
+    "sci_engineer.toml": {
+      "source_sha256": "bda97fbbe76b4fd749c137587b064e88c0f2616c1cadf50225955ef9aaf7a9da",
+      "view_sha256": "3118880dc720fd3168ffdfc9e233c53766e9c21415f954cbc32dba5acd51b06d"
+    },
+    "sci_epigenomics.toml": {
+      "source_sha256": "36b735d0e22915534f0364992dfdf355430934d593a3e0307c2530ec5084f1df",
+      "view_sha256": "532c07b6dadf61ae0784aadb3130626873e34a675834c3b4c5bf80e458fe4d44"
+    },
+    "sci_evaluation.toml": {
+      "source_sha256": "1c46508ab647e04b9b2500c5983caec04be9bcc5ceb0966a37cf8eb2e8f65192",
+      "view_sha256": "4421e2cda33e8d4b64b17d86fca8707351de388ff10d0aaf96f76a9126d26a28"
+    },
+    "sci_evidence.toml": {
+      "source_sha256": "ca5b0522efa4d87132c364c51b4f406510461f398f5234a56e6d45b51b3def70",
+      "view_sha256": "ef9c4f345b71b9af88bd9e164873844fcb98cef5926be578b5f23b94ff4afaa5"
+    },
+    "sci_figure_contract.md": {
+      "source_sha256": "c3d896c962ef1eef0ca13a6c393333f18a4b746709407a96cf973ed35a7f3511",
+      "view_sha256": "c3d896c962ef1eef0ca13a6c393333f18a4b746709407a96cf973ed35a7f3511"
+    },
+    "sci_harness_contract.md": {
+      "source_sha256": "b73cb8da3dbc93aba6ea2817554c1d753e2ad56bc7cc0aae7883a1ff55ccc8af",
+      "view_sha256": "b73cb8da3dbc93aba6ea2817554c1d753e2ad56bc7cc0aae7883a1ff55ccc8af"
+    },
+    "sci_hci.toml": {
+      "source_sha256": "58a747d767007285d743dce8f294b64840f5381b054ece8bd9eaa59a64959134",
+      "view_sha256": "e0b594bf39c21e7aac5ad505041cfaada5379ac6b56aa217d9b53cd155dd0ba1"
+    },
+    "sci_manuscript_typography_contract.md": {
+      "source_sha256": "8bbcd2fc4c002b77bac6a2a02b8334b7a19e6e5ea89fe1d822f55e960265382d",
+      "view_sha256": "8bbcd2fc4c002b77bac6a2a02b8334b7a19e6e5ea89fe1d822f55e960265382d"
+    },
+    "sci_memory_evolver.toml": {
+      "source_sha256": "50eb3c500e29f311235ac5ac765626c564d7c2d8357f82f1278f46f6672ffe1e",
+      "view_sha256": "1a5486c90ceef629088f44302e136247a6c08ff51758f42b1a0adae43b70eb75"
+    },
+    "sci_metabolomics.toml": {
+      "source_sha256": "f839542751eeb67651dee617786ea3f59c9437b923ee0c202c9722aef2513f92",
+      "view_sha256": "bb89f287c29feb673ad45fb5de0f75867b88d1bfc854278a29f65ff4d00f1b63"
+    },
+    "sci_ml.toml": {
+      "source_sha256": "b028b8dd13455c7ae6a57a5a234f5f4b0c986f3c6949b04e62a83bd6eb618565",
+      "view_sha256": "87aa46894de2243596171e88fe0d4b131739fd1300a4229b84aefdbefdf9f082"
+    },
+    "sci_molecular_modeling.toml": {
+      "source_sha256": "e8d0e31c905e25e299b4edd6106908d08a9429c48b3383bbcb6d61ed55294f08",
+      "view_sha256": "af501451c20e8e561fe32fb0fc12d0cb7839aad3a6395aed68277b49f085197d"
+    },
+    "sci_multiomics.toml": {
+      "source_sha256": "a54ef66c17ce66328001fe561b19e3481f7411cd532be241318bef846b361c31",
+      "view_sha256": "ba4f4aa4a4255c233b3f29ab6d13d65aa7aff8294b0b1a33b4873de9b79fe1ba"
+    },
+    "sci_network_pharmacology.toml": {
+      "source_sha256": "81c2378974617bd5f69026a1ce14aa813c3fa4651e5f0956eeaeee9295643620",
+      "view_sha256": "9e9a38570957ebd7c4a142f299d36d21746f1b7834a31b174af320c1330e7953"
+    },
+    "sci_nsfc_contract.md": {
+      "source_sha256": "9ff2adf573b80a43117f995a7a7d93937cd12afc7f87bd58a062ed3f0a7e3f67",
+      "view_sha256": "9ff2adf573b80a43117f995a7a7d93937cd12afc7f87bd58a062ed3f0a7e3f67"
+    },
+    "sci_review_figure_contract.md": {
+      "source_sha256": "0d4ff96cafd6f6dde1f2ebf7b5449ba49275a11e89c03cd5d0cc66051dd5eac9",
+      "view_sha256": "f8d976e13eaf885409deb1480b80a5d4bce3be27cf45a5b70261f7cd1b4ebc9d"
+    },
+    "sci_review_writing_contract.md": {
+      "source_sha256": "a47f8d17be364054a7b97fa8e12fb506537063ef3cec55d856839271ec86bf67",
+      "view_sha256": "a47f8d17be364054a7b97fa8e12fb506537063ef3cec55d856839271ec86bf67"
+    },
+    "sci_reviewer.toml": {
+      "source_sha256": "28381e2b1fa043ed80eda3135295be450795ec68e75b968db873bf80b084aa3c",
+      "view_sha256": "7ab47274930a4e8a5e639bb946889c1cd86e1d7201ba4a1c49e903372243424e"
+    },
+    "sci_security.toml": {
+      "source_sha256": "e21c4ef3a0a60279b486535570b0df0bf7cbbfc3dd528f518346db82d0661d9a",
+      "view_sha256": "59d7d5ee4f9ea6c6eeb14996f1d9fb715331c17c136e4f9d7f1268b3d1d15cce"
+    },
+    "sci_singlecell.toml": {
+      "source_sha256": "1ac4ba83b4246092f827f8e626d54a5a44472ec335f5f69abfc6c726833b641a",
+      "view_sha256": "9ef692a7d75b07fe9e6fa9ffacb56ac4c5d85b93c23ebdfb54aa3e9b3b74aba3"
+    },
+    "sci_spatialomics.toml": {
+      "source_sha256": "5bb76e90a1a75072d0f1b7cdf87cd1770a03c1618c2e5f06f1d2abe1b563f007",
+      "view_sha256": "053bfef192e8aab6d7cf8b79357eaa0bc17d80a3903a5609177931fc1dc0cec9"
+    },
+    "sci_systems.toml": {
+      "source_sha256": "72ee85ca20ce4c2e7889fb3db4bbed1576090d92fd42080bedf67b18a270df27",
+      "view_sha256": "ab564f1cfb66cc20b56f77b8f802beeb8a7664c5062f63e417247c8ce91bb035"
+    },
+    "sci_theory.toml": {
+      "source_sha256": "412ab8e0899cd3a356bc23e2e29525c865eae27a89b3cc5467547a7e1a16530e",
+      "view_sha256": "d1a86c90d4cf9e8d9ca67daf007ec645e673df821aabe8e2c602f05e43c489d2"
+    },
+    "sci_transcriptomics.toml": {
+      "source_sha256": "ac9f94390a52f91889b96001515ae2023aef16c0537c886a32dbd8951d54afba",
+      "view_sha256": "8ff44d0fe54cd3ef5489a4c8c416501eba9680ecc279313ddff3bd3c1771023f"
+    },
+    "sci_writer.toml": {
+      "source_sha256": "2693745e7294b03342ae3b90eb6d40de2bf438ae92096dea381d705eea37c4bb",
+      "view_sha256": "29a63a9b52609b0012157f0e143eae61db43b6eb485e94fbc2b2b530ee64d449"
+    },
+    "validate_sci_figures.py": {
+      "source_sha256": "8dd081be29478edc6fb9583bc4b5412fe595c923cf1a6ac8df44d24fffab386a",
+      "view_sha256": "8dd081be29478edc6fb9583bc4b5412fe595c923cf1a6ac8df44d24fffab386a"
+    }
+  }
+}

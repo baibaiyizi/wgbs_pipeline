@@ -1,0 +1,61 @@
+{
+  "analysis_status": "recomputed_public_spatial_objects",
+  "paper": "https://doi.org/10.1038/s41556-024-01469-w",
+  "input_url": "https://ndownloader.figshare.com/files/47332417",
+  "input_sha256": "9eec4642250d060d662d808f2d4b7b35f02d625d0f7489ce1fb6118b3d9b5b5e",
+  "input_bytes": 703850492,
+  "metadata_url": "https://raw.githubusercontent.com/saezlab/lianaplus_manuscript/37c712d280ed4f6ef55cd17490366c2f062ee513/notebooks/spot_calling/visium_meta.csv",
+  "metadata_sha256": "0d249512f70415f3f3e9f3b9985b74e799209379e0c47e1ed38a2f14e60df13a",
+  "data_license": "CC BY 4.0",
+  "code_repository": "https://github.com/saezlab/lianaplus_manuscript",
+  "code_commit": "37c712d280ed4f6ef55cd17490366c2f062ee513",
+  "code_license": "GPL-3.0",
+  "source_notebooks": [
+    "notebooks/kuppe/1.Pre_x_NMF.ipynb",
+    "notebooks/kuppe/2.ColocCTs.ipynb",
+    "notebooks/kuppe/7.Plots.ipynb"
+  ],
+  "input_md5_verified": "f6e0932c8b6494f0a50d2e3534b0504a",
+  "n_slides": 28,
+  "n_spots": 91205,
+  "n_lr_pairs": 819,
+  "parameters": {
+    "min_genes": 400,
+    "min_cells": 5,
+    "target_sum": 10000,
+    "spatial_bandwidth": 150,
+    "spatial_cutoff": 0.1,
+    "lr_min_nonzero_proportion": 0.1,
+    "lr_min_slides": 5,
+    "nmf_rank": 5,
+    "nmf_rank_source": "Paper Results: LIANA+ infers intercellular programmes from spatial data; Fig.5b; source notebook 1.Pre_x_NMF.ipynb final five-factor scores",
+    "nmf_rank_selection": "fixed to published five factors; elbow sweep not rerun",
+    "nmf_seed": 1337,
+    "nmf_max_iter": 400,
+    "MISTy_model": "LinearModel",
+    "MISTy_bypass_intra": true
+  },
+  "scope": "spatial LR / fixed-rank NMF / linear MISTy rerun; no pseudobulk DE, pathway enrichment, causal network or rank re-selection",
+  "versions": {
+    "liana": "1.10.0",
+    "scanpy": "1.12.4",
+    "anndata": "0.12.3",
+    "numpy": "2.3.3",
+    "scipy": "1.16.2",
+    "scikit-learn": "1.7.2"
+  },
+  "outputs": {
+    "lr_resource.tsv": "ea49a7c3780224f19cfc79974df977179eb18741910c541ba289bb2e93017096",
+    "misty_slide_metrics.tsv": "2e958e048ae4ee13de0d0faeb2e01fd8d815fc4c905e47a795dd5b949429b083",
+    "samples.tsv": "b578fd2ee37f9bcf0e92aca7ef1cb15d194a0d6156310f608ba54ec91625f70c",
+    "misty_slide_interactions.tsv": "c23a07c0b7a67d9a8de77c9a36f6573ac2ad419c5efca2697928cde6bf9af3b3",
+    "spatial_ACH0014.tsv": "0c5435678633147151cd7db95af0d8c411dbceedfd3457cdfe43637ab7dc35de",
+    "ct_interactions.tsv": "5986e0968b2ca5648c4642d6119b6defb5e2bcb6b9f799095a9c770cccdf2a34",
+    "factor_samples.tsv": "e30fd70ef5ca7b6d239e0c3ee1185d26a03a7e309683bd309f7abb48204c5e8e",
+    "lr_loadings.tsv": "768897705c6cd04a9fa4dca9b7cbc622070ac9ce7222165b682dc557f4abdb49"
+  },
+  "analysis_producer_sha256": "5de7b628de946e9d230a771b1edd90436c22dd35c04425cb09ef1f7d5582b096",
+  "started_at_utc": "2026-10-16T09:19:07.923474+00:00",
+  "completed_at_utc": "2026-10-16T09:26:15.284924+00:00",
+  "producer_identity_status": "captured_at_execution_start_and_verified_at_completion"
+}

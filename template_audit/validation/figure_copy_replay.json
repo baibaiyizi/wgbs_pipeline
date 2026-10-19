@@ -1,0 +1,203 @@
+{
+  "status": "PASS",
+  "completed_sets": [
+    {
+      "set": "cellbench",
+      "exit_code": 0,
+      "network": "socket connect and DNS blocked by audit hook",
+      "cwd": "/",
+      "snapshot_rows": 116,
+      "copied_sources_validated": true,
+      "runtime_code_within_copy": [
+        "sets/cellbench/run.py",
+        "scripts/figurekit.py",
+        "scripts/figure_style.py",
+        "config/figure_style.json",
+        "sets/cellbench/prepare.py",
+        "scripts/public_data.py"
+      ],
+      "png_sha256": "a6b9990e0f74a63165e8955fa4ea17d7328bceb8406b3b0e818cdbf74cb77bbb",
+      "matches_central_png": true,
+      "geometry": {
+        "minimum_visible_font_pt": 7.0,
+        "small_text": [],
+        "text_outside_canvas": []
+      },
+      "producer_sha256": "f1858fd98e0149e94388a34dbd431b4474cb8f61546d474ada8cba010a209961"
+    },
+    {
+      "set": "clinical",
+      "exit_code": 0,
+      "network": "socket connect and DNS blocked by audit hook",
+      "cwd": "/",
+      "snapshot_rows": 116,
+      "copied_sources_validated": true,
+      "runtime_code_within_copy": [
+        "sets/clinical/run.py",
+        "scripts/figurekit.py",
+        "scripts/figure_style.py",
+        "config/figure_style.json",
+        "sets/clinical/prepare.py",
+        "scripts/public_data.py"
+      ],
+      "png_sha256": "dcf8ed95784edc37f29d368347b9073ca8fe762b25340c80ee794718b2115bad",
+      "matches_central_png": true,
+      "geometry": {
+        "minimum_visible_font_pt": 7.0,
+        "small_text": [],
+        "text_outside_canvas": []
+      },
+      "producer_sha256": "c2541f1a4aaae8ad338b63eb7b1428e27c54e3cf480dd2a827d84f866281d1eb"
+    },
+    {
+      "set": "tcga",
+      "exit_code": 0,
+      "network": "socket connect and DNS blocked by audit hook",
+      "cwd": "/",
+      "snapshot_rows": 116,
+      "copied_sources_validated": true,
+      "runtime_code_within_copy": [
+        "sets/tcga/run.py",
+        "scripts/figurekit.py",
+        "scripts/figure_style.py",
+        "config/figure_style.json",
+        "sets/tcga/prepare.py",
+        "scripts/public_data.py"
+      ],
+      "png_sha256": "92334320f34a9b53bd4a96d81e771e3e481857adc3b4b5c4676f7a487da83c11",
+      "matches_central_png": true,
+      "geometry": {
+        "minimum_visible_font_pt": 7.0,
+        "small_text": [],
+        "text_outside_canvas": []
+      },
+      "producer_sha256": "ba53ca0e475e6c525b41b7643927308c28b2f5daa41fcdcf46d58118a062c0b2"
+    },
+    {
+      "set": "mowgli",
+      "exit_code": 0,
+      "network": "socket connect and DNS blocked by audit hook",
+      "cwd": "/",
+      "snapshot_rows": 116,
+      "copied_sources_validated": true,
+      "runtime_code_within_copy": [
+        "sets/mowgli/run.py",
+        "scripts/figurekit.py",
+        "scripts/figure_style.py",
+        "config/figure_style.json",
+        "sets/mowgli/prepare.py",
+        "scripts/public_data.py"
+      ],
+      "png_sha256": "e8173eb593b5d0dd7bb1c794e55c637cec3faa44deacca6b49f8bfc9ef5f9171",
+      "matches_central_png": true,
+      "geometry": {
+        "minimum_visible_font_pt": 7.0,
+        "small_text": [],
+        "text_outside_canvas": []
+      },
+      "producer_sha256": "1cc99cf708176c11bd5c06a14dbb3083ea833b25e56a7ca77c004403427d9856"
+    },
+    {
+      "set": "diamond",
+      "exit_code": 0,
+      "network": "socket connect and DNS blocked by audit hook",
+      "cwd": "/",
+      "snapshot_rows": 116,
+      "copied_sources_validated": true,
+      "runtime_code_within_copy": [
+        "sets/diamond/run.py",
+        "scripts/figurekit.py",
+        "scripts/figure_style.py",
+        "config/figure_style.json",
+        "sets/diamond/prepare.py",
+        "scripts/public_data.py"
+      ],
+      "png_sha256": "5ba175e620d75549b007038b40c588a439cb0983a1cfafbc49620bae2faebbde",
+      "matches_central_png": true,
+      "geometry": {
+        "minimum_visible_font_pt": 7.0,
+        "small_text": [],
+        "text_outside_canvas": []
+      },
+      "producer_sha256": "b04dc45399f7b184ccb1368ca2f162f779ef949b1b74111dbe6bbb0e58e6924e"
+    },
+    {
+      "set": "ladder",
+      "exit_code": 0,
+      "network": "socket connect and DNS blocked by audit hook",
+      "cwd": "/",
+      "snapshot_rows": 116,
+      "copied_sources_validated": true,
+      "runtime_code_within_copy": [
+        "sets/ladder/run.py",
+        "scripts/figurekit.py",
+        "scripts/figure_style.py",
+        "config/figure_style.json",
+        "sets/ladder/prepare.py",
+        "scripts/public_data.py"
+      ],
+      "png_sha256": "1baa16c18be2a24b56ce557cdc5a6581fa0153b72322dd48880c2dc13ba5c260",
+      "matches_central_png": true,
+      "geometry": {
+        "minimum_visible_font_pt": 7.0,
+        "small_text": [],
+        "text_outside_canvas": []
+      },
+      "producer_sha256": "099f057ff97349a67256947cc5b44f60dcd83ff2575b88fc70518b73d62c9d18"
+    },
+    {
+      "set": "cellrank",
+      "exit_code": 0,
+      "network": "socket connect and DNS blocked by audit hook",
+      "cwd": "/",
+      "snapshot_rows": 117,
+      "copied_sources_validated": true,
+      "runtime_code_within_copy": [
+        "sets/cellrank/run.py",
+        "scripts/figurekit.py",
+        "scripts/figure_style.py",
+        "config/figure_style.json",
+        "sets/cellrank/prepare.py",
+        "sets/cellrank/summarize.py",
+        "sets/cellrank/data/analysis_receipt.json",
+        "sets/cellrank/data/summary_receipt.json",
+        "sets/cellrank/data/execution_receipt.json"
+      ],
+      "png_sha256": "73ed3422592afc9f1a837c7498f01eb4de58f48e71b9f8a3664c0a7229843ecf",
+      "matches_central_png": true,
+      "geometry": {
+        "minimum_visible_font_pt": 7.0,
+        "small_text": [],
+        "text_outside_canvas": []
+      },
+      "producer_sha256": "ebe0520e5d56f5bdb34ddef0d0723f28a8d3a54a4d7927b0960ab01a2a518462"
+    },
+    {
+      "set": "liana",
+      "exit_code": 0,
+      "network": "socket connect and DNS blocked by audit hook",
+      "cwd": "/",
+      "snapshot_rows": 117,
+      "copied_sources_validated": true,
+      "runtime_code_within_copy": [
+        "sets/liana/run.py",
+        "scripts/figurekit.py",
+        "scripts/figure_style.py",
+        "config/figure_style.json",
+        "sets/liana/prepare.py",
+        "sets/liana/data/analysis_receipt.json",
+        "sets/liana/data/execution_receipt.json"
+      ],
+      "png_sha256": "bcfe8fdec9c527346cd0c82c1ef1bd3a8f95bb3a221e8c0973688c47fc63b3ae",
+      "matches_central_png": true,
+      "geometry": {
+        "minimum_visible_font_pt": 7.0,
+        "small_text": [],
+        "text_outside_canvas": []
+      },
+      "producer_sha256": "c8cd3f947aff3be8552d64ea27314282c586911b1adf5cd2e12341d884ca46d4"
+    }
+  ],
+  "pending": [],
+  "temporary_copies_removed": true
+}

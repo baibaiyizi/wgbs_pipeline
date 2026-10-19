@@ -1,0 +1,106 @@
+[
+  {
+    "arm": "candidate",
+    "case": "rewrite",
+    "status": "completed",
+    "usage": {
+      "last": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 20864,
+        "inputTokens": 25128,
+        "outputTokens": 163,
+        "reasoningOutputTokens": 141,
+        "totalTokens": 25291
+      },
+      "modelContextWindow": 258400,
+      "total": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 32128,
+        "inputTokens": 46135,
+        "outputTokens": 363,
+        "reasoningOutputTokens": 249,
+        "totalTokens": 46498
+      }
+    },
+    "duration_ms": 37929,
+    "error": null
+  },
+  {
+    "arm": "candidate",
+    "case": "caption",
+    "status": "completed",
+    "usage": {
+      "last": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 20864,
+        "inputTokens": 25085,
+        "outputTokens": 377,
+        "reasoningOutputTokens": 314,
+        "totalTokens": 25462
+      },
+      "modelContextWindow": 258400,
+      "total": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 32128,
+        "inputTokens": 46142,
+        "outputTokens": 485,
+        "reasoningOutputTokens": 314,
+        "totalTokens": 46627
+      }
+    },
+    "duration_ms": 19534,
+    "error": null
+  },
+  {
+    "arm": "candidate",
+    "case": "embed",
+    "status": "completed",
+    "usage": {
+      "last": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 25600,
+        "inputTokens": 28694,
+        "outputTokens": 378,
+        "reasoningOutputTokens": 242,
+        "totalTokens": 29072
+      },
+      "modelContextWindow": 258400,
+      "total": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 57728,
+        "inputTokens": 75490,
+        "outputTokens": 908,
+        "reasoningOutputTokens": 384,
+        "totalTokens": 76398
+      }
+    },
+    "duration_ms": 32789,
+    "error": null
+  },
+  {
+    "arm": "candidate",
+    "case": "design",
+    "status": "completed",
+    "usage": {
+      "last": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 46976,
+        "inputTokens": 50163,
+        "outputTokens": 1339,
+        "reasoningOutputTokens": 516,
+        "totalTokens": 51502
+      },
+      "modelContextWindow": 258400,
+      "total": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 144640,
+        "inputTokens": 184233,
+        "outputTokens": 2486,
+        "reasoningOutputTokens": 668,
+        "totalTokens": 186719
+      }
+    },
+    "duration_ms": 86914,
+    "error": null
+  }
+]

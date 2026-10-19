@@ -1,0 +1,163 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_LIMITATIONS",
+  "date": "2026-10-17",
+  "scope": [
+    "SCI active rules",
+    "central templates",
+    "corresponding sci_learning records"
+  ],
+  "real_project_reanalysis": false,
+  "new_skills": 0,
+  "new_agent_layers": 0,
+  "tests": {
+    "harness": {
+      "passed": 100,
+      "old_tests": 68,
+      "continuous_tests": 32,
+      "evidence": "../../../ai_research_harness/validation/continuous/tests.xml"
+    },
+    "public_analysis_modules": {
+      "composition_state": 14,
+      "stage_response": 8,
+      "effect_integration": 10,
+      "passed": 32,
+      "evidence": "public_analyses_review.json"
+    },
+    "final_catalogue_and_preview_tests": {
+      "passed": 19,
+      "find_template": 7,
+      "preview_catalog": 12,
+      "commands": [
+        "python3 -m unittest discover -s templates/figures/tests -p test_find_template.py -q",
+        "python3 -m unittest discover -s templates/figures/tests -p test_preview_catalog.py -q"
+      ]
+    },
+    "sci_configuration": {
+      "passed": 16,
+      "evidence": "config_install.json",
+      "installed_file_hashes_rechecked": 15
+    },
+    "learning_catalogue": {
+      "passed": 19,
+      "check_only_status": "PASS",
+      "records": 426
+    }
+  },
+  "independent_reviews": {
+    "public_analyses": "public_analyses_review.json",
+    "engine": "engine_review.json",
+    "unresolved_critical_or_major": 0
+  },
+  "live_model_evidence": {
+    "routing_turns": 20,
+    "routing_model": "gpt-6-astra",
+    "routing_effort": "ultra",
+    "routing_review": "routing_review.json",
+    "completed_tasks": [
+      {
+        "label": "cpu",
+        "run_id": "continuous-7c1b977f4959",
+        "status": "complete",
+        "usage_total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 781056,
+          "inputTokens": 938231,
+          "outputTokens": 18286,
+          "reasoningOutputTokens": 4702,
+          "totalTokens": 956517
+        },
+        "usage_completeness": "reported"
+      },
+      {
+        "label": "biomedical",
+        "run_id": "continuous-5da385c7ff93",
+        "status": "complete",
+        "usage_total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 726144,
+          "inputTokens": 865176,
+          "outputTokens": 12476,
+          "reasoningOutputTokens": 3930,
+          "totalTokens": 877652
+        },
+        "usage_completeness": "reported"
+      }
+    ],
+    "cpu_actual_stop_resume": {
+      "run_id": "continuous-7c1b977f4959",
+      "same_deadline": true,
+      "launches": [
+        1,
+        2,
+        2
+      ],
+      "attempt_counts": [
+        1,
+        1,
+        2
+      ],
+      "final_status": "complete"
+    },
+    "biomedical_live_scope": "Frozen statistical tables redrawn; statistics_recomputed=false",
+    "final_engine_live_rerun": false,
+    "evidence": "../../../ai_research_harness/validation/continuous/live_evidence_audit.json"
+  },
+  "catalogue": {
+    "entries": 920,
+    "kinds": {
+      "reference": 839,
+      "panel": 44,
+      "figure": 16,
+      "analysis": 21
+    },
+    "valid_public_preview_pairs": 11,
+    "historical_stale_previews": 24
+  },
+  "template_copy_verification": "copy_smoke.json",
+  "repository_learning": {
+    "fixed_commit_source_audits": 8,
+    "external_repositories_executed": 0,
+    "synthesis": "../../../../sci_learning/ai/syntheses/2026-10-17-continuous-research-mechanisms.md"
+  },
+  "limitations": [
+    "Three public examples validate their stated analysis contracts, not full raw-data reproduction of the papers",
+    "Kang condition/capture-library confounding retained; Maeda transitions descriptive; aorta cohorts unpaired with effect-level interpretation",
+    "20 routing turns are descriptive cases with four targeted retests, not universal cost or quality evidence",
+    "Live task receipts retain actual historical source versions; final recovery and usage fixes validated by fault injection and regression",
+    "Original AI qualification gate was not rerun or promoted",
+    "Existing historical STALE previews kept as historical evidence"
+  ],
+  "cleanup": {
+    "temporary_copy_removed": true,
+    "analysis_candidate_directories_removed": true,
+    "active_live_runners": 0,
+    "private_runtime_credentials_remaining": 0,
+    "staging_removed": true
+  },
+  "scoped_diff_check": "PASS",
+  "final_source_sha256": {
+    "copy_template.py": "0334d5a81f9899f76220779cf160a217b908dd509833aaaa9c4b77fa7be4820e",
+    "scrnaseq/composition_state/run.py": "dc0f7837921e7b84f9b15c2c107cc7a93a02c5c32f0335d860770070796d9d68",
+    "integration/multistage_rnaseq/scripts/stage_response.py": "c34a8837a660124a77aa37c1b39ea81361f9a2e17a489d363236dc7eb81686eb",
+    "integration/effect_level_multiomics/scripts/effect_integration.py": "161140a4dc0753f7825de22b3197f89309934232b1aca51b888f6c20703ca872",
+    "figures/scripts/composition_state.py": "b907b1e6de1a191d10e16ec900bed965b29312eb3088368bb817f9780259dfc5",
+    "figures/scripts/stage_effect.py": "2e794400fdb280c13936ce9d1bb2573d7ad38044fa3008e30afd0177bd4649ef",
+    "figures/scripts/effect_multiomics.py": "f98d2865e5d7e47237a5d252fa69f80908eb26e31d4424b20561456c59062cec",
+    "ai_research_harness/src/ai_research_harness/continuous.py": "eb5e12d7427246490db3ae4055febadba7fdf35808967331582ef0a9a87f5746",
+    "catalog.tsv": "8102dff88b7967e18af3b3fac2db62f419ae07cad3c1621924c990bbe218c8f7",
+    "figures/template_snapshot.tsv": "280712526c1c994f28c986110eeb1e286185987c3083c02cdc8a45d119bb513c"
+  },
+  "evidence_sha256": {
+    "config_install.json": "737105ed3b22bfac279cd37c5e22a307d29acffa812fc7153902daae8d4b660f",
+    "routing_review.json": "cf99db69005752579cc9a5c10ef9cbe18f64823e4d971ff4baa8e98b9225dcdf",
+    "public_analyses_review.json": "4adf15c323a86541073c2ea816b0e07d71ca0bf43d47b1f4f380ad1fb4c79b5f",
+    "engine_review.json": "6949f5214d2296972f2ac43be59b7ff32556bc98bb09f626b99268f41ca5a05c",
+    "copy_smoke.json": "b2f3d579f030a690a1982548ea2627c90123b6af9b36dfe57a4c928873b59809"
+  },
+  "original_status_snapshot_sha256": {
+    "workspace_status_before.txt": "858f6c979fe3f0088aff4963b37b6a5a1303ca28e602b5a81aa9cf31e1b1c6d6",
+    "templates_status_before.txt": "1eab25a66f9b5315d5528cd9b7500e968c92a41c98eb62974e6d8bc2b953fb2f"
+  },
+  "local_links_checked": 51,
+  "local_links_missing": 0
+}

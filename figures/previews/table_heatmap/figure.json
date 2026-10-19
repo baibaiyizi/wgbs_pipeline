@@ -1,0 +1,47 @@
+{
+  "receipt_schema": "table-figure-v1",
+  "status": "COMPLETED",
+  "statistics_recomputed": false,
+  "data_kind": "synthetic_fixture",
+  "visual_review": "NOT_CHECKED",
+  "scientific_validation": "NOT_CHECKED",
+  "input_sha256": {
+    "input.tsv": "d134d3db5d6ab53d6b83f5943ebcbe37f0677121fdf64bbf2c8ecd42039d9899",
+    "source.tsv": "d134d3db5d6ab53d6b83f5943ebcbe37f0677121fdf64bbf2c8ecd42039d9899"
+  },
+  "script_sha256": "61103212bce80413430d8b5795d1e84f0fa5fc0ff74f5066a9e43d94bcdb26d7",
+  "font_sha256": "36efda825bcd7d1de846204c3adad51ced9d9b5cb7df571fb33edc21207e324a",
+  "font_path": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+  "dpi": 300,
+  "input_rows": 12,
+  "plotted_rows": 12,
+  "display_transformation": "display supplied values without normalization or clustering",
+  "parameters": {
+    "kind": "heatmap",
+    "input": "/home/h1028/workspace/templates/figures/examples/table_heatmap.tsv",
+    "outdir": "/home/h1028/workspace/templates/figures/previews/table_heatmap",
+    "title": "Synthetic example: heatmap",
+    "value_label": "Synthetic intensity (a.u.)",
+    "x_label": null,
+    "interval_label": null,
+    "scope": "descriptive",
+    "data_kind": "synthetic_fixture",
+    "p_column": null,
+    "p_cutoff": null,
+    "effect_cutoff": null,
+    "top": 20,
+    "width_mm": 160,
+    "height_mm": 110,
+    "font": "Liberation Sans"
+  },
+  "versions": {
+    "python": "3.13.2",
+    "matplotlib": "3.10.6",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3"
+  },
+  "outputs": {
+    "figure.pdf": "c23e376724bdd889ef91c0a5b71496041f1e58f725c70461db5bd7c17cd017c0",
+    "figure.png": "8c900200638ded5e50e8d95284840dba8d02aaae08c6f579f4982a47b8c15021"
+  }
+}

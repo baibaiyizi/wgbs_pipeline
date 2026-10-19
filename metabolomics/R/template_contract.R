@@ -22,7 +22,7 @@ metabo_validate <- function(config_file, root, result_override=NULL) {
   if (any(c("subject_id","pair_id") %in% names(si))) stop("首版不支持配对或重复测量设计")
   files <- c(config_file,sample_file)
   if (cfg$input$mode == "peak_table") {
-    for (name in c("filled_table","feature_table")) if (is.null(cfg$input[[name]]) || !nzchar(cfg$input[[name]])) stop("input 缺少 ",name)
+    for (name in c("filled_table","detected_table","feature_table")) if (is.null(cfg$input[[name]]) || !nzchar(cfg$input[[name]])) stop("input 缺少 ",name)
     files <- c(files,resolve(cfg$input$filled_table),resolve(cfg$input$feature_table))
     if (!is.null(cfg$input$detected_table) && nzchar(cfg$input$detected_table)) files <- c(files,resolve(cfg$input$detected_table))
     peak <- read.csv(resolve(cfg$input$filled_table),check.names=FALSE)
@@ -31,11 +31,28 @@ metabo_validate <- function(config_file, root, result_override=NULL) {
     if (is.null(cfg$input$mzml_manifest)) stop("需要 mzml_manifest")
     path <- resolve(cfg$input$mzml_manifest); files <- c(files,path)
     m <- read.delim(path,stringsAsFactors=FALSE)
-    if (!all(c("file","sample","polarity") %in% names(m)) || !nrow(m) || anyNA(m) || anyDuplicated(m[c("sample","polarity")])) stop("mzML manifest 需要唯一 sample×polarity 及 file")
+    if (!all(c("file","sample","polarity","run_order","acquired_at") %in% names(m)) || !nrow(m) || anyNA(m) || anyDuplicated(m[c("sample","polarity")])) stop("mzML manifest 需要唯一 sample×polarity 及 file")
     if (!setequal(m$sample,si$sample) || !all(m$polarity %in% c("POS","NEG"))) stop("mzML manifest 样本或极性无效")
     for (pol in unique(m$polarity)) if (!setequal(m$sample[m$polarity==pol],si$sample)) stop("每个 polarity 必须覆盖全部纳入样本；不能将未采集极性填补为低丰度")
+    if (any(!is.finite(as.numeric(m$run_order))) || any(as.numeric(m$run_order)<=0)) stop("mzML manifest needs real run_order")
     mzfiles <- vapply(m$file,resolve,character(1)); if (any(!file.exists(mzfiles))) stop("缺少 mzML 文件")
     files <- c(files,mzfiles)
+    if (!is.null(cfg$input$xcms_cache_manifest) && nzchar(cfg$input$xcms_cache_manifest)) {
+      cache_file <- resolve(cfg$input$xcms_cache_manifest)
+      cache <- jsonlite::read_json(cache_file,simplifyVector=FALSE)
+      if (!identical(cache$status,"VERIFIED_CENTWAVE_OBIWARP_CACHE") || !setequal(names(cache$objects),unique(m$polarity))) stop("Invalid XCMS cache manifest")
+      check_hash <- function(path,expected) {
+        if (!file.exists(path) || !identical(digest::digest(file=path,algo="sha256",serialize=FALSE),expected)) stop("XCMS cache source SHA mismatch: ",path)
+      }
+      for (row in cache$sources) check_hash(resolve(row$path),row$sha256)
+      for (row in cache$objects) check_hash(resolve(row$file),row$sha256)
+      expected_raw <- unlist(cache$raw_files)
+      if (!setequal(names(expected_raw),mzfiles)) stop("Cached raw-file universe mismatch")
+      for (path in mzfiles) check_hash(path,expected_raw[[path]])
+      check_hash(sample_file,cache$sample_info_sha256)
+      check_hash(path <- resolve(cfg$input$mzml_manifest),cache$mzml_manifest_sha256)
+      files <- c(files,cache_file,vapply(cache$sources,function(x)resolve(x$path),character(1)),vapply(cache$objects,function(x)resolve(x$file),character(1)))
+    }
   }
   optfiles <- c(cfg$annotation$table,cfg$external_statistics_table,cfg$pathway$quantitative_table,cfg$pathway_enrichment_file)
   for (x in optfiles) if (!is.null(x) && nzchar(x)) files <- c(files,resolve(x))

@@ -7,6 +7,20 @@ from ai_research_harness.models import Receipt
 from ai_research_harness.sdk_adapter import SDKRunResult
 
 
+def write_agent_configs(directory: Path) -> Path:
+    from ai_research_harness.runtime import HARNESS_CONTRACTS, SCI_ROLES
+
+    directory.mkdir()
+    for name in SCI_ROLES:
+        (directory / f"{name}.toml").write_text(
+            f'name = "{name}"\ndescription = "fixture role"\n'
+            f'developer_instructions = "fixture instruction for {name}"\n', encoding="utf-8"
+        )
+    for filename in HARNESS_CONTRACTS:
+        (directory / filename).write_text(f"fixture contract {filename}\n", encoding="utf-8")
+    return directory
+
+
 class FakeBackend:
     def __init__(
         self,

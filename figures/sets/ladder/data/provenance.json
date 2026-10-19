@@ -1,0 +1,60 @@
+{
+  "schema": "public-figure-input-v1",
+  "prepared_utc": "2026-10-16T08:56:55.189350+00:00",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/tile-ai/Ladder/cf8d30c2502a3694d30c4df33c2d8dcd1f13a5cd/artifact/Figure8/paper_result/data_a100.py",
+      "repository": "tile-ai/Ladder",
+      "commit": "cf8d30c2502a3694d30c4df33c2d8dcd1f13a5cd",
+      "path": "artifact/Figure8/paper_result/data_a100.py",
+      "sha256": "6f210909f414a0e2257bf51f15ccab5dc2c415a184a598b63cd64ed71675c794",
+      "bytes": 3580,
+      "license": "MIT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tile-ai/Ladder/cf8d30c2502a3694d30c4df33c2d8dcd1f13a5cd/LICENSE",
+      "repository": "tile-ai/Ladder",
+      "commit": "cf8d30c2502a3694d30c4df33c2d8dcd1f13a5cd",
+      "path": "LICENSE",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "bytes": 1141,
+      "license": "MIT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tile-ai/Ladder/cf8d30c2502a3694d30c4df33c2d8dcd1f13a5cd/artifact/Figure8/README.md",
+      "repository": "tile-ai/Ladder",
+      "commit": "cf8d30c2502a3694d30c4df33c2d8dcd1f13a5cd",
+      "path": "artifact/Figure8/README.md",
+      "sha256": "cd95e76a9cb21b9d8c503c3089ce01fd9be490affc9896b36fc4513c971aa378",
+      "bytes": 2659,
+      "license": "MIT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tile-ai/Ladder/cf8d30c2502a3694d30c4df33c2d8dcd1f13a5cd/artifact/Figure8/plot_figures.py",
+      "repository": "tile-ai/Ladder",
+      "commit": "cf8d30c2502a3694d30c4df33c2d8dcd1f13a5cd",
+      "path": "artifact/Figure8/plot_figures.py",
+      "sha256": "124a30762c656cd084d719800d032abc62b71a74bbe32f2c607824bddb56b1c8",
+      "bytes": 27384,
+      "license": "MIT"
+    }
+  ],
+  "analysis": {
+    "status": "author_result_redraw",
+    "paper": "https://www.usenix.org/conference/osdi24/presentation/wang-lei",
+    "hardware": "NVIDIA A100; author paper_result",
+    "ratio": "Welder measurement / compared measurement, within identical model and workload",
+    "zero": "unsupported, never zero latency or infinite speedup",
+    "unit": "relative speedup only; no absolute unit inferred from conflicting artifact descriptions",
+    "scope": "LLAMA2/BLOOM are single-decoder benchmark proxies, not complete serving workloads",
+    "alias": "Bitter is the artifact's internal label for Ladder; display normalization documented",
+    "uncertainty": "No per-run repeated measurements supplied; no CI estimated"
+  },
+  "analysis_code": {
+    "prepare.py": "e2679d9481638c43e558ac2543803522845e8c906a2af8196ad2274fb93ff44b",
+    "public_data.py": "acf5cdac2bb0d8a5e8339dcc1556851bedaae8026286f97f8133080307661275"
+  },
+  "tables": {
+    "measurements.csv": "5e6944077779653ac506fcc14abfae5a94e340326ecdff697f124a31ce71ca19"
+  }
+}

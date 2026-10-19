@@ -1,0 +1,63 @@
+{
+  "schema": "public-figure-input-v1",
+  "prepared_utc": "2026-10-16T08:56:52.667133+00:00",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/eloialonso/diamond/5bcd1599755b4f2fae8e5e079e02f0728e174965/results/data/DIAMOND.json",
+      "repository": "eloialonso/diamond",
+      "commit": "5bcd1599755b4f2fae8e5e079e02f0728e174965",
+      "path": "results/data/DIAMOND.json",
+      "sha256": "1e23cb468204ed5a7076e94ac11c68011660dc84603875500e42ded74d970c22",
+      "bytes": 2585,
+      "license": "MIT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/eloialonso/diamond/5bcd1599755b4f2fae8e5e079e02f0728e174965/LICENSE",
+      "repository": "eloialonso/diamond",
+      "commit": "5bcd1599755b4f2fae8e5e079e02f0728e174965",
+      "path": "LICENSE",
+      "sha256": "dd560e2f73fe349c9b3ddcf74dd9e8757e414619a72ae07d06dfac4a0289c8f9",
+      "bytes": 1068,
+      "license": "MIT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/eloialonso/diamond/5bcd1599755b4f2fae8e5e079e02f0728e174965/README.md",
+      "repository": "eloialonso/diamond",
+      "commit": "5bcd1599755b4f2fae8e5e079e02f0728e174965",
+      "path": "README.md",
+      "sha256": "63a94d15dc894b1bc23d9ceb8f6da9eb74fd10536b34e6118b35876ad5fcced5",
+      "bytes": 8548,
+      "license": "MIT"
+    },
+    {
+      "url": "https://arxiv.org/html/2405.12399v1",
+      "repository": "arXiv:2405.12399",
+      "commit": "v1",
+      "path": "paper.html",
+      "sha256": "49e40a55a8224c0e18ca62e8507948114804ce3a77e2a5e879e5d560a9ee2d0d",
+      "bytes": 467370,
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "analysis": {
+    "status": "author_result_reanalysis",
+    "paper": "https://arxiv.org/html/2405.12399v1",
+    "normalization": "(score - Random) / (Human - Random), Table 1 anchors; no clipping",
+    "independent_unit": "independently trained reported run within game; 26 fixed benchmark tasks",
+    "bootstrap": "5000 stratified resamples; 5 runs resampled independently in each fixed game; seed 20261016; percentile 95% intervals",
+    "iqm": "25% trimmed mean of all game-run normalized scores (scipy.stats.trim_mean)",
+    "baseline_uncertainty": "unavailable; published point estimates only, not replicated to manufacture intervals",
+    "scope": "Author score redraw/reanalysis; no model training or environment rerun"
+  },
+  "analysis_code": {
+    "prepare.py": "778af696f29468d540f75b450eadb6baba62f0975a9462931303c5661d4a586a",
+    "public_data.py": "acf5cdac2bb0d8a5e8339dcc1556851bedaae8026286f97f8133080307661275"
+  },
+  "tables": {
+    "runs.csv": "4d56f249045d9811a67836fe9db413dffe45a1cdbf492de3fa5e7220e3d127c1",
+    "summary.csv": "c6fae1a14208c527b9bb0cca5a0267671259d44999b068323532eae4a6a92c7a",
+    "profile.csv": "7e94a5c498f3c2b3be2ad8973b7dca1e85afc74d67b73061d726b1e82a40d6e0",
+    "baselines.csv": "52b8c1ba5efc79bff12b1aba5d50f08712efdb58762784d53713021b269ea381",
+    "paper_table.csv": "4e9444d794f7af08809d4362d4d3e884c01b96d9ce29c8908812dfe903efb0a5"
+  }
+}

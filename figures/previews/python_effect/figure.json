@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETED",
+  "kind": "effect",
+  "rows": 8,
+  "input_sha256": "e5ddb44d6c228993ae7a5249b3527d56818be476e0e1e0ffe49d67a7f59a240f",
+  "script_sha256": "9ffa46f485a0ad008a1e902ad5a54df7e3b6c9e0057ffe10fa96909d160ff7eb",
+  "profile_id": "bluepink_semantic_v2",
+  "profile_sha256": "e22153228d724956351f4964f014e3720877d8591dbf4b5ecf61ab8a8183c227",
+  "value_label": "log2 effect (PFOS − vehicle); frozen 95% Welch CI",
+  "statistics_recomputed": false,
+  "outputs": {
+    "pdf": {
+      "path": "figure.pdf",
+      "sha256": "7037bd7f08b1d2c842e4998cd05421699605c598d02e8d334a615bd14ca530fc"
+    },
+    "png": {
+      "path": "figure.png",
+      "sha256": "7680503ee9a4def9a5d046ce806416e427dfc6f6ee4073354ca31f504578e512"
+    }
+  }
+}

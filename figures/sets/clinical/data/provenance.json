@@ -1,0 +1,62 @@
+{
+  "schema": "public-figure-input-v1",
+  "prepared_utc": "2026-10-16T08:56:43.843698+00:00",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/wzb-ipi/covid_vaccines_nmed/d71e2f5120bf43c83d802d9472f5b06e394a8909/3_rep_data/combined.csv",
+      "repository": "wzb-ipi/covid_vaccines_nmed",
+      "commit": "d71e2f5120bf43c83d802d9472f5b06e394a8909",
+      "path": "3_rep_data/combined.csv",
+      "sha256": "83fb46b57aa778288dd25deee78c742d5d267fb044b0d0109430342b20c877f1",
+      "bytes": 6193307,
+      "license": "public replication data; repository license not declared"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wzb-ipi/covid_vaccines_nmed/d71e2f5120bf43c83d802d9472f5b06e394a8909/2_tables.Rmd",
+      "repository": "wzb-ipi/covid_vaccines_nmed",
+      "commit": "d71e2f5120bf43c83d802d9472f5b06e394a8909",
+      "path": "2_tables.Rmd",
+      "sha256": "e910d9595df6d8d6172da3671d9a8a22d941dda0cdc0978e279cc43f165ae093",
+      "bytes": 102944,
+      "license": "not declared; inspected, not copied into implementation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wzb-ipi/covid_vaccines_nmed/d71e2f5120bf43c83d802d9472f5b06e394a8909/3_main_text.Rmd",
+      "repository": "wzb-ipi/covid_vaccines_nmed",
+      "commit": "d71e2f5120bf43c83d802d9472f5b06e394a8909",
+      "path": "3_main_text.Rmd",
+      "sha256": "cd372cc821ad97644158d01b85f0b88200f250e8b6237f3498c800e39a590b00",
+      "bytes": 59511,
+      "license": "not declared; inspected, not copied into implementation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wzb-ipi/covid_vaccines_nmed/d71e2f5120bf43c83d802d9472f5b06e394a8909/README.md",
+      "repository": "wzb-ipi/covid_vaccines_nmed",
+      "commit": "d71e2f5120bf43c83d802d9472f5b06e394a8909",
+      "path": "README.md",
+      "sha256": "ae21d054d0f2693201182c03856dedff40b1aadb97d650d7f26aef8068c655f4",
+      "bytes": 1529,
+      "license": "not declared; inspected, not copied into implementation"
+    }
+  ],
+  "analysis": {
+    "status": "public_data_analysis_rerun",
+    "paper": "https://www.nature.com/articles/s41591-021-01454-y",
+    "model": "WLS with author weights; cluster-robust CR1 correction, t reference with G-1 df; statsmodels 0.14.5",
+    "panel_B": "male minus female risk difference from a weighted intercept plus male indicator model; unadjusted descriptive subgroup comparison",
+    "cluster": "original study cluster; missing cluster replaced by respondent ID; pooled LMIC clustered on study/country as indicated",
+    "pooling": "13 LMIC studies; Russia and USA excluded from pooled estimate. Equal country merges numbered study labels.",
+    "independent_unit": "survey-design cluster, not number of rows for standard errors",
+    "interval": "95% cluster-robust confidence interval; leave-one-out dots are sensitivity estimates",
+    "scope": "Redraw/reanalysis of public cleaned replication data, not raw-country cleaning or a population-weighted global estimate"
+  },
+  "analysis_code": {
+    "prepare.py": "272329d2b231bf23d1e3c10898eb6124e2dba8035674b3dbf157b423ee40058f",
+    "public_data.py": "acf5cdac2bb0d8a5e8339dcc1556851bedaae8026286f97f8133080307661275"
+  },
+  "tables": {
+    "acceptance.csv": "231496645678667756d0251634634859a2f12ba6891a35fbed2713457ad4cced",
+    "gender_difference.csv": "211368116b3ea2838718483a1f1f83504439d30506fe17d5f0d5537931944113",
+    "sensitivity.csv": "8934b6c4829caa6c6bfdb42edda9aeacb58797a74379fdac71dea0229cdf5e38"
+  }
+}

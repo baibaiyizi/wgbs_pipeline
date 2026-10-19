@@ -1,0 +1,5145 @@
+[
+  {
+    "method": "model/resolved",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "requested": {
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra"
+    },
+    "resolved": {
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra"
+    },
+    "reroutes": []
+  },
+  {
+    "method": "turn/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "01a145a3-7f9f-7a72-bc29-8630698f5810",
+    "item_type": "userMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "msg_0ff43dc21be04ecc016ad256ebf5488191a998eba965540d5c",
+    "item_type": "agentMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "exec-acceb895-c219-4921-bd1d-9d6a02e32a57",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'pwd && cat /tmp/sci-routing-live-7nrzk2rf/candidate/agents/sci_core_contract.md && cat /tmp/sci-routing-live-7nrzk2rf/candidate/agents/sci_analysis_contract.md && cat /home/h1028/.codex/skills/experimental-design/SKILL.md'",
+      "cwd": "/tmp/sci-routing-live-7nrzk2rf/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "usage": {
+      "threadId": "01a145a3-7592-7683-8131-0dd6e180cde3",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 11264,
+          "inputTokens": 21048,
+          "outputTokens": 204,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 21252
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 11264,
+          "inputTokens": 21048,
+          "outputTokens": 204,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 21252
+        }
+      },
+      "turnId": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "rs_0ff43dc21be04ecc016ad256f68b308191aa6af2024dcc0272",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "exec-24b3fb83-2479-48cb-9099-de1d41bac0d1",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'cat /tmp/sci-routing-live-7nrzk2rf/candidate/agents/sci_biomedical_contract.md && cat /home/h1028/workspace/sci_learning/README.md && cat /home/h1028/workspace/sci_learning/biomedical/playbooks/README.md'",
+      "cwd": "/tmp/sci-routing-live-7nrzk2rf/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "exec-81ceb1f4-83e9-48d6-966a-d68fd4a14571",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"rg --files /tmp/sci-routing-live-7nrzk2rf/candidate/agents /tmp/sci-routing-live-7nrzk2rf/candidate/design /home/h1028/workspace/sci_learning -g '*singlecell*' -g '*analyst*' -g '*article*' -g 'AGENTS.md' -g 'index.md' -g 'methods_index.md' -g 'catalogue.tsv' -g 'README.md'\"",
+      "cwd": "/tmp/sci-routing-live-7nrzk2rf/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "usage": {
+      "threadId": "01a145a3-7592-7683-8131-0dd6e180cde3",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 20864,
+          "inputTokens": 30268,
+          "outputTokens": 296,
+          "reasoningOutputTokens": 71,
+          "totalTokens": 30564
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 32128,
+          "inputTokens": 51316,
+          "outputTokens": 500,
+          "reasoningOutputTokens": 71,
+          "totalTokens": 51816
+        }
+      },
+      "turnId": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "rs_0ff43dc21be04ecc016ad256fda1a88191a311f4e101a3d87c",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "exec-2198c800-c1ad-4f6b-a815-77b9fb269115",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'cat /tmp/sci-routing-live-7nrzk2rf/candidate/agents/sci_singlecell.toml && cat /tmp/sci-routing-live-7nrzk2rf/candidate/agents/sci_analyst.toml && cat /tmp/sci-routing-live-7nrzk2rf/candidate/agents/sci_article_contract.md && cat /home/h1028/workspace/sci_learning/biomedical/playbooks/pure_bioinformatics.md'",
+      "cwd": "/tmp/sci-routing-live-7nrzk2rf/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "exec-627645d6-3ea6-404c-86c3-67c5c2595ec9",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"rg -n -i 'pseudobulk|sccoda|muscat|compositional|单细胞.*(组成|状态)|完全混杂|paired.*donor|squair' /home/h1028/workspace/sci_learning/index.md /home/h1028/workspace/sci_learning/methods_index.md /home/h1028/workspace/sci_learning/catalogue.tsv\"",
+      "cwd": "/tmp/sci-routing-live-7nrzk2rf/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "usage": {
+      "threadId": "01a145a3-7592-7683-8131-0dd6e180cde3",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 30080,
+          "inputTokens": 35580,
+          "outputTokens": 278,
+          "reasoningOutputTokens": 31,
+          "totalTokens": 35858
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 62208,
+          "inputTokens": 86896,
+          "outputTokens": 778,
+          "reasoningOutputTokens": 102,
+          "totalTokens": 87674
+        }
+      },
+      "turnId": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "rs_0ff43dc21be04ecc016ad257089e308191becd00151ed7e5b4",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "msg_0ff43dc21be04ecc016ad25708c64c81918adb15c592e9d1bf",
+    "item_type": "agentMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "exec-0871b4b8-e1b6-4682-a598-e3d6d0ae1459",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"cat /home/h1028/workspace/sci_learning/biomedical/cards/pmid-33257685.md && cat /home/h1028/workspace/sci_learning/biomedical/cards/pmid-34824236.md && python -B - <<'PY'\nfrom pathlib import Path\np = Path('/home/h1028/workspace/sci_learning/biomedical/playbooks/pure_bioinformatics.md')\ns = p.read_text()\nlines = s.splitlines()\nfor i, line in enumerate(lines):\n    if line.startswith('#') and 'B02' in line:\n        j = i + 1\n        level = len(line) - len(line.lstrip('#'))\n        while j < len(lines):\n            other = lines[j]\n            if other.startswith('#') and len(other) - len(other.lstrip('#')) <= level:\n                break\n            j += 1\n        print('\\\\n'.join(lines[i:j]))\nPY\"",
+      "cwd": "/tmp/sci-routing-live-7nrzk2rf/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "usage": {
+      "threadId": "01a145a3-7592-7683-8131-0dd6e180cde3",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 35456,
+          "inputTokens": 47174,
+          "outputTokens": 369,
+          "reasoningOutputTokens": 50,
+          "totalTokens": 47543
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 97664,
+          "inputTokens": 134070,
+          "outputTokens": 1147,
+          "reasoningOutputTokens": 152,
+          "totalTokens": 135217
+        }
+      },
+      "turnId": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "rs_0ff43dc21be04ecc016ad25722e848819184a94dc0d6da219a",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "item_id": "msg_0ff43dc21be04ecc016ad257230da081919ab8a230e8263097",
+    "item_type": "agentMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "usage": {
+      "threadId": "01a145a3-7592-7683-8131-0dd6e180cde3",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 46976,
+          "inputTokens": 50163,
+          "outputTokens": 1339,
+          "reasoningOutputTokens": 516,
+          "totalTokens": 51502
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 144640,
+          "inputTokens": 184233,
+          "outputTokens": 2486,
+          "reasoningOutputTokens": 668,
+          "totalTokens": 186719
+        }
+      },
+      "turnId": "01a145a3-7668-70d3-beb8-e2d75a26f230"
+    }
+  },
+  {
+    "method": "turn/completed",
+    "thread_id": "01a145a3-7592-7683-8131-0dd6e180cde3",
+    "turn_id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+    "turn": {
+      "completedAt": 1792169789,
+      "durationMs": 86914,
+      "error": null,
+      "id": "01a145a3-7668-70d3-beb8-e2d75a26f230",
+      "items": [
+        {
+          "id": "msg_0ff43dc21be04ecc016ad257230da081919ab8a230e8263097",
+          "memoryCitation": null,
+          "phase": "final_answer",
+          "text": "**可以做供者级组成与状态的配对描述，但不能从这批数据识别独立的刺激效应。** 8名供者是8个生物学配对，16个样本不是16个独立重复；每条件仅一个捕获文库，供者配对无法消除文库混杂。\n\n定位为生医公共数据二次分析，主线采用“组成与状态分开”的 B02 路线。\n\n1. **共用准备：样本级QC与一致注释。** 沿用已核验身份，保留供者、条件、文库和细胞类型映射；按样本检查低质量细胞、双细胞、环境RNA及过滤损失。统一注释依据，低置信标签保留“未知”。验收要求是能追踪每个样本的过滤分母及各类型细胞数。\n\n2. **组成：供者内比较捕获细胞的相对比例。** 建立“16个样本 × 细胞类型”的计数表，以各样本全部合格细胞为分母，未知类型也保留在分母中。逐供者计算刺激减对照的比例差，报告8个配对值、供者等权的平均百分点差及离散程度。零计数保留；稀有类型只作描述。**这些是捕获组成差异，不能解释为组织中绝对细胞数量变化。**\n\n3. **状态：同类细胞内做供者级 pseudobulk。** 按“供者 × 条件 × 细胞类型”汇总原始计数，经低表达过滤和测序深度归一化，描述配对表达变化、方向一致性及候选排序。某类型细胞不足时标记不可评估，报告有效配对数，不能把缺失类型填成零表达。供者级聚合沿用 [muscat 的已有经验](/home/h1028/workspace/sci_learning/biomedical/cards/pmid-33257685.md)；整合后的表达矩阵不作为差异检验输入。\n\n**批次混杂是这条路线的停止边界：**\n\n\\[\n\\Delta_{\\text{观测}}=\\Delta_{\\text{刺激}}+\\Delta_{\\text{文库}}\n\\]\n\n在 `~ donor + condition + library` 中，条件列与文库列完全共线，模型不可识别。删去文库后，`~ donor + condition` 得到的是两者合并的对比。Harmony、ComBat、scVI或增加细胞数都不能拆开它们；供者留一检查也只能检查个别供者的影响。\n\n因此，本数据不输出“刺激导致组成改变”或“刺激差异表达”的确认性 P 值/FDR。若提供供者级区间，必须注明它**以这两个文库为固定背景，不包含文库间不确定性，也不是纯刺激效应区间**。组成的相对性与参考依赖可参照[已有 scCODA 经验](/home/h1028/workspace/sci_learning/biomedical/cards/pmid-34824236.md)，无需为当前描述额外增加复杂模型。\n\n要恢复刺激效应推断，需要补充**条件与文库交叉**的数据：每个文库同时包含两条件，并在独立捕获批次中平衡配对样本。届时再使用供者配对的组成模型和 pseudobulk 差异模型，预先明确多重检验范围。\n\n设计已完成；仅查阅本地规则与已有经验，未执行分析、未检索新文献、未创建目录或写文件。",
+          "type": "agentMessage"
+        }
+      ],
+      "itemsView": "summary",
+      "startedAt": 1792169703,
+      "status": "completed"
+    }
+  }
+]

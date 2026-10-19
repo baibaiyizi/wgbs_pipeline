@@ -1,0 +1,38 @@
+{
+  "scope": "execution context for the specifically hashed completed analysis receipt; not inferred metadata for later runs",
+  "evidence_basis": "actual functions.exec exec_command invocation; launcher context transcribed after completion, not captured by prepare.py",
+  "context_recorded_at_utc": "2026-10-16T09:20:49.575035+00:00",
+  "command": "OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 NUMBA_NUM_THREADS=8 /home/h1028/miniconda3/envs/sci_cellrank_krylov/bin/python templates/figures/sets/cellrank/prepare.py > templates/figures/sets/cellrank/.cache/prepare_source_bound.log 2>&1",
+  "argv": [
+    "/home/h1028/miniconda3/envs/sci_cellrank_krylov/bin/python",
+    "templates/figures/sets/cellrank/prepare.py"
+  ],
+  "cwd": "/home/h1028/workspace",
+  "explicit_environment": {
+    "OMP_NUM_THREADS": "8",
+    "OPENBLAS_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8",
+    "NUMBA_NUM_THREADS": "8"
+  },
+  "python_version": "Python 3.13.16",
+  "software_versions": {
+    "cellrank": "2.3.3",
+    "scanpy": "1.12.4",
+    "anndata": "0.13.4",
+    "numpy": "2.5.4",
+    "scipy": "1.16.3",
+    "pygpcca": "1.0.4",
+    "petsc4py": "3.26.0",
+    "slepc4py": "3.26.0"
+  },
+  "started_at_utc": "2026-10-16T09:17:45.661081+00:00",
+  "completed_at_utc": "2026-10-16T09:20:12.208039+00:00",
+  "time_source": "prepare.py recorded UTC at analysis entry and completion",
+  "exit_code": 0,
+  "analysis_producer_sha256": "ed36b12e4b810c2fa8538d63ed470bebd4d28193957c9d583d54e009451a29b2",
+  "analysis_receipt_sha256": "b7001473dd72415ff7bf1d96eb1e2ff8ef7c566ba40434791569636f490993cf",
+  "captured_source_snapshot_sha256": "ed36b12e4b810c2fa8538d63ed470bebd4d28193957c9d583d54e009451a29b2",
+  "execution_log_sha256": "34a0749256b369610bb269454b883119ee643438173b7e70875a7090674080f9",
+  "upstream_cache_reused": false,
+  "downloaded_public_input_reused": true
+}

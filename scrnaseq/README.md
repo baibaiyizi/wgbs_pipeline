@@ -1,5 +1,7 @@
 # scRNA-seq 独立两组模板
 
+已冻结注释且具有配对供者的下游分析使用独立入口 [细胞组成与细胞状态](composition_state/README.md)。该入口处理供者×条件整数 pseudobulk，与本页的单文库原始处理和独立两组资格分开。
+
 复制本目录后，配置 `config/project.yml` 与 `config/samples.tsv` 即可从原始文库矩阵或 FASTQ 开始。核心支持 Cell Ranger → QC → Scanpy PCA/UMAP/Leiden → 可配置 marker 注释 → 文库描述 → 可选样本级 pseudobulk/PyDESeq2 → 中文 HTML 报告与执行审计。默认不校正批次、不挑选能分开条件的样本、不启用条件推断。
 
 绘图使用本地 `src/scrna_template/figure_style.json` 冻结配置，通用入口见[生信绘图库](../figures/README.md)。对照/处理名称从现有statistics.control/case绑定蓝/粉，文库色从样本表condition绑定，不依赖文库名。cell type和cluster按profile固定名称；新类别须显式登记，不能按出现顺序重配。PFOS专题可选源码在 `examples/islet/optional/`，其真实107图验证不能冒充通用模板全流程复现。
@@ -29,6 +31,10 @@
 - `condition` 必须恰好对应配置中的 case 与 control，方向恒为 case − control，不受表格顺序影响。`sample_batch` 是样本级、可评估的批次因素，同一样本多库必须一致；若技术文库跨批次，本版不支持其复杂结构，降为描述。
 - 只有独立两组、每组至少 3 个已知单位、单位/条件/批次一致、设计满秩并有残差自由度时允许推断。资格同时在全设计和每细胞类型最低细胞数过滤之后检查。未知单位/缺失 batch/样本不足/设计混杂仅做描述；显式 paired/repeated 设计及非空 subject_id、pair_id、timepoint 字段直接拒绝。
 - 先按 biological_sample_id × cell_type 汇总全部技术文库的 `counts_raw` 非负整数，再使用 `~condition` 或 `~sample_batch + condition`。不对归一化表达做 DESeq2，不把细胞作为 n。
+
+## 配对供者下游分析
+
+已有供者身份与冻结细胞注释时，可单独使用[组成与状态模块](composition_state/README.md)：配对组成模型与整数 pseudobulk 状态模型分别回答数量构成和类型内表达。公开 Kang 实例提供完整供者/细胞纳入台账和四面板 Figure；此入口不改变下述 FASTQ 与单文库流程。
 
 ## 两类显式输入
 

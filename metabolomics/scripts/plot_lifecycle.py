@@ -42,7 +42,7 @@ class PlotRun:
             raise ValueError('结果目录必须是模块根的直接子目录名')
         self.result_name = result_name
         if evidence_dir is None:
-            evidence_dir = self.root / 'logs/plot_failures'
+            evidence_dir = self.root / 'work/logs'
         self.evidence_dir = Path(evidence_dir)
         self.children = []
         self.work = []
@@ -147,7 +147,7 @@ class PlotRun:
             time.sleep(.05)
         raise RuntimeError(f'绘图子进程组仍未退出，禁止清理: {live}')
 
-    def publish(self, stage, result):
+    def publish(self, stage, result, work_stage=None):
         stage, result = Path(stage), Path(result)
         if result != self.root / self.result_name:
             raise ValueError('发布目标不是本次模块锁所属结果目录')
@@ -157,6 +157,25 @@ class PlotRun:
         marker['publication_expected'] = _files(stage)
         marker_path.write_text(json.dumps(marker, ensure_ascii=False, indent=2) + '\n')
         previous = work / 'previous_result'
+        if work_stage is not None:
+            work_stage = Path(work_stage)
+            targets = {p.name: _files(p) for p in work_stage.iterdir() if p.is_dir() and p.name != 'logs'}
+            if not targets:
+                raise RuntimeError('No verified work objects to publish')
+            marker['work_publication'] = {
+                name: {'expected': expected, 'old_present': (self.root / 'work' / name).exists()}
+                for name, expected in targets.items()}
+            marker_path.write_text(json.dumps(marker, ensure_ascii=False, indent=2) + '\n')
+            old_work = work / 'previous_work'
+            old_work.mkdir()
+            for name in targets:
+                target = self.root / 'work' / name
+                target.parent.mkdir(exist_ok=True)
+                if target.exists():
+                    target.rename(old_work / name)
+                (work_stage / name).rename(target)
+            if (work_stage / 'logs').is_dir():
+                shutil.copytree(work_stage / 'logs', self.root / 'work/logs', dirs_exist_ok=True)
         # Block catchable signals across the two renames. SIGKILL recovery uses
         # previous_result plus the exact complete output identity above.
         oldmask = signal.pthread_sigmask(signal.SIG_BLOCK, {signal.SIGTERM, signal.SIGINT})
@@ -173,12 +192,29 @@ class PlotRun:
             signal.pthread_sigmask(signal.SIG_SETMASK, oldmask)
         if previous.exists():
             shutil.rmtree(previous)
+        if (work / 'previous_work').exists():
+            shutil.rmtree(work / 'previous_work')
 
     def _remove(self, work):
         marker_path = work / '.plot-stage.json'
         marker = json.loads(marker_path.read_text())
         result = self.root / marker['result']
         previous = work / 'previous_result'
+        old_work = work / 'previous_work'
+        if old_work.exists():
+            published = marker.get('publication_expected') == _files(result)
+            for name, entry in marker.get('work_publication', {}).items():
+                target = self.root / 'work' / name
+                old = old_work / name
+                if published:
+                    if _files(target) != entry['expected']:
+                        raise RuntimeError('Published work object identity mismatch: ' + name)
+                elif old.exists():
+                    if target.exists(): shutil.rmtree(target)
+                    old.rename(target)
+                elif not entry['old_present'] and target.exists():
+                    shutil.rmtree(target)
+            shutil.rmtree(old_work)
         if previous.exists():
             if not result.exists():
                 previous.rename(result)
@@ -209,21 +245,19 @@ class PlotRun:
                 self._remove(work)
 
     def _failure(self, error):
-        target = self.evidence_dir / (datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ') + f'-{os.getpid()}')
-        target.mkdir(parents=True, exist_ok=False)
-        for index, log in enumerate(dict.fromkeys(self.logs)):
+        # One bounded append-only failure record; no dated result copies or large logs.
+        self.evidence_dir.mkdir(parents=True, exist_ok=True)
+        tails = {}
+        for log in dict.fromkeys(self.logs):
             if log.is_file():
-                # Keep the relevant tail, never an entire scientific result copy.
                 with log.open('rb') as handle:
-                    handle.seek(max(0, log.stat().st_size - 8 * 1024 * 1024))
-                    (target / f'{index:02d}_{log.name}').write_bytes(handle.read())
-        for index, work in enumerate(self.work):
-            marker = work / '.plot-stage.json'
-            if marker.is_file():
-                shutil.copy2(marker, target / f'{index:02d}_stage_signature.json')
-        (target / 'failure.json').write_text(json.dumps({'status': 'FAILED', 'reason': str(error),
-            'module': str(self.root), 'commands': self.commands,
-            'stages': [str(p) for p in self.work]}, ensure_ascii=False, indent=2) + '\n')
+                    handle.seek(max(0, log.stat().st_size - 16384))
+                    tails[str(log)] = handle.read().decode('utf-8', errors='replace')
+        record = {'status': 'FAILED', 'time': datetime.now(timezone.utc).isoformat(),
+                  'reason': str(error), 'module': str(self.root),
+                  'commands': self.commands, 'error_tails': tails}
+        with (self.evidence_dir / 'failures.jsonl').open('a') as handle:
+            handle.write(json.dumps(record, ensure_ascii=False) + '\n')
 
     def __exit__(self, kind, error, traceback):
         # Ignore additional signals during deterministic child and stage cleanup.

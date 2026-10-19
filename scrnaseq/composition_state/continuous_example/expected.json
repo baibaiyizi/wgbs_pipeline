@@ -1,0 +1,16 @@
+{
+  "source": "EH2259 complete paired analysis",
+  "statistics_recomputed": false,
+  "analysis_receipt_sha256": "dfeda3c202a2943dc6d9348057ac924727d498252d3607e0ed20290086b414ab",
+  "analysis_producer_sha256": "c017f2437de3d3df4780ce51caae71d83d5e67fe6486199eb1c1d41f6572144d",
+  "table_sha256": {
+    "composition_proportions.tsv": "5452169e146ca128c44fe82c81ddedc4c246bd14b62d32a000d1d021bf6d81ca",
+    "sample_metadata.tsv": "90eb220768b553f296bb46406a6f99986a00e5a7b6deb573031d7014e4fd43e5",
+    "composition_effects.tsv": "c999e404b072c9fd9c81d2f108b20a1ce4941c771ef5821a88b06ccd53598a6c",
+    "display_state_effects.tsv": "9f73a1b6b85c2538188431f37fd2823ecd960f9645dfab731a574f98f9acc68a",
+    "state_status.tsv": "94d4448d7bdafd9c8279dd33122f01b6226c6d9ece41790c99544799d4a3e229",
+    "display_normalized_counts.tsv": "5e266da6419f8bdb0dba858341ec9cd54d0e04dea28d1d02bf94e0c761ae00b9"
+  },
+  "reference_png_sha256": "81f70e595ce896ddabe340088210bc8be60255d4dca2cee7932435c529d16440",
+  "reference_pdf_sha256": "cb596c4a602707b628f3a3f7795444108d3cc17f4bf79f7b07dd5a7fbe6fd8d8"
+}

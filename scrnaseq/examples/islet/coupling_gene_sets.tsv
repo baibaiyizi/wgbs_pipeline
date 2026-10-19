@@ -1,0 +1,34 @@
+program_id	program_label	gene_symbol	summary_kind	source_url	interpretation
+PHYS_nutrient_sensing	Glucose sensing	Gck	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Glucose sensing; not insulin release
+PHYS_nutrient_sensing	Glucose sensing	Slc2a2	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Mouse beta-cell glucose transport context
+PHYS_pyruvate_transport	MPC gene pair	Mpc1	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Transporter expression; not pyruvate flux
+PHYS_pyruvate_transport	MPC gene pair	Mpc2	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Transporter expression; not pyruvate flux
+PHYS_pdh	PDH complex	Pdha1	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Transcript program; not PDH activity
+PHYS_pdh	PDH complex	Pdhb	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Transcript program; not PDH activity
+PHYS_pdh	PDH complex	Dlat	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Transcript program; not PDH activity
+PHYS_pdh	PDH complex	Dld	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Transcript program; not PDH activity
+PHYS_pyruvate_carboxylation	Pyruvate carboxylase	Pcx	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Expression; not anaplerotic flux
+PHYS_katp_calcium	KATP / calcium	Abcc8	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Coupling machinery; not channel activity
+PHYS_katp_calcium	KATP / calcium	Kcnj11	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Coupling machinery; not channel activity
+PHYS_katp_calcium	KATP / calcium	Cacna1c	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Coupling machinery; not calcium dynamics
+PHYS_katp_calcium	KATP / calcium	Cacna1d	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC5021712/	Coupling machinery; not calcium dynamics
+PHYS_exocytosis	Exocytosis	Snap25	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Mechanism-oriented gene set assembled here; not an atlas-defined GP
+PHYS_exocytosis	Exocytosis	Stx1a	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Mechanism-oriented gene set assembled here; not an atlas-defined GP
+PHYS_exocytosis	Exocytosis	Syt7	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Mechanism-oriented gene set assembled here; not an atlas-defined GP
+PHYS_exocytosis	Exocytosis	Rims2	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Mechanism-oriented gene set assembled here; not an atlas-defined GP
+PHYS_hormone_processing	Hormone processing	Pcsk1	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Expression; not insulin or proinsulin concentrations
+PHYS_hormone_processing	Hormone processing	Pcsk2	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Expression; not insulin or proinsulin concentrations
+PHYS_hormone_processing	Hormone processing	Cpe	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Expression; not insulin or proinsulin concentrations
+PHYS_beta_identity	Beta identity	Mafa	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Identity context; not lineage transition evidence
+PHYS_beta_identity	Beta identity	Pdx1	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Identity context; not lineage transition evidence
+PHYS_beta_identity	Beta identity	Nkx6-1	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Identity context; not lineage transition evidence
+PHYS_beta_identity	Beta identity	Ucn3	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Identity context; not lineage transition evidence
+PHYS_beta_identity	Beta identity	Pcsk1	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Identity context; deliberate overlap with hormone processing, not independent pathways
+PHYS_beta_identity	Beta identity	Cpe	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Identity context; deliberate overlap with hormone processing, not independent pathways
+PHYS_autophagy	Autophagy genes	Atg7	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC7322075/	Static expression; not autophagy flux; timing and nutrient context matter
+PHYS_autophagy	Autophagy genes	Atg5	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC7322075/	Static expression; not autophagy flux; timing and nutrient context matter
+PHYS_autophagy	Autophagy genes	Becn1	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC7322075/	Static expression; not autophagy flux; timing and nutrient context matter
+PHYS_autophagy	Autophagy genes	Map1lc3b	scanpy_score_genes	https://pmc.ncbi.nlm.nih.gov/articles/PMC7322075/	Static expression; not autophagy flux; timing and nutrient context matter
+PHYS_disallowed	Low-expression identity check	Hk1	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Low-expression context; not generic glycolysis activation
+PHYS_disallowed	Low-expression identity check	Ldha	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Low-expression context; not generic glycolysis activation
+PHYS_disallowed	Low-expression identity check	Slc16a1	mean_log1p_gene_summary	https://pmc.ncbi.nlm.nih.gov/articles/PMC10513934/	Low-expression context; not generic glycolysis activation

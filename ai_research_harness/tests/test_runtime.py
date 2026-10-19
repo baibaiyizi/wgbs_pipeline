@@ -8,8 +8,15 @@ import pytest
 
 from ai_research_harness.models import GoalStatus, Receipt
 from ai_research_harness.runtime import HarnessRuntime, initialize_project
-from ai_research_harness.storage import RunStore
-from tests.fakes import FakeBackend
+from ai_research_harness.storage import MemoryStore, RunStore
+from tests.fakes import FakeBackend, write_agent_configs
+
+
+@pytest.fixture(autouse=True)
+def isolated_agent_configs(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
+    directory = write_agent_configs(tmp_path / "agents")
+    monkeypatch.setenv("SCI_AGENT_DIR", str(directory))
+    return directory
 
 
 class InterruptingBackend(FakeBackend):
@@ -129,3 +136,43 @@ def test_artifact_claim_requires_current_project_file_and_hash(tmp_path: Path, m
 def test_workspace_write_rejects_broad_project_root() -> None:
     with pytest.raises(ValueError, match="too broad"):
         initialize_project(Path("/"))
+
+
+def test_runtime_uses_injected_backend_and_selected_sci_contracts(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, isolated_agent_configs: Path) -> None:
+    import ai_research_harness.runtime as runtime
+
+    created = []
+
+    class ConfiguredBackend(FakeBackend):
+        def __init__(self, *, model: str, effort: str) -> None:
+            super().__init__()
+            self.model, self.effort = model, effort
+            created.append(self)
+
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *_):
+            return None
+
+    monkeypatch.setenv("AI_RESEARCH_MEMORY_ROOT", str(tmp_path / "memory"))
+    project = tmp_path / "project"
+    project.mkdir()
+    asyncio.run(HarnessRuntime(ConfiguredBackend(model="fixture-model", effort="medium")).run(project, "evaluate AI method"))
+    assert (created[0].model, created[0].effort) == ("fixture-model", "medium")
+    instructions = created[0].calls[0]["developer_instructions"]
+    assert "fixture instruction for sci" in instructions
+    for name in runtime.HARNESS_CONTRACTS:
+        assert f"fixture contract {name}" in instructions
+
+
+def test_runtime_selects_champion_not_installed_candidate(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("AI_RESEARCH_MEMORY_ROOT", str(tmp_path / "memory"))
+    project = tmp_path / "project"
+    project.mkdir()
+    initialize_project(project)
+    global_store = MemoryStore(tmp_path / "memory", "global")
+    assert global_store.candidate_dir("recuris-v1").is_dir()
+    cards, _, _ = HarnessRuntime(FakeBackend())._load_cards(RunStore(project))
+    assert global_store.champion_id() == "base-v1"
+    assert not cards

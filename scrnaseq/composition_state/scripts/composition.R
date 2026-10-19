@@ -1,0 +1,30 @@
+#!/usr/bin/env Rscript
+args <- commandArgs(TRUE)
+if(length(args)!=5) stop("usage: composition.R tables_dir control case adjust_batch R_library")
+if (dir.exists(args[5])) .libPaths(c(normalizePath(args[5]),.libPaths()))
+suppressPackageStartupMessages(library(speckle))
+suppressPackageStartupMessages(library(limma))
+out <- args[1]
+meta <- read.delim(file.path(out,"sample_metadata.tsv"),check.names=FALSE,colClasses="character")
+tab <- read.delim(file.path(out,"composition_counts.tsv"),check.names=FALSE)
+meta$condition <- factor(meta$condition,levels=c(args[2],args[3]))
+meta$subject_id <- factor(meta$subject_id)
+meta$sample_batch <- factor(meta$sample_batch)
+design <- if(args[4]=="true") model.matrix(~0+condition+subject_id+sample_batch,meta) else model.matrix(~0+condition+subject_id,meta)
+if(qr(design)$rank<ncol(design)) stop("rank-deficient paired design; cannot separate requested covariates")
+if(nrow(design)<=ncol(design)) stop("No residual degrees of freedom")
+types <- sort(unique(tab$cell_type))
+mat <- matrix(NA_real_,length(types),nrow(meta),dimnames=list(types,meta$sample_id))
+mat[cbind(match(tab$cell_type,types),match(tab$sample_id,meta$sample_id))] <- tab$n_cells
+stopifnot(!anyNA(mat),all(colSums(mat)>0))
+obj <- convertDataToList(mat,data.type="counts",transform="asin")
+fit <- lmFit(obj$TransformedProps,design)
+contrast <- rep(0,ncol(design)); contrast[1:2] <- c(-1,1)
+fit <- eBayes(contrasts.fit(fit,contrast),robust=TRUE,trend=FALSE)
+res <- topTable(fit,number=Inf,sort.by="none",confint=.95,adjust.method="BH")
+res <- data.frame(cell_type=rownames(res),effect=res$logFC,ci_low=res$CI.L,ci_high=res$CI.R,
+                  pvalue=res$P.Value,padj=res$adj.P.Val,n_pairs=nlevels(meta$subject_id),
+                  effect_scale="asin_sqrt_proportion",direction=paste(args[3],args[2],sep=" - "))
+write.table(res,file.path(out,"composition_effects.tsv"),sep="\t",quote=FALSE,row.names=FALSE)
+write.table(data.frame(sample_id=meta$sample_id,design,check.names=FALSE),file.path(out,"composition_design.tsv"),sep="\t",quote=FALSE,row.names=FALSE)
+writeLines(capture.output(sessionInfo()),file.path(out,"composition_R_session.txt"))

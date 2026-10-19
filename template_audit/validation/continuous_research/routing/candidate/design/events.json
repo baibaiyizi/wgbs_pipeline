@@ -1,0 +1,5187 @@
+[
+  {
+    "method": "model/resolved",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "requested": {
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra"
+    },
+    "resolved": {
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra"
+    },
+    "reroutes": []
+  },
+  {
+    "method": "turn/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "01a14598-3d12-7a10-abe9-3fa565167dc6",
+    "item_type": "userMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "msg_0b220bf4a11df9d1016ad25409c6e88191befaa4fcc7cbac80",
+    "item_type": "agentMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-3ab033ff-a7f8-43be-9b13-59cdf5b6eb4b",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'cat /tmp/sci-routing-live-fhxvmupy/candidate/agents/sci_core_contract.md'",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "usage": {
+      "threadId": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 11264,
+          "inputTokens": 21052,
+          "outputTokens": 126,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 21178
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 11264,
+          "inputTokens": 21052,
+          "outputTokens": 126,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 21178
+        }
+      },
+      "turnId": "01a14597-f4dc-7612-b578-d2b10551a93e"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "rs_0b220bf4a11df9d1016ad25410a3d88191884562db97cbeb3d",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-f5b54325-f4c0-4847-814d-cadd00ad1883",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"rg -n '\"'^#{1,3} '\"' /tmp/sci-routing-live-fhxvmupy/candidate/agents/sci_analysis_contract.md /tmp/sci-routing-live-fhxvmupy/candidate/agents/sci_biomedical_contract.md /tmp/sci-routing-live-fhxvmupy/candidate/agents/sci_article_contract.md\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-622a7d9a-e9b4-4722-9656-f0ad09551a73",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'cat /home/h1028/workspace/sci_learning/README.md'",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-474620f4-8e21-44ca-b954-67a7d392895f",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'rg --files /tmp/sci-routing-live-fhxvmupy/candidate/agents'",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "usage": {
+      "threadId": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 20864,
+          "inputTokens": 23639,
+          "outputTokens": 208,
+          "reasoningOutputTokens": 28,
+          "totalTokens": 23847
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 32128,
+          "inputTokens": 44691,
+          "outputTokens": 334,
+          "reasoningOutputTokens": 28,
+          "totalTokens": 45025
+        }
+      },
+      "turnId": "01a14597-f4dc-7612-b578-d2b10551a93e"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "rs_0b220bf4a11df9d1016ad2541790fc8191b2f15000971b7b59",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-9bbcf2a5-6c56-4b82-bb04-fe13e6cc3d48",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"sed -n '1,26p;72,110p' /tmp/sci-routing-live-fhxvmupy/candidate/agents/sci_analysis_contract.md\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-049e2bc0-5b14-4b57-bdf7-da65acf0c72d",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'cat /tmp/sci-routing-live-fhxvmupy/candidate/agents/sci_biomedical_contract.md /tmp/sci-routing-live-fhxvmupy/candidate/agents/sci_singlecell.toml /tmp/sci-routing-live-fhxvmupy/candidate/agents/sci_analyst.toml'",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-2e30c545-6620-4d2c-819e-5e3f0e3a011c",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'cat /tmp/sci-routing-live-fhxvmupy/candidate/agents/sci_article_contract.md /home/h1028/workspace/sci_learning/biomedical/playbooks/README.md'",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-0bb98295-ecda-4188-8787-e061b7906763",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"rg -n -i 'pseudobulk|scCODA|muscat|propeller|伪重复|单细胞.*(组成|状态)|完全混杂|供者' /home/h1028/workspace/sci_learning/index.md /home/h1028/workspace/sci_learning/methods_index.md /home/h1028/workspace/sci_learning/catalogue.tsv\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "usage": {
+      "threadId": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 23424,
+          "inputTokens": 27542,
+          "outputTokens": 339,
+          "reasoningOutputTokens": 29,
+          "totalTokens": 27881
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 55552,
+          "inputTokens": 72233,
+          "outputTokens": 673,
+          "reasoningOutputTokens": 57,
+          "totalTokens": 72906
+        }
+      },
+      "turnId": "01a14597-f4dc-7612-b578-d2b10551a93e"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "rs_0b220bf4a11df9d1016ad2542432dc819185b085bd789616b7",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-93c715a6-c1f4-4ab9-ad04-619ad5e29a52",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"rg -n '\"'^#{1,4} |pseudobulk|组成|混杂|单细胞'\"' /home/h1028/workspace/sci_learning/biomedical/playbooks/pure_bioinformatics.md\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-1aa50302-8396-4b2e-8d49-fc592599636b",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'cat /home/h1028/workspace/sci_learning/biomedical/cards/pmid-36005887.md /home/h1028/workspace/sci_learning/biomedical/cards/pmid-33257685.md'",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-1dc1b8f8-8378-4d75-8cad-c90af512d40c",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'cat /home/h1028/workspace/sci_learning/biomedical/playbooks/README.md'",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-1900a169-5041-4e6b-aa55-e2b0bb18e1ef",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"rg -n -i 'pseudobulk|propeller|sample-aware|replicate-aware' /home/h1028/workspace/sci_learning/methods_index.md\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "usage": {
+      "threadId": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 27392,
+          "inputTokens": 38981,
+          "outputTokens": 355,
+          "reasoningOutputTokens": 108,
+          "totalTokens": 39336
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 82944,
+          "inputTokens": 111214,
+          "outputTokens": 1028,
+          "reasoningOutputTokens": 165,
+          "totalTokens": 112242
+        }
+      },
+      "turnId": "01a14597-f4dc-7612-b578-d2b10551a93e"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "rs_0b220bf4a11df9d1016ad2543eaa708191887d47dedb74352e",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "msg_0b220bf4a11df9d1016ad2543eac50819186d2689a511ca772",
+    "item_type": "agentMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/commandExecution/outputDelta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "exec-f5c50bf3-7ab5-42f6-80d0-dd8975b94440",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc \"sed -n '1,16p;69,74p;157,175p' /home/h1028/workspace/sci_learning/biomedical/playbooks/pure_bioinformatics.md\"",
+      "cwd": "/tmp/sci-routing-live-fhxvmupy/candidate/design",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "usage": {
+      "threadId": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 38784,
+          "inputTokens": 45042,
+          "outputTokens": 662,
+          "reasoningOutputTokens": 516,
+          "totalTokens": 45704
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 121728,
+          "inputTokens": 156256,
+          "outputTokens": 1690,
+          "reasoningOutputTokens": 681,
+          "totalTokens": 157946
+        }
+      },
+      "turnId": "01a14597-f4dc-7612-b578-d2b10551a93e"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "rs_0b220bf4a11df9d1016ad25458a618819190e0b3d05795266b",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "item_id": "msg_0b220bf4a11df9d1016ad25458cac48191be5fb5b07c931352",
+    "item_type": "agentMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "usage": {
+      "threadId": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 44800,
+          "inputTokens": 46807,
+          "outputTokens": 1292,
+          "reasoningOutputTokens": 516,
+          "totalTokens": 48099
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 166528,
+          "inputTokens": 203063,
+          "outputTokens": 2982,
+          "reasoningOutputTokens": 1197,
+          "totalTokens": 206045
+        }
+      },
+      "turnId": "01a14597-f4dc-7612-b578-d2b10551a93e"
+    }
+  },
+  {
+    "method": "turn/completed",
+    "thread_id": "01a14597-eec6-7bc2-945e-dc0c53fbd58e",
+    "turn_id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+    "turn": {
+      "completedAt": 1792169077,
+      "durationMs": 128285,
+      "error": null,
+      "id": "01a14597-f4dc-7612-b578-d2b10551a93e",
+      "items": [
+        {
+          "id": "msg_0b220bf4a11df9d1016ad25458cac48191be5fb5b07c931352",
+          "memoryCitation": null,
+          "phase": "final_answer",
+          "text": "**可做8对供者的组成与状态探索，但无法识别独立于文库的刺激效应。** 本任务属于生医公共数据计算分析设计；数据身份沿用已核验结果。\n\n16个样本构成8对，生物学推断单位是供者。两个条件各只有一个捕获文库，供者配对只能控制供者差异，不能消除条件—文库混杂。\n\n最短路线如下，均为拟议步骤：\n\n| 步骤 | 分析方案 | 验收点 |\n|---|---|---|\n| 共同准备 | 按供者×条件检查细胞数、UMI、检测基因数、线粒体比例和双细胞；统一QC原则，结合marker、已有参考和实验背景确定可比的细胞类型 | 明确各类型保留多少完整供者对；不按条件分离效果挑选过滤规则或标签 |\n| **组成** | 每个样本计算各类型比例，分母固定为该样本全部合格单细胞。展示8对比例及配对差（百分点）；采用propeller思路，对`asin√比例`拟合`~ donor + condition` | 报告配对差及模型效应、95%区间；在全部受检类型内做BH校正。结论限于捕获细胞的相对组成，不能解释为绝对细胞数量 |\n| **状态** | 在每个细胞类型内，将**原始计数**按供者×条件求和形成pseudobulk；过滤低表达基因，采用edgeR TMM＋准似然模型`~ donor + condition` | 报告log2FC、95%区间及受检“基因×类型”集合的BH校正结果。细胞不足的类型仅描述；缺失的pseudobulk不补零，逐类型报告有效配对数 |\n\n**批次混杂决定上述模型的解释边界。** 在\n`~ donor + condition + library`\n中，条件列与文库列完全共线，无法分别估计。省略文库项后，条件系数仍混合了刺激与文库差异：\n\n\\[\n\\text{观察到的配对差异}=\\text{刺激贡献}+\\text{文库贡献}\n\\]\n\n因此，上述区间及P/FDR至多描述**给定这两个文库时的供者级探索性对比**，不涵盖未知文库差异，也不能验证刺激效应。Harmony、整合表达矩阵、批次回归或供者内置换都不能恢复缺失的条件—文库交叉信息；差异分析使用原始计数聚合。\n\n最小敏感性检查只保留逐供者留一，以及合理QC／注释调整，判断候选是否由单名供者或分类变化驱动。它们不能解决完全混杂。识别刺激效应需要新增交叉设计：两个条件共同分布于多个独立捕获文库，并保留供者配对。\n\n已完成设计层面的可辨识性核查；未执行数据分析、联网检索或创建目录。本地方法依据为[propeller记录](/home/h1028/workspace/sci_learning/biomedical/cards/pmid-36005887.md)与[muscat记录](/home/h1028/workspace/sci_learning/biomedical/cards/pmid-33257685.md)，均仅作设计适配。",
+          "type": "agentMessage"
+        }
+      ],
+      "itemsView": "summary",
+      "startedAt": 1792168948,
+      "status": "completed"
+    }
+  }
+]

@@ -22,9 +22,12 @@ def copy_template(module: str, destination: Path):
         raise ValueError("项目副本应位于模板库之外")
     commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     dirty = bool(subprocess.check_output(["git", "status", "--porcelain", "--", module], cwd=ROOT))
-    excluded = [".git", ".venv*", "__pycache__", ".cache", ".pytest_cache", ".maintenance", "result", "runs", "history", ".archive", "archive"]
+    excluded = [".git", ".venv*", ".r-library", ".ai_research", "__pycache__", ".cache", ".pytest_cache", ".maintenance", "result", "runs", "history", ".archive", "archive"]
     if requested == Path("integration"):
         excluded.append("method_comparison")  # 独立能力按需复制，不给其他课题加入空方法比较模块。
+    if requested == Path("figures"):
+        # 全库导航属于中心；项目只带绘图实现、冻结输入与运行说明。
+        excluded.extend(["previews", "tests", "update_previews.py", "layout_comparison.md"])
     shutil.copytree(source, destination, symlinks=True, ignore=shutil.ignore_patterns(*excluded))
     with (destination / "template_snapshot.tsv").open("w") as out:
         writer = csv.writer(out, delimiter="\t", lineterminator="\n")

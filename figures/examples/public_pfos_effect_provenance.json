@@ -1,0 +1,60 @@
+{
+  "status": "FROZEN_REAL_SOURCE",
+  "example": "examples/public_pfos_effect.tsv",
+  "example_sha256": "e5ddb44d6c228993ae7a5249b3527d56818be476e0e1e0ffe49d67a7f59a240f",
+  "source": "../../projects/pfos/mouse/public_data/PMC9635512/result/02_effects/lipid_class_effects.tsv",
+  "source_sha256": "44b1870cc146db8c3a2ee8fb4cf89714cb9d4fe82c49a34ebcb95ac046b7a7c8",
+  "source_receipt": "../../projects/pfos/mouse/public_data/PMC9635512/result/00_audit/run.json",
+  "source_receipt_status": "COMPLETED_WITH_LIMITATIONS",
+  "source_receipt_code_sha256": {
+    "scripts/analyze.py": "f9b88bd828ab92b6c13840404c060cfc0fdc37643416d685de4607bbcd363a69",
+    "scripts/figure_style.py": "87d8e9d09b212643c7ca758900105bcd3fe2d5e995204c51867aef600efd1558"
+  },
+  "source_receipt_output_key": "02_effects/lipid_class_effects.tsv",
+  "source_receipt_output_sha256": "44b1870cc146db8c3a2ee8fb4cf89714cb9d4fe82c49a34ebcb95ac046b7a7c8",
+  "source_rows": 24,
+  "display_rows": 8,
+  "selection": "All eight public S12 lipid classes from the prespecified cellulose-control-diet PFOS-minus-vehicle comparison; no significance or effect-direction filtering",
+  "column_mapping": {
+    "feature": "feature_name plus n_species display label",
+    "effect": "log2_effect_pfos_minus_vehicle",
+    "lower": "ci95_low",
+    "upper": "ci95_high",
+    "pvalue": "pvalue",
+    "bh": "bh_within_diet_across_8_classes"
+  },
+  "metadata_normalization": {
+    "comparison": "Source PFOS_minus_vehicle expanded with diet, dose, duration and direct-exposure context",
+    "test": "Source two_sided_Welch_t_on_log2_processed_peak_area rendered as readable text",
+    "data_level": "Source sum_of_author_processed_species_peak_areas_within_class rendered as readable text",
+    "inference_status": "Source exploratory_mouse_sample_level_reanalysis; cage_dependence_not_adjustable rendered as readable text"
+  },
+  "full_test_family": "Eight public S12 lipid-class sums within the cellulose-control diet",
+  "statistics_recomputed": false,
+  "interval_recomputed": false,
+  "data_kind": "public_processed_feature_by_mouse_sample_matrix",
+  "observation_unit": "mouse-level liver sample",
+  "exposure_allocation_unit": "unknown; cage and drinking-water bottle allocation not reported",
+  "comparison": "PFOS minus vehicle; direct exposure approximately 3 mg/kg/day for 7 weeks; male C57BL/6J; 16-hour fast; n=8+8 mouse-level observations",
+  "identity_boundary": "Class labels derive from author LipidSearch annotations and processed peak-area sums; they are not absolute concentrations or flux",
+  "source_scope_limit": "Article text reports 1651 liver lipid species, but the only public feature-by-sample S12 contains 944 rows across these eight classes; this preview does not represent the unavailable 707 rows",
+  "inference_boundary": "Direct-exposure external reference; cage dependence is not adjustable; not evidence of paternal F1 transmission",
+  "renderer": "scripts/render.py --kind effect",
+  "renderer_sha256": "9ffa46f485a0ad008a1e902ad5a54df7e3b6c9e0057ffe10fa96909d160ff7eb",
+  "profile": "config/figure_style.json",
+  "profile_sha256": "e22153228d724956351f4964f014e3720877d8591dbf4b5ecf61ab8a8183c227",
+  "runner": "run_public_effect_example.sh",
+  "runner_sha256": "18499c90d2237603632151904e01baa999a0ee42ed2cd46c5ba7e11ac9b53fe0",
+  "core_contract": {
+    "version": "sci-core-2026-10-15-v2",
+    "sha256": "e443ec5bc51799b498f507ea6284acfcbb56b2d6690a9c693f8f1652d6395f9a"
+  },
+  "analysis_contract": {
+    "version": "sci-analysis-routing-2026-10-13-v9",
+    "sha256": "830d7b2e97febd9c33f263a338a3fef452ec3171a07144443129eea65c836070"
+  },
+  "figure_contract": {
+    "version": "sci-figure-task-loading-2026-10-13-v5",
+    "sha256": "980e66aadb4d8f3e30c92b786ef4c3c464f443da69cf3c4ff8da406d9284fff1"
+  }
+}

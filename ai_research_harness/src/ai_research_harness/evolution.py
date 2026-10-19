@@ -1,11 +1,8 @@
 from __future__ import annotations
 
-import os
-
 import json
 import shutil
 import tempfile
-import tomllib
 import uuid
 from pathlib import Path
 from typing import Any
@@ -14,7 +11,8 @@ import yaml
 
 from .memory import load_bundle_cards
 from .models import GoalStatus, MemoryManifest, utc_now
-from .sdk_adapter import AgentBackend, OpenAICodexBackend
+from .runtime import load_agent_config
+from .sdk_adapter import AgentBackend
 from .storage import MemoryStore, RunStore, atomic_write, load_yaml, write_yaml
 
 
@@ -38,11 +36,6 @@ ALLOWED_W_KEYS = {"done_requires", "blocked_requires", "model_may_only_propose_s
 ALLOWED_RHO_KEYS = {"events", "max_cards", "max_tokens", "project_precedence", "conflict_policy", "selection_basis"}
 ALLOWED_C_KEYS = {"goal_checks", "unknown_checker_policy", "priority"}
 REGISTERED_CHECKERS = {"agent_response_present", "no_blocked_marker"}
-
-
-def _load_evolver_instructions() -> str:
-    path = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")).expanduser() / "agents/ai_research_memory_evolver.toml"
-    return str(tomllib.loads(path.read_text(encoding="utf-8"))["developer_instructions"])
 
 
 def _safe_skill_id(value: str) -> str:
@@ -170,7 +163,7 @@ async def propose_candidate(
     run_id: str,
     scope: str,
     store: MemoryStore,
-    backend: AgentBackend | None = None,
+    backend: AgentBackend,
 ) -> tuple[str | None, dict[str, Any]]:
     run_store = RunStore(project_root)
     state = run_store.load_state(run_id)
@@ -193,22 +186,16 @@ async def propose_candidate(
         f"incumbent_manifest={json.dumps(manifest, ensure_ascii=False)}\n"
         f"trace={json.dumps(trace_lines, ensure_ascii=False)}"
     )
-    owns_backend = backend is None
-    active_backend = backend or OpenAICodexBackend()
-    try:
-        if owns_backend:
-            await active_backend.__aenter__()  # type: ignore[attr-defined]
-        result = await active_backend.execute(
-            prompt=prompt,
-            cwd=project_root,
-            developer_instructions=_load_evolver_instructions(),
-            skill_paths=[],
-            sandbox="read_only",
-            output_schema=EVOLUTION_SCHEMA,
-        )
-    finally:
-        if owns_backend:
-            await active_backend.__aexit__(None, None, None)  # type: ignore[attr-defined]
+    config = load_agent_config("sci_memory_evolver")
+    result = await backend.execute(
+        prompt=prompt,
+        cwd=project_root,
+        developer_instructions=config["developer_instructions"],
+        skill_paths=[],
+        sandbox="read_only",
+        output_schema=EVOLUTION_SCHEMA,
+    )
+    atomic_write(run_store.run_dir(run_id) / "evolution_model.json", json.dumps(result.model_configuration, ensure_ascii=False, indent=2) + "\n")
     try:
         proposal = json.loads(result.final_response or "")
     except json.JSONDecodeError as exc:

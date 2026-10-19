@@ -1,0 +1,32 @@
+{
+  "result": "PASS",
+  "reviewer": "implement_composition_state agent visual inspection",
+  "scope": "183 mm native four-panel PNG/PDF plus final-size grayscale and deutan/protan/tritan simulations; not independent scientific peer review",
+  "image_sha256": "81f70e595ce896ddabe340088210bc8be60255d4dca2cee7932435c529d16440",
+  "pdf_sha256": "52eb6fe949bf1ebae80e84b0272865fb547c604294fe867ce4df110d88ceb3d6",
+  "final_size_readability": "PASS",
+  "no_clipping_overlap": "PASS",
+  "data_symbol_match": "PASS",
+  "grayscale": "PASS",
+  "deutan": "PASS",
+  "protan": "PASS",
+  "tritan": "PASS",
+  "scientific_panel_mapping": "PASS",
+  "composite_layout": "PASS",
+  "notes": [
+    "A uses donor-paired adjacent bars and cell-type hatches.",
+    "B contains moderated 95% CIs and filled/open FDR symbols.",
+    "C gives signed numeric effects and separate FDR dots; actual complete-pair n shown, Megakaryocytes marked not fit.",
+    "D connects real donors; color is redundant with labeled x positions.",
+    "Long heatmap labels and color bar no longer overlap.",
+    "2026-10-17 root final full-analysis rerun: PNG byte-identical; PDF text, page bounds, rasterized page and embedded fonts rechecked; input/config/code and redraw-failure guards added.",
+    "2026-10-17 configurable-label and source-prose fix: full public analysis rerun in sibling candidate; all frozen tables and PNG byte-identical, PDF text/page bounds/150-dpi pixels/embedded fonts verified unchanged before promotion."
+  ],
+  "qa_preview_sha256": {
+    "deutan.png": "a0482d3edf676f376a2c5379d350c1f9f86dd02d00599ee319e66f461b018ccf",
+    "final_size.png": "5954c422cee16aca03a436b707132f0d31146f3748b8bbe1309d3fb55e8ddac0",
+    "grayscale.png": "fea0704fbd1f2409111d6423ae0dac5d458d4edf3fb0c379524033e6cf2f437f",
+    "protan.png": "3f79dd59f6ad871cfbfd0dae2256f8498f33c84dbc5589ad5a0a8c06719e73c7",
+    "tritan.png": "ffb147670b9d17bf01affaacf8edc98dcc6a4b3af9e41378d96a327cd1fb2292"
+  }
+}

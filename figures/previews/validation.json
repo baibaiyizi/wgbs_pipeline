@@ -1,8 +1,10 @@
 {
-  "status": "PASS",
-  "figure_pairs": 16,
-  "issues": [],
+  "status": "PASS_WITH_STALE",
+  "figure_pairs": 12,
+  "stale_pairs": 24,
   "receipt_hashes_checked": true,
   "scientific_model_rerun": false,
+  "visual_reviews_passed": 12,
+  "visual_review_binding": "review file SHA256 + PNG SHA256; PDF SHA256 when recorded",
   "manual_visual_review": "not_run_by_updater；自动规格通过不等同视觉或投稿通过"
 }

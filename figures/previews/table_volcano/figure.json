@@ -1,0 +1,47 @@
+{
+  "receipt_schema": "table-figure-v1",
+  "status": "COMPLETED",
+  "statistics_recomputed": false,
+  "data_kind": "synthetic_fixture",
+  "visual_review": "NOT_CHECKED",
+  "scientific_validation": "NOT_CHECKED",
+  "input_sha256": {
+    "input.tsv": "d5c0bc66c249b561d795287030ff2c50006b6b7b74a9cb3bd55dbfd770f57ba5",
+    "source.tsv": "b316cda7e32088b97725372e42f4224785501c41cf67903d8157bd90ebb0d988"
+  },
+  "script_sha256": "61103212bce80413430d8b5795d1e84f0fa5fc0ff74f5066a9e43d94bcdb26d7",
+  "font_sha256": "36efda825bcd7d1de846204c3adad51ced9d9b5cb7df571fb33edc21207e324a",
+  "font_path": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+  "dpi": 300,
+  "input_rows": 8,
+  "plotted_rows": 8,
+  "display_transformation": "-log10 of chosen P column; neg_log10_p stored in source.tsv",
+  "parameters": {
+    "kind": "volcano",
+    "input": "/home/h1028/workspace/templates/figures/examples/table_volcano.tsv",
+    "outdir": "/home/h1028/workspace/templates/figures/previews/table_volcano",
+    "title": "Synthetic example: volcano",
+    "value_label": "Synthetic log2 fold change",
+    "x_label": null,
+    "interval_label": null,
+    "scope": "condition_inference",
+    "data_kind": "synthetic_fixture",
+    "p_column": "padj",
+    "p_cutoff": 0.05,
+    "effect_cutoff": 0.58,
+    "top": 20,
+    "width_mm": 160,
+    "height_mm": 110,
+    "font": "Liberation Sans"
+  },
+  "versions": {
+    "python": "3.13.2",
+    "matplotlib": "3.10.6",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3"
+  },
+  "outputs": {
+    "figure.pdf": "a2e57dc7e62470764ba9d78e7172de4d49e0a0ceb34016c9e33964dd4eda5cff",
+    "figure.png": "a9e789303eaad08cd8b7f86d72667cd8fa9408021ba86447170459158afc3c64"
+  }
+}

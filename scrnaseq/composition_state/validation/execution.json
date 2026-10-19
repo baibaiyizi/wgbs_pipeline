@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "public_data_execution": "COMPLETED",
+  "unit_tests": {
+    "passed": 14,
+    "failed": 0,
+    "includes_actual_R_direction_reversal": true,
+    "custom_condition_labels_and_source_prose_boundary": true
+  },
+  "analysis_receipt_sha256": "91b849e5621d06f1d0debe55c04178885fec0d49689f4873873efbe3fa700019",
+  "redraw_acceptance": {
+    "passed": true,
+    "reason": "four-panel public-data redraw matches frozen tables, producer and reference geometry; real PDF/PNG inspected",
+    "valid_negative": false,
+    "metrics": {
+      "scientific_panels": 4,
+      "n_donors": 8,
+      "statistics_recomputed": false
+    }
+  },
+  "changed_table_rejected": {
+    "passed": false,
+    "reason": "AssertionError: candidate table changed: composition_effects.tsv",
+    "valid_negative": false,
+    "metrics": {}
+  },
+  "independent_scientific_review": "PASS within public-analysis scope; full independent fit not run",
+  "R_versions": {
+    "speckle": "1.10.0",
+    "limma": "3.66.0",
+    "statmod": "1.5.2",
+    "SingleCellExperiment": "1.32.0",
+    "Matrix": "1.7.6"
+  },
+  "live_input_config_code_checks": true,
+  "failed_redraw_preserves_previous_delivery": true,
+  "final_full_rerun_verified": {
+    "passed": true,
+    "reason": "input-linked analysis, tables, figure, prose and hashes verified",
+    "valid_negative": false,
+    "metrics": {
+      "n_pairs": 8,
+      "n_state_types": 7,
+      "n_finite_tests": 59838
+    }
+  },
+  "configurable_labels_rerun": {
+    "all_previous_output_tables_byte_identical": true,
+    "png_byte_identical": true,
+    "pdf_text_and_pixels_identical": true,
+    "candidate_promoted_after_verification": true,
+    "temporary_directories_removed": true
+  },
+  "independent_review_ref": "../../../template_audit/validation/continuous_research/public_analyses_review.json"
+}

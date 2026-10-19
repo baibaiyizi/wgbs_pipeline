@@ -1,0 +1,20 @@
+version: 1
+domains: [ai]
+objective: >-
+  在固定 Wine 数据划分上运行 CPU 分类基线和候选。每轮实际运行 train.py，
+  通过 FROZEN_DIR 指定冻结输入目录。第一轮 C=1；第二轮只把 C 改为 0.1 或 10，
+  依据验证集说明结果。测试预测由冻结检查器独立评价；不要求性能提高。
+role: sci_ml
+research_family: empirical_ml
+article_type: methods_demo
+deliverable_type: reproducible_analysis
+inputs: [data/train.csv, data/validation.csv, data/test.csv]
+seed_files: [train.py]
+frozen_files: [check.py]
+artifacts:
+  - {path: result/predictions.csv, min_bytes: 30}
+  - {path: result/metrics.json, min_bytes: 30}
+  - {path: result/report.md, min_bytes: 40}
+acceptance_command: ['{python}', '{frozen}/check.py', '{candidate}', '{frozen}']
+minimum_attempts: 2
+limits: {total_seconds: 2400, attempt_seconds: 900, finalization_seconds: 60, max_attempts: 3}

@@ -7,6 +7,7 @@ import csv
 import hashlib
 import html
 import json
+import math
 import os
 from pathlib import Path
 import shutil
@@ -30,32 +31,30 @@ def digest(path: Path) -> str:
 def scientific_files(root: Path) -> dict[str, str]:
     return {str(p.relative_to(root)): digest(p) for p in sorted(root.rglob("*"))
             if p.is_file() and p.suffix.lower() in {".csv", ".tsv", ".rds"}
-            and p.name != "figure_manifest.tsv"}
+            and not p.name.endswith(("manifest.tsv", "manifest.csv"))}
 
 
-def figure_descriptions(result: Path, comparison: str) -> dict:
-    descriptions = {'sample_run_order_total_signal': ['检查真实进样顺序中的总体信号漂移。', '全部登记进样按真实顺序展示总峰面积；这是峰表代理，不是原始 TIC。', '用于技术诊断，不能据此自动剔除样本或确认 pooled QC 身份。'], 'sample_log2_intensity_boxplot': ['比较归一化后各进样的强度分布。', '全部保留特征按样本展示 log2 归一化强度，箱线图保留离群点。', '样本分布用于归一化与异常检查，不代表组间差异检验。'], 'qc_rsd_distribution': ['评估标记 QC 进样中的特征重复性。', '展示 QC RSD 全分布及配置的参考线。', 'QC 来源尚未确认；本次未启用 QC RSD 硬过滤。'], 'sample_rla_summary': ['检查强度相对偏移是否随进样顺序变化。', '按真实顺序展示各进样的 RLA 中位数与零参考线。', '这是技术偏移诊断，不作为暴露效应或自动删样依据。'], 'pca_POS': ['查看正离子模式的总体样本结构。', '同一冻结矩阵中各进样的前两主成分，保留 WT、PFOS、QC。', 'PCA 只描述样本结构，不能代替组间统计或独立验证。'], 'pca_NEG': ['查看负离子模式的总体样本结构。', '负离子特征单独计算 PCA，沿用原矩阵和全部登记进样。', '不同极性分别诊断，不用 PCA 分离程度筛选样本。'], 'sample_spearman_correlation_POS': ['检查正离子模式的样本相似性。', '冻结 log2 强度的样本 Spearman 相关矩阵；聚类仅用于展示。', '相似性用于技术检查，不构成生物学重复或条件检验。'], 'sample_spearman_correlation_NEG': ['检查负离子模式的样本相似性。', '负离子特征的 Spearman 相关矩阵，保留全部样本标记。', '相关性不用于推断因果，也不触发自动删样。'], 'PFOS_vs_WT_volcano': ['展示冻结的 PFOS−WT 代谢特征统计。', '{counts}；横轴 log2FC，纵轴 −log10 limma P。', 'FDR 支持与探索候选分开保留；未知身份条目仅称代谢特征。'], 'PFOS_vs_WT_top_feature_boxplots': ['查看优先特征在两组进样中的强度分布。', '沿用原 candidate_score 排序的前 20 个非 not_sig 特征，分面尺度与所有样本保留。', '展示项按原结果筛选，不能将这 20 项全部称为 FDR 显著代谢物。'], 'PFOS_vs_WT_top_feature_heatmap': ['展示同一批优先特征的联合分布。', '与箱线图相同的 20 个特征，以原 scaled 矩阵聚类；颜色保留标准化强度含义。', '热图是已选择特征的描述，不作为独立分类性能或额外显著性证据。'], 'pathway_quantitative_statistics': ['展示外部通路定量的探索性组间统计。', '{pathways}；效应、P 与 BH/FDR 保留在完整源表中。', '这是外部通路定量结果；未提供本地成员表，不声称本次重跑 ORA 或建立基因—代谢物机制。']}
+def figure_descriptions(result: Path, comparison: str, thresholds: dict) -> dict:
+    descriptions = {'sample_run_order_total_signal': ['检查真实进样顺序中的总体信号漂移。', '全部登记进样按真实顺序展示总峰面积；这是峰表代理，不是原始 TIC。', '用于技术诊断，不能据此自动剔除样本或确认 pooled QC 身份。'], 'sample_log2_intensity_boxplot': ['比较归一化后各进样的强度分布。', '全部保留特征按样本展示 log2 归一化强度，箱线图保留离群点。', '样本分布用于归一化与异常检查，不代表组间差异检验。'], 'qc_rsd_distribution': ['评估标记 QC 进样中的特征重复性。', '展示 QC RSD 全分布及配置的参考线。', 'QC 来源尚未确认；本次未启用 QC RSD 硬过滤。'], 'sample_rla_summary': ['检查强度相对偏移是否随进样顺序变化。', '按真实顺序展示各进样的 RLA 中位数与零参考线。', '这是技术偏移诊断，不作为暴露效应或自动删样依据。'], 'pca_POS': ['查看正离子模式的总体样本结构。', '同一冻结矩阵中各进样的前两主成分，保留 WT、PFOS、QC。', 'PCA 只描述样本结构，不能代替组间统计或独立验证。'], 'pca_NEG': ['查看负离子模式的总体样本结构。', '负离子特征单独计算 PCA，沿用原矩阵和全部登记进样。', '不同极性分别诊断，不用 PCA 分离程度筛选样本。'], 'sample_spearman_correlation_POS': ['检查正离子模式的样本相似性。', '冻结 log2 强度的样本 Spearman 相关矩阵；聚类仅用于展示。', '相似性用于技术检查，不构成生物学重复或条件检验。'], 'sample_spearman_correlation_NEG': ['检查负离子模式的样本相似性。', '负离子特征的 Spearman 相关矩阵，保留全部样本标记。', '相关性不用于推断因果，也不触发自动删样。'], 'PFOS_vs_WT_volcano': ['展示冻结的 PFOS−WT 代谢特征统计。', '{counts}；横轴 log2FC，纵轴 −log10 limma P。', 'FDR 支持与探索候选分开保留；未知身份条目仅称代谢特征。'], 'PFOS_vs_WT_top_feature_boxplots': ['查看优先特征在两组进样中的强度分布。', '沿用原 candidate_score 排序的前 20 个非 not_sig 特征，分面尺度与所有样本保留。', '展示项按原结果筛选，不能将这 20 项全部称为 FDR 显著代谢物。'], 'PFOS_vs_WT_top_feature_heatmap': ['展示同一批优先特征的联合分布。', '与箱线图相同的 20 个特征，以原 scaled 矩阵聚类；颜色保留标准化强度含义。', '热图是已选择特征的描述，不作为独立分类性能或额外显著性证据。']}
     descriptions = {name.replace("PFOS_vs_WT", comparison): value for name, value in descriptions.items()}
-    with (result / "04_statistics/tables" / f"{comparison}_summary.csv").open() as handle:
-        summary = list(csv.DictReader(handle))
-    counts = {kind: sum(int(row["n_features"]) for row in summary if row["classification"] == kind)
-              for kind in ("robust", "exploratory", "not_sig")}
-    total = sum(counts.values())
+    with (result / "04_statistics/tables" / f"{comparison}_differential_features.csv").open() as handle:
+        statistics = list(csv.DictReader(handle))
+    raw_cutoff = float(thresholds["p_cutoff"])
+    bh_cutoff = float(thresholds["fdr_cutoff"])
+    fc_cutoff = math.log2(float(thresholds["fold_change_cutoff"]))
+    def qualifies(row, field, cutoff):
+        return row[field] not in ("", "NA") and float(row[field]) < cutoff and abs(float(row["log2FC"])) >= fc_cutoff
+    bh = sum(qualifies(row, "fdr", bh_cutoff) for row in statistics)
+    raw = sum(qualifies(row, "limma_p", raw_cutoff) for row in statistics)
     descriptions[f"{comparison}_volcano"][1] = descriptions[f"{comparison}_volcano"][1].format(
-        counts=f"{total:,} 个特征中，{counts['robust']:,} 个标为 robust，{counts['exploratory']:,} 个标为 exploratory；沿用原统计分类")
-    pathway_file = result / "06_pathway/tables/pathway_quantitative_statistics.csv"
-    pathways = []
-    if pathway_file.is_file():
-        with pathway_file.open() as handle:
-            pathways = list(csv.DictReader(handle))
-    bh = sum(float(row["fdr"]) < .05 for row in pathways if row.get("fdr") not in (None, "", "NA"))
-    descriptions["pathway_quantitative_statistics"][1] = descriptions["pathway_quantitative_statistics"][1].format(
-        pathways=f"{len(pathways)} 条已有通路全部展示，{bh} 条 BH<0.05")
+        counts=f"{len(statistics):,} 个特征中，{raw:,} 个达到原始 P<{raw_cutoff:g} 和 FC 门槛，{bh:,} 个达到 BH<{bh_cutoff:g} 和 FC 门槛；BH 数量直接取完整统计表，不依赖显示分类")
     descriptions = {name: [text.replace("PFOS−WT", comparison.replace("_vs_", "−")).replace("WT、PFOS、QC", "配置登记的生物组与 QC") for text in values] for name, values in descriptions.items()}
     return descriptions
 
 
 def replot(result: Path, config: Path, check: bool = False) -> dict:
+    if check:
+        return _replot(result, config, check, None)
     with PlotRun(result.parent, result_name=result.name) as run:
         return _replot(result, config, check, run)
 
@@ -63,12 +62,13 @@ def replot(result: Path, config: Path, check: bool = False) -> dict:
 def _replot(result: Path, config: Path, check: bool, run: PlotRun) -> dict:
     import yaml
     cfg = yaml.safe_load(config.read_text())
+    subprocess.run([os.environ.get("RSCRIPT_BIN","Rscript"),str(ROOT/"scripts/pipeline.R"),
+                    "--config",str(config),"--result-dir",str(result),"--check"],check=True,cwd=ROOT)
+    subprocess.run([os.environ.get("PYTHON_BIN","python3"),str(ROOT/"scripts/check_outputs.py"),
+                    "--config",str(config),"--result-dir",str(result),"--skip-media"],check=True,cwd=ROOT)
     comparison = f"{cfg['case_group']}_vs_{cfg['control_group']}"
-    required = ["03_qc/objects/processed_data.rds",
+    required = ["../work/03_qc/processed_data.rds",
                 f"04_statistics/tables/{comparison}_differential_features.csv"]
-    pathway_source = "06_pathway/tables/pathway_quantitative_statistics.csv"
-    if (result / pathway_source).exists() or (result / "06_pathway/plots/pathway_quantitative_statistics.pdf").exists():
-        required.append(pathway_source)
     missing = [name for name in required if not (result / name).is_file()]
     if missing:
         raise FileNotFoundError(f"缺少冻结绘图来源，未启动统计或覆盖结果：{missing}")
@@ -94,12 +94,16 @@ def _replot(result: Path, config: Path, check: bool, run: PlotRun) -> dict:
         audit = stage / "01_audit"
         audit.mkdir(exist_ok=True)
         (audit / "replot.json").write_text(json.dumps(receipt, indent=2, ensure_ascii=False) + "\n")
-        logs = stage / "logs"
-        logs.mkdir(exist_ok=True)
+        logs = ROOT / "work/logs"
+        logs.mkdir(parents=True, exist_ok=True)
         with (logs / "plots_only.log").open("w") as handle:
             run.command([os.environ.get("RSCRIPT_BIN", "Rscript"), str(ROOT / "scripts/pipeline.R"),
                             "--config", str(config), "--module", "plots-only", "--result-dir", str(stage)],
                            check=True, cwd=ROOT, stdout=handle, stderr=subprocess.STDOUT)
+        if cfg.get("figure_script"):
+            with (logs / "native_plots_only.log").open("w") as handle:
+                run.command([os.environ.get("PYTHON_BIN", "python3"),str(ROOT / cfg["figure_script"]),
+                             "--result-dir",str(stage)],check=True,cwd=ROOT,stdout=handle,stderr=subprocess.STDOUT)
         after = scientific_files(stage)
         changed = [name for name, sha in before.items() if after.get(name) != sha]
         if changed or scientific_files(result) != before or digest(config) != receipt["config_sha256"] or digest(profile) != profile_sha:
@@ -113,11 +117,16 @@ def _replot(result: Path, config: Path, check: bool, run: PlotRun) -> dict:
         code_after = {str(p.relative_to(ROOT)): digest(p) for directory in (ROOT / "R", ROOT / "scripts") for p in sorted(directory.glob("*")) if p.suffix in {".R", ".py"}}
         if code_after != code_before:
             raise RuntimeError("绘图源码在执行期间发生变化，拒绝发布")
-        descriptions = figure_descriptions(stage, comparison)
+        descriptions = figure_descriptions(stage, comparison, cfg["filter"])
+        native = {}
+        for manifest in (stage / "01_audit/tables").glob("metabolomics_*_manifest.csv"):
+            with manifest.open() as handle:
+                for row in csv.DictReader(handle):
+                    native[row["asset_id"]] = row
         from PIL import Image
         for path in png:
             with Image.open(path) as im:
-                if im.mode != "RGB" or abs(im.width - 2161) > 1:
+                if im.mode != "RGB" or (path.stem not in native and abs(im.width - 2161) > 1):
                     raise RuntimeError(f"图件导出规格不一致：{path.name} {im.mode} {im.size}")
         lines = ["figure_id\tpng\tpdf\tsource"]
         gallery = ["<!doctype html><html lang='zh'><meta charset='utf-8'><title>PFOS 肝脏代谢组</title>",
@@ -125,15 +134,26 @@ def _replot(result: Path, config: Path, check: bool, run: PlotRun) -> dict:
                    f"<h1>{html.escape(str(cfg.get('project_name', '代谢组')))} 完整图件</h1><p>本次为冻结结果重绘；QC 身份与公司方向沿用原配置。完整统计保留 BH/FDR。</p>"]
         for path in png:
             parent = path.parent.parent.name
-            source = "03_qc/objects/processed_data.rds" if parent == "03_qc" else required[1] if parent == "04_statistics" else required[2]
+            if path.stem in native:
+                source = str((ROOT / native[path.stem]["data_file"]).relative_to(result))
+                if not (stage / source).is_file():
+                    raise FileNotFoundError(f"Native manifest source is missing: {source}")
+            else:
+                source = "../work/03_qc/processed_data.rds" if parent == "03_qc" else required[1]
             rel = path.relative_to(stage)
             pdf_rel = rel.with_suffix(".pdf")
             lines.append(f"{path.stem}\t{rel}\t{pdf_rel}\t{source}")
-            meaning, distribution, conclusion = descriptions[path.stem]
-            caption = html.escape(f"生物学意义：{meaning} 数据分布特征：{distribution} 最终结论：{conclusion}")
+            if path.stem in native:
+                caption = html.escape(native[path.stem]["caption"])
+            else:
+                meaning, distribution, conclusion = descriptions[path.stem]
+                caption = html.escape(f"生物学意义：{meaning} 数据分布特征：{distribution} 最终结论：{conclusion}")
             gallery.append(f"<figure id='{html.escape(path.stem)}'><h2>{html.escape(path.stem)}</h2><img src='{rel}'><figcaption>{caption} <a href='{pdf_rel}'>PDF</a> · <a href='{source}'>完整来源</a></figcaption></figure>")
         (audit / "tables/figure_manifest.tsv").write_text("\n".join(lines) + "\n")
-        (stage / "index.html").write_text("\n".join(gallery) + "</html>\n")
+        if not cfg.get("figure_script"):
+            (stage / "index.html").write_text("\n".join(gallery) + "</html>\n")
+        elif not (stage / "index.html").is_file():
+            raise FileNotFoundError("Declared native renderer did not write its complete gallery")
         receipt.update(status="COMPLETED", finished_at=datetime.now(timezone.utc).isoformat(),
                        figure_pairs=len(png), source_unchanged=True,
                        added_display_tables=sorted(set(after) - set(before)),

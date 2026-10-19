@@ -1,0 +1,9 @@
+{
+  "expression": "examples/public_stage/.cache/expression.tsv",
+  "samples": "examples/public_stage/.cache/samples.tsv",
+  "programs": "examples/public_stage/.cache/programs.tsv",
+  "source_metadata": "examples/public_stage/.cache/source.json",
+  "stage_order": ["MII", "E2C", "L2C"],
+  "figure_scripts": "../../figures/scripts",
+  "output": "examples/public_stage/result"
+}

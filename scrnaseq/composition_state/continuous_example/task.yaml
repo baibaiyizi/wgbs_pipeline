@@ -1,0 +1,34 @@
+version: 1
+domains: [biomedical]
+objective: >-
+  实际运行 python3 scrnaseq/composition_state/continuous_example/redraw.py，
+  通过宿主给定的 FROZEN_DIR 读取冻结输入。在候选根目录生成四面板 Figure 和 report.md。
+  只重画已完成 Kang 公开配对分析的冻结小表，statistics_recomputed 必须为 false。
+  如发生工程错误，仅修复候选 redraw.py 并重试；不得改变冻结数据、统计结果或图形语义。
+role: sci_singlecell
+research_family: paired_singlecell
+article_type: methods_demo
+deliverable_type: reproducible_figure
+inputs:
+  - scrnaseq/composition_state/continuous_example/config.json
+  - scrnaseq/composition_state/continuous_example/tables/composition_proportions.tsv
+  - scrnaseq/composition_state/continuous_example/tables/sample_metadata.tsv
+  - scrnaseq/composition_state/continuous_example/tables/composition_effects.tsv
+  - scrnaseq/composition_state/continuous_example/tables/display_state_effects.tsv
+  - scrnaseq/composition_state/continuous_example/tables/state_status.tsv
+  - scrnaseq/composition_state/continuous_example/tables/display_normalized_counts.tsv
+seed_files: [scrnaseq/composition_state/continuous_example/redraw.py]
+frozen_files:
+  - scrnaseq/composition_state/continuous_example/check.py
+  - scrnaseq/composition_state/continuous_example/expected.json
+  - figures/scripts/composition_state.py
+  - figures/scripts/figurekit.py
+  - figures/scripts/figure_style.py
+  - figures/config/figure_style.json
+artifacts:
+  - {path: plots/composition_state/figure.pdf, min_bytes: 10000}
+  - {path: plots/composition_state/figure.png, min_bytes: 10000}
+  - {path: plots/composition_state/figure.json, min_bytes: 200}
+  - {path: report.md, min_bytes: 100}
+acceptance_command: ['python3', '{frozen}/scrnaseq/composition_state/continuous_example/check.py', '{candidate}', '{frozen}']
+minimum_attempts: 1

@@ -1,45 +1,38 @@
 # 非靶向 LC-MS 模板
 
-绘图使用本地 `R/figure_style.json` 冻结配置，通用入口见[生信绘图库](../figures/README.md)。对照/处理绑定蓝/粉；相关固定±1、行标准化±2.5；火山图方向用色、既有robust/exploratory分类用形。复制项目时保留本地源码和profile，记录实际snapshot，不在运行时调用中心库。
+复制模块并修改配置、样本和采集清单；项目运行自己的冻结源码。比较方向为 `case_group - control_group`，当前适用于独立两组，每组至少3个已确认生物学样本。模板不附带真实项目数据。
 
-复制整个目录，只修改 `config/project.yml` 和 `config/samples.tsv`。比较方向始终为 `case_group - control_group`；每个纳入生物学样本占一行，当前支持独立两组、每组至少 3 个样本。重复进样、配对和重复测量需要先形成正确的分析单位，不能直接作为独立 n 输入。
+## 输入和执行
 
-## 两种明确输入
-
-- `input.mode: peak_table`：`filled_table` 为特征×样本峰面积 CSV，首列唯一 `feature_id`；`feature_table` 必须含 `feature_id,mz,rt,polarity`。可另给 `detected_table`，行列必须与 filled 完全一致。
-- `input.mode: mzml`：提供 `config/mzml.tsv`，列为 `file,sample,polarity`。样本身份从 manifest 与样本表连接，不依赖文件名前缀。每个声明的 POS/NEG 极性都须覆盖全部纳入样本；两极性分开执行 XCMS，分别保留填峰前后矩阵。WIFF 转换属于外部准备步骤，先用明确版本的 ProteoWizard 转成 mzML。
-
-没有填峰前矩阵时，检出率为缺失、检出率过滤明确不执行，不能用 filled 矩阵伪造 detected 矩阵。缺少必要文件直接失败，不读取任何真实项目旧结果。
-
-## 运行
+- `input.mode: mzml`：采集清单含 `file,sample,polarity,acquired_at,run_order`，每个极性覆盖全部纳入样本。组别与样本身份仅来自显式清单；WIFF转mzML在外部完成。
+- `input.mode: peak_table`：必须明确提供detected、filled和feature三表；矩阵首列为唯一feature_id，样本列和行键必须完全对应。feature表含mz、rt（秒）、polarity。缺失填峰前矩阵直接失败，不用filled或旧缓存代替。
+- `annotation.table`为CSV/TSV，至少含mz、rt、明确极性，建议提供唯一annotation_id及original_feature_id。仅同极性15 ppm、2秒内匹配，保留所有候选；重复或歧义身份不拆成独立定量峰。注释携带的样本强度不进入统计。
 
 ```bash
-bash run.sh --help
-bash run.sh check                 # 只读检查，不创建结果
-bash metabo_first.sh --dry-run
-bash run.sh all
-bash run.sh --plots-only --check   # 仅核验已有数值源
-bash run.sh --plots-only           # 全量纯绘图，先校验后发布
-# 单模块；依赖必须已在当前签名下生成
-Rscript scripts/pipeline.R --module report
+bash run.sh all --dry-run          # 只读输入配置预检查
+bash run.sh all                    # 一次XCMS及feature闭环，完成后原子发布
+bash run.sh check                  # 只读核验输入、代码、生产状态和产物哈希
+bash run.sh all --resume-features  # 先验证已完成feature，再执行声明的实体/图形扩展
+bash run.sh --plots-only --check
+bash run.sh --plots-only           # 冻结科学表，只重绘
 ```
 
-`metabo_first.sh` 负责清单与峰矩阵；`metabo_second.sh` 负责预处理、QC、注释、limma、外部通路定量和报告。有效配置、软件版本、输入哈希、模块状态保存在结果中。已有结果必须匹配配置、源码及输入签名；改变输入/参数时使用新的 `result_dir`，不静默复用。各实际模块单独记录执行状态；失败或仍在运行的上游不能提供输入，已有完成下游时重跑上游必须使用新的结果目录。
+`run.sh all`每个极性只执行一次声明的XCMS流程。默认从mzML提峰；显式设置`input.xcms_cache_manifest`时只复用经SHA/样本顺序/参数签名验证的原centWave峰和Obiwarp校正RT，重新group/fill及全部下游，不伪称重新提峰。缓存准备入口为`Rscript scripts/prepare_xcms_regroup_cache.R --root ROOT --config CONFIG`，会清除旧填峰和组定义并验证原峰/RT逐值不变。该准备入口只接受当前真实producer登记的work对象，冻结原producer与精确执行代码的小型凭据，绝不要求保存整个旧结果压缩包。若已有缓存来自未保留的源XCMS对象，历史转换明确不可重放；当前缓存可通过原始文件、样本、参数、峰矩阵和RT签名直接核验。原回执不由新代码覆盖。
 
-结果沿用 `01_audit`、`02_peak_table`、`03_qc`、`04_statistics`、`05_annotation`、`06_pathway` 的顺序。数值表放各阶段 `tables/`，图放相应 `plots/`，RDS 放 `objects/`，运行证据放 `logs/`；完整阅读入口为 `result/index.html`。
+分组明确`group_bin_size=0.001 Da + group_ppm=15`，为绝对宽度加相对ppm项；不是纯15ppm。每组成员质心跨度必须通过实际算法理论宽度门，同一样本有多个成员峰时固定`medret`选最接近组中位RT的一条，绝不相加；原索引/面积另表审计。binSize=0虽构造器接受但本机4.8算法会失败，因此不采用。`xcms.chunk_size`控制每批载入文件数，缺省采用workers；与`xcms.workers`一起按可用内存设置，避免框架默认2文件分块闲置worker。`first`负责上游，`second`消费已完成上游，不重跑XCMS。首次预检查使用`all --dry-run`；`check`要求真实已完成的producer，不能把旧文件存在视为通过。可选`entity_script`、`figure_script`是显式声明的后段生产者；后段失败保留已核验的feature结果，整体状态仍为失败。不得把feature完成写成整体完成。需要实际提取离子色谱时，显式传入 `all --eic-script scripts/export_metabolic_eic.R`；执行顺序为实体、EIC、绘图。EIC 脚本由项目提供并生成独立输入、代码和输出回执，模板不默认运行。
 
-纯绘图读取冻结 RDS、差异完整表及已有通路表，复用正式绘图函数；不运行 XCMS、预处理、limma 或通路检验。缺少已声明来源或来源/代码在绘图期间变化则拒绝发布。保留现有图型，未运行的可选通路保持 `not_run`。风格使用本地 `R/figure_style.R` 冻结副本：183 mm、Liberation Sans、8/7 pt、300 dpi RGB 白底 PNG 与嵌入字体 PDF。
+结果按 `01_audit`至`06_pathway`组织；各阶段数值表在`tables/`，图在`plots/`，计算对象在`work/02_peak_table`和`work/03_qc`，日志在`work/logs`。XCMS输出同时保留detected/filled、完整feature边界、原始TIC/BPC、逐扫描RT校正和XcmsExperiment；combined表包含样本强度。输入与执行代码SHA、版本、命令、退出状态及产物SHA写入producer回执；`output_sha256`相对result，`work_output_sha256`相对work，check必须同时通过。RDS随结果联动发布，中断时恢复上一套对象及结果；失败只保留单个work/logs/failures.jsonl中的命令与错误尾部，不保留日期临时树。
 
-## 统计与解释
+## 统计和证据边界
 
-默认原始 `P < 0.05`、`|FC| ≥ 1.5` 为探索性候选；完整表保留 `limma_p` 和 `fdr`，另输出符合 BH/FDR 的特征表。图表和报告不把原始 P 候选描述为多重校正显著。
+主定量集合要求两组**分别**满足真实detected比例阈值（默认0.8）；只有一组满足者进入检出支持层。使用XCMS填峰后的实际积分，残余非正或缺失保留NA；不做half-min填补。逐极性中位数归一化，参考中心只由生物样本决定；QC不改变生物样本归一化因子。
 
-pooled QC 身份未确认时，不允许基于 QC 的 RSD 过滤或漂移校正。进样顺序未知时保留 NA，不能用行号伪造顺序；需要顺序的校正必须明确提供真实 `run_order`。不按 PCA 组间分离删除样本。
+主模型为log2尺度robust limma，保留效应、95%CI、原始P与全feature域BH。固定敏感性包括：unfilled矩阵沿用主因子、真实run_order调整、逐生物样本留一（固定feature集合与归一化因子）。缺乏真实run_order的peak-table项目不运行顺序敏感性，不能用行号替代。默认原始P与FC筛选仅作探索候选；BH独立保存在完整表。
 
-外部注释通过显式 `annotation.table` 提供，保留匹配容差和歧义。level 1 声明需要 `standard_confirmed`。未提供注释时仅报告未鉴定特征。外部通路定量从样本表匹配全部样本；不声称执行了未实现的本地 ORA。
+QC pooled身份未知时仅做诊断，不启用依赖pooled QC的过滤或漂移校正，不因PCA分离自动删样本。注释等级与名称不等于标准品确认。旧厂商通路分数不重新进入当前推断；实体、类别和通路需要有独立成员、背景及生产回执的显式扩展。不同动物的组学只在实体/反应/效应层整合。
 
-## 验证
+## 绘图和验证
 
-本次在含空格的临时目录验证外部峰表到统计、图表和报告；反向比较、缺少填峰前矩阵和无效生物学单位分别检查，见 [内部验证记录](docs/VALIDATION.md)。真实 mzML→XCMS 上游为 `not_run`，不能由峰表闭环推断已完成原始数据复现。
+绘图由源表或冻结RDS产生，使用项目本地字体、线宽和尺寸配置。纯绘图不重估统计，前后核对科学表SHA，PNG/PDF成对并保留完整图册。声明原生绘图器后，两份 atomic/complete 清单必须存在且非空，checker核验图件、源表和代码hash。新增图形扩展读取已完成实体层，不能反向改变统计集合。
 
-依赖版本见 [依赖版本](docs/dependencies.tsv)，来源见 `provenance.tsv`。沿用本地 R/Bioconductor 环境，不在运行中自动安装或升级包。
+回归检查见[验证记录](docs/VALIDATION.md)，环境见[依赖版本](docs/dependencies.tsv)。fixture、真实项目运行和科学解释分别记录，不由测试成功替代科学有效性。运行时不自动安装或升级依赖。

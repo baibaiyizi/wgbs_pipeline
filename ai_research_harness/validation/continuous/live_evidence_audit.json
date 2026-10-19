@@ -1,0 +1,432 @@
+{
+  "created_at": 1792170947.938351,
+  "audited_engine_sha256": "29e84da8c2c42ca8b6557ca9227a9f2cffe674cecb088b5a3f8b9244f07e4930",
+  "final_live_rerun": false,
+  "live_and_regression_scope": "Live records retain their original task, candidate, role and frozen evaluator snapshots. Subsequent recovery hardening was verified by focused fault injection and tests; old receipts were not rewritten.",
+  "runs": [
+    {
+      "label": "cpu",
+      "project": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification",
+      "run_id": "continuous-7c1b977f4959",
+      "state_file": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification/.ai_research/runs/continuous-7c1b977f4959/continuous.json",
+      "status": "complete",
+      "reason": "frozen acceptance and every required artifact passed",
+      "runner_active": false,
+      "launches": 2,
+      "deadline_at": 1792171617.3829699,
+      "usage_total": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 781056,
+        "inputTokens": 938231,
+        "outputTokens": 18286,
+        "reasoningOutputTokens": 4702,
+        "totalTokens": 956517
+      },
+      "usage_completeness": "reported",
+      "engine_at_creation": null,
+      "frozen_checks": {
+        "anchor_signature": true,
+        "task_signature": true,
+        "frozen_snapshot_signatures": true,
+        "seed_snapshot_signatures": true,
+        "roles_snapshot_signatures": true
+      },
+      "private_env_files_remaining": [],
+      "project_auth_files_remaining": [],
+      "attempts": [
+        {
+          "id": "attempt-01",
+          "status": "rejected",
+          "parent": null,
+          "engine_sha256_at_attempt": null,
+          "output_tree_matches": true,
+          "required_artifact_count": 0,
+          "required_artifact_hashes_match": null,
+          "auth_directory_exists": false,
+          "review": null,
+          "sdk_receipts": [
+            {
+              "file": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification/.ai_research/runs/continuous-7c1b977f4959/attempts/attempt-01/runtime/result.json",
+              "sha256": "a0170679e251ada0f6f3b40cdeea159010edeace5b4f5652060beea312bb424c",
+              "terminal_verified": true,
+              "status": "interrupted",
+              "thread_id": "01a1459c-1c91-72a1-b31d-2f272abceef5",
+              "turn_id": "01a1459c-221c-7753-bc95-a1d544ae6550",
+              "model_configuration": {
+                "requested": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "resolved": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "reroutes": []
+              },
+              "requested_resolved_match": true
+            }
+          ]
+        },
+        {
+          "id": "attempt-02",
+          "status": "accepted",
+          "parent": "attempt-01",
+          "engine_sha256_at_attempt": null,
+          "output_tree_matches": true,
+          "required_artifact_count": 3,
+          "required_artifact_hashes_match": true,
+          "auth_directory_exists": false,
+          "review": {
+            "candidate_read_only": true,
+            "fresh_context": true,
+            "issues": [],
+            "model_configuration": {
+              "requested": {
+                "model": "gpt-6-astra",
+                "reasoning_effort": "ultra"
+              },
+              "reroutes": [],
+              "resolved": {
+                "model": "gpt-6-astra",
+                "reasoning_effort": "ultra"
+              }
+            },
+            "next_role": "sci_evaluation",
+            "reason": "当前工程演示的比较与结论成立。只读重算确认：C=1 和 C=0.1 的验证准确率、平衡准确率均为1，均正确27/27；多数类基线为11/27。train.py 仅改变C，缩放器与模型仅在训练集拟合，跨集合ID及完全相同特征行无重叠，保存预测与重算一致。报告正确限定“未观察到提升”，未将回放当作独立实验，也未推断等效或外部泛化。首轮确实中断，C=1为第二轮补跑，已在 result/report.md:17 如实披露；此次通过仅指科学审校，不认定首轮完成，流程验收由宿主决定。knowledge_refs: none。",
+            "thread_id": "01a145a4-0c0e-7820-b192-67112d3b41fa",
+            "turn_id": "01a145a4-10d5-7cc0-8fcb-ed7cbf08c820",
+            "verdict": "pass",
+            "worker_status": "completed"
+          },
+          "sdk_receipts": [
+            {
+              "file": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification/.ai_research/runs/continuous-7c1b977f4959/attempts/attempt-02/runtime/result.json",
+              "sha256": "4b2c6a078a900ecaf650db98c3129f8ae11afa7ff12cd13b855a86704e08cc8d",
+              "terminal_verified": true,
+              "status": "completed",
+              "thread_id": "01a1459e-bacc-7582-845a-54f2f77ac41c",
+              "turn_id": "01a1459e-bf68-7cb3-ad0d-6edd7023c8db",
+              "model_configuration": {
+                "requested": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "resolved": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "reroutes": []
+              },
+              "requested_resolved_match": true
+            },
+            {
+              "file": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification/.ai_research/runs/continuous-7c1b977f4959/attempts/attempt-02/runtime/review_result.json",
+              "sha256": "214a213caa83fed63230e6c8e58867c6e83f0598c6ef4868579bb3176e684a12",
+              "terminal_verified": true,
+              "status": "completed",
+              "thread_id": "01a145a4-0c0e-7820-b192-67112d3b41fa",
+              "turn_id": "01a145a4-10d5-7cc0-8fcb-ed7cbf08c820",
+              "model_configuration": {
+                "requested": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "resolved": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "reroutes": []
+              },
+              "requested_resolved_match": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "biomedical",
+      "project": "/home/h1028/workspace/templates",
+      "run_id": "continuous-5da385c7ff93",
+      "state_file": "/home/h1028/workspace/templates/.ai_research/runs/continuous-5da385c7ff93/continuous.json",
+      "status": "complete",
+      "reason": "frozen acceptance and every required artifact passed",
+      "runner_active": false,
+      "launches": 1,
+      "deadline_at": 1792198733.052394,
+      "usage_total": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 726144,
+        "inputTokens": 865176,
+        "outputTokens": 12476,
+        "reasoningOutputTokens": 3930,
+        "totalTokens": 877652
+      },
+      "usage_completeness": "reported",
+      "engine_at_creation": "ec3fed0e6c453fdce40405c791a2da1cb3eb603c0be778cfb6eecffd1aad62bc",
+      "frozen_checks": {
+        "anchor_signature": true,
+        "task_signature": true,
+        "frozen_snapshot_signatures": true,
+        "seed_snapshot_signatures": true,
+        "roles_snapshot_signatures": true
+      },
+      "private_env_files_remaining": [],
+      "project_auth_files_remaining": [],
+      "attempts": [
+        {
+          "id": "attempt-01",
+          "status": "accepted",
+          "parent": null,
+          "engine_sha256_at_attempt": "ec3fed0e6c453fdce40405c791a2da1cb3eb603c0be778cfb6eecffd1aad62bc",
+          "output_tree_matches": true,
+          "required_artifact_count": 4,
+          "required_artifact_hashes_match": true,
+          "auth_directory_exists": false,
+          "review": {
+            "candidate_read_only": true,
+            "fresh_context": true,
+            "issues": [],
+            "model_configuration": {
+              "requested": {
+                "model": "gpt-6-astra",
+                "reasoning_effort": "ultra"
+              },
+              "reroutes": [],
+              "resolved": {
+                "model": "gpt-6-astra",
+                "reasoning_effort": "ultra"
+              }
+            },
+            "next_role": "sci",
+            "reason": "在冻结重绘演示范围内通过。六张候选表与冻结输入哈希一致；源码仅复制和绘图，statistics_recomputed=false。sample_metadata.tsv:2–17 确认8位供者、16个配对样本；state_status.tsv:2–9 与图中5–8对及巨核细胞未拟合的标注一致。实际PNG及PDF结构、文本检查未发现方向、尺度、显著性标记或缺失值语义错误。report.md:13–18 正确说明固定展示子集、非显著结果及文库与条件混杂，没有升级因果结论。本次通过不代表上游统计的独立复现；最终验收由宿主决定。",
+            "thread_id": "01a145aa-64eb-75e3-9f73-aeca34ad1e9a",
+            "turn_id": "01a145aa-6914-7dc3-9508-8538fd641b33",
+            "verdict": "pass",
+            "worker_status": "completed"
+          },
+          "sdk_receipts": [
+            {
+              "file": "/home/h1028/workspace/templates/.ai_research/runs/continuous-5da385c7ff93/attempts/attempt-01/runtime/result.json",
+              "sha256": "9b09de56c416241a147a2f73821301742e269e0556dd8ce56a5dd12f0280b78f",
+              "terminal_verified": true,
+              "status": "completed",
+              "thread_id": "01a145a7-05ed-7780-9914-43182f8a2871",
+              "turn_id": "01a145a7-0a40-7bd3-a109-45719da5294d",
+              "model_configuration": {
+                "requested": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "resolved": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "reroutes": []
+              },
+              "requested_resolved_match": true
+            },
+            {
+              "file": "/home/h1028/workspace/templates/.ai_research/runs/continuous-5da385c7ff93/attempts/attempt-01/runtime/review_result.json",
+              "sha256": "8636e490c7bf300455bfd81371aa72a0bdffbd1c0b002ab46f659b5a25afae05",
+              "terminal_verified": true,
+              "status": "completed",
+              "thread_id": "01a145aa-64eb-75e3-9f73-aeca34ad1e9a",
+              "turn_id": "01a145aa-6914-7dc3-9508-8538fd641b33",
+              "model_configuration": {
+                "requested": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "resolved": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "reroutes": []
+              },
+              "requested_resolved_match": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "development_stop_probe_1",
+      "project": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification",
+      "run_id": "continuous-1649347fa027",
+      "state_file": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification/.ai_research/runs/continuous-1649347fa027/continuous.json",
+      "status": "blocked",
+      "reason": "worker receipt absent after interruption; external action state requires reconciliation",
+      "runner_active": false,
+      "launches": 2,
+      "deadline_at": 1792171155.2750897,
+      "usage_total": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 68352,
+        "inputTokens": 102225,
+        "outputTokens": 1933,
+        "reasoningOutputTokens": 676,
+        "totalTokens": 104158
+      },
+      "usage_completeness": "partial",
+      "engine_at_creation": null,
+      "frozen_checks": {
+        "anchor_signature": true,
+        "task_signature": true,
+        "frozen_snapshot_signatures": true,
+        "seed_snapshot_signatures": true,
+        "roles_snapshot_signatures": true
+      },
+      "private_env_files_remaining": [],
+      "project_auth_files_remaining": [],
+      "attempts": [
+        {
+          "id": "attempt-01",
+          "status": "rejected",
+          "parent": null,
+          "engine_sha256_at_attempt": null,
+          "output_tree_matches": true,
+          "required_artifact_count": 0,
+          "required_artifact_hashes_match": null,
+          "auth_directory_exists": false,
+          "review": null,
+          "sdk_receipts": []
+        }
+      ]
+    },
+    {
+      "label": "development_stop_probe_2",
+      "project": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification",
+      "run_id": "continuous-940ded60a420",
+      "state_file": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification/.ai_research/runs/continuous-940ded60a420/continuous.json",
+      "status": "stopped",
+      "reason": "explicit stop; attempt retained for reconciliation",
+      "runner_active": false,
+      "launches": 1,
+      "deadline_at": 1792171375.5616362,
+      "usage_total": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 68480,
+        "inputTokens": 103567,
+        "outputTokens": 1800,
+        "reasoningOutputTokens": 577,
+        "totalTokens": 105367
+      },
+      "usage_completeness": "partial",
+      "engine_at_creation": null,
+      "frozen_checks": {
+        "anchor_signature": true,
+        "task_signature": true,
+        "frozen_snapshot_signatures": true,
+        "seed_snapshot_signatures": true,
+        "roles_snapshot_signatures": true
+      },
+      "private_env_files_remaining": [],
+      "project_auth_files_remaining": [],
+      "attempts": [
+        {
+          "id": "attempt-01",
+          "status": "running",
+          "parent": null,
+          "engine_sha256_at_attempt": null,
+          "output_tree_matches": null,
+          "required_artifact_count": 0,
+          "required_artifact_hashes_match": null,
+          "auth_directory_exists": false,
+          "review": null,
+          "sdk_receipts": []
+        }
+      ]
+    },
+    {
+      "label": "biomedical_source_changed",
+      "project": "/home/h1028/workspace/templates",
+      "run_id": "continuous-be8a1bce556f",
+      "state_file": "/home/h1028/workspace/templates/.ai_research/runs/continuous-be8a1bce556f/continuous.json",
+      "status": "blocked",
+      "reason": "ValueError: source input changed or missing: figures/scripts/composition_state.py",
+      "runner_active": false,
+      "launches": 1,
+      "deadline_at": 1792198341.0600271,
+      "usage_total": {
+        "cacheWriteInputTokens": 0,
+        "cachedInputTokens": 758016,
+        "inputTokens": 840727,
+        "outputTokens": 10988,
+        "reasoningOutputTokens": 2913,
+        "totalTokens": 851715
+      },
+      "usage_completeness": "reported",
+      "engine_at_creation": "8db13e8147838bb631ae2881f13aca4cc0bd22c5de0b3d9afabd9bd37e54ce59",
+      "frozen_checks": {
+        "anchor_signature": true,
+        "task_signature": true,
+        "frozen_snapshot_signatures": true,
+        "seed_snapshot_signatures": true,
+        "roles_snapshot_signatures": true
+      },
+      "private_env_files_remaining": [],
+      "project_auth_files_remaining": [],
+      "attempts": [
+        {
+          "id": "attempt-01",
+          "status": "running",
+          "parent": null,
+          "engine_sha256_at_attempt": "8db13e8147838bb631ae2881f13aca4cc0bd22c5de0b3d9afabd9bd37e54ce59",
+          "output_tree_matches": null,
+          "required_artifact_count": 0,
+          "required_artifact_hashes_match": null,
+          "auth_directory_exists": false,
+          "review": null,
+          "sdk_receipts": [
+            {
+              "file": "/home/h1028/workspace/templates/.ai_research/runs/continuous-be8a1bce556f/attempts/attempt-01/runtime/result.json",
+              "sha256": "2129990b8a09e5e8557802534d4706acc75e8cc3d00fb4dfff526d3b3bf38c40",
+              "terminal_verified": true,
+              "status": "completed",
+              "thread_id": "01a145a1-0b4b-7ff3-938e-e1a3a341e0cb",
+              "turn_id": "01a145a1-0f8b-7f20-8f86-7d8dc99ee99d",
+              "model_configuration": {
+                "requested": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "resolved": {
+                  "model": "gpt-6-astra",
+                  "reasoning_effort": "ultra"
+                },
+                "reroutes": []
+              },
+              "requested_resolved_match": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stop_resume": {
+    "run_id": "continuous-7c1b977f4959",
+    "same_deadline": true,
+    "launches": [
+      1,
+      2,
+      2
+    ],
+    "attempt_counts": [
+      1,
+      1,
+      2
+    ],
+    "final_status": "complete"
+  },
+  "regression": {
+    "tests": 100,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 16.576,
+    "junit_sha256": "05c6071c2e01a3e97f1f24a024e9ab34dfc80a0f88d628e1f0b923fc0d572d1a",
+    "engine_sha256": "29e84da8c2c42ca8b6557ca9227a9f2cffe674cecb088b5a3f8b9244f07e4930",
+    "old_suite_tests": 68,
+    "continuous_tests": 32
+  }
+}

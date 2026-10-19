@@ -1,0 +1,106 @@
+{
+  "active_unit": null,
+  "anchor_sha256": "cacacf634a09922f19eec4af69a16290ebec3e78662ab2512e03c8e4191e234c",
+  "attempts": [
+    {
+      "auth_home": "/run/user/1002/sci-auth-obp2v6lj",
+      "decision": {
+        "action": "evaluate",
+        "change": "修复候选 redraw.py 的依赖加载和缓存路径，补充报告。冻结输入、绘图源码及验收器未变；失败日志和检查器依赖路径保存在 run_record.json。",
+        "hypothesis": "首次失败源于绘图依赖缺失；复用同版本 Python 基础环境后已成功重绘。",
+        "next_role": "sci_evaluation",
+        "reason": "四项产物已生成，本地冻结检查通过，PNG 与参考哈希完全一致，statistics_recomputed=false。待宿主独立验收及审查。"
+      },
+      "engine_sha256": "8db13e8147838bb631ae2881f13aca4cc0bd22c5de0b3d9afabd9bd37e54ce59",
+      "evaluation": null,
+      "id": "attempt-01",
+      "input_anchor_sha256": "cacacf634a09922f19eec4af69a16290ebec3e78662ab2512e03c8e4191e234c",
+      "model_configuration": {
+        "requested": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        },
+        "reroutes": [],
+        "resolved": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        }
+      },
+      "parent": null,
+      "role": "sci_singlecell",
+      "source_sha256": {
+        "scrnaseq/composition_state/continuous_example/redraw.py": "f1d972d42823efb7fc55b3361750d3dc24eaf344596d8dc9a6344d703680c8ff"
+      },
+      "started_at": 1792169542.5339308,
+      "status": "running",
+      "usage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 76288,
+          "inputTokens": 79572,
+          "outputTokens": 460,
+          "reasoningOutputTokens": 306,
+          "totalTokens": 80032
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 758016,
+          "inputTokens": 840727,
+          "outputTokens": 10988,
+          "reasoningOutputTokens": 2913,
+          "totalTokens": 851715
+        }
+      },
+      "worker_returncode": 0
+    }
+  ],
+  "current_attempt": null,
+  "deadline_at": 1792198341.0600271,
+  "effort": "ultra",
+  "engine_at_creation": "8db13e8147838bb631ae2881f13aca4cc0bd22c5de0b3d9afabd9bd37e54ce59",
+  "error_counts": {},
+  "last_attempt": "attempt-01",
+  "launches": 1,
+  "model": "gpt-6-astra",
+  "next_role": "sci_singlecell",
+  "preflight": {
+    "deadline_probe_seconds": 1.047,
+    "detached_descendant_terminated": true,
+    "hanging_process_terminated": true,
+    "read_only_frozen_file": true,
+    "writable_candidate": true
+  },
+  "project": "/home/h1028/workspace/templates",
+  "reason": "ValueError: source input changed or missing: figures/scripts/composition_state.py",
+  "review_count": 0,
+  "run_id": "continuous-be8a1bce556f",
+  "runner_unit": "sci-runner-595dc8eee57f.service",
+  "stagnation": 0,
+  "started_at": 1792169541.0600271,
+  "status": "blocked",
+  "updated_at": 1792169850.3566256,
+  "usage_by_turn": {
+    "01a145a1-0b4b-7ff3-938e-e1a3a341e0cb:01a145a1-0f8b-7f20-8f86-7d8dc99ee99d": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 758016,
+      "inputTokens": 840727,
+      "outputTokens": 10988,
+      "reasoningOutputTokens": 2913,
+      "totalTokens": 851715
+    }
+  },
+  "version": 1,
+  "remaining_seconds": 28409.0,
+  "remaining_attempts": 19,
+  "runner_active": false,
+  "usage_total": {
+    "cacheWriteInputTokens": 0,
+    "cachedInputTokens": 758016,
+    "inputTokens": 840727,
+    "outputTokens": 10988,
+    "reasoningOutputTokens": 2913,
+    "totalTokens": 851715
+  },
+  "usage_completeness": "partial"
+}

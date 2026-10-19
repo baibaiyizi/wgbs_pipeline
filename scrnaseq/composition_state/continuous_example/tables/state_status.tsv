@@ -1,0 +1,9 @@
+cell_type	status	reason	n_pairs	n_available_complete_pairs	n_retained_genes	dispersion_fit	model_warnings
+B cells	completed	paired_pseudobulk_deseq2	8	8	8858	parametric	
+CD14+ Monocytes	completed	paired_pseudobulk_deseq2	8	8	10030	parametric	
+CD4 T cells	completed	paired_pseudobulk_deseq2	8	8	10992	parametric	
+CD8 T cells	completed	paired_pseudobulk_deseq2	7	7	7888	mean	The dispersion trend curve fitting did not converge. Switching to a mean-based dispersion trend.
+Dendritic cells	completed	paired_pseudobulk_deseq2	5	5	5836	parametric	
+FCGR3A+ Monocytes	completed	paired_pseudobulk_deseq2	8	8	8312	parametric	
+Megakaryocytes	skipped_ineligible	insufficient_complete_pairs	0	2	0	not_run	
+NK cells	completed	paired_pseudobulk_deseq2	7	7	7922	parametric	

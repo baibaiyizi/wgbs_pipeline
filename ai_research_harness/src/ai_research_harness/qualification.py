@@ -12,7 +12,7 @@ from typing import Any
 from .gate import evaluate_gate, grade_response, validate_candidate_bundle
 from .memory import MemorySelector, load_bundle_cards
 from .models import ArmOutcome, GateDecision, Goal, QualificationTask, WorkingMemory
-from .sdk_adapter import AgentBackend, OpenAICodexBackend
+from .sdk_adapter import AgentBackend
 
 
 EVALUATOR_INSTRUCTIONS = """
@@ -38,7 +38,7 @@ REVIEW_SCHEMA = {
 
 
 class QualificationRunner:
-    def __init__(self, backend: AgentBackend | None = None, *, concurrency: int = 3) -> None:
+    def __init__(self, backend: AgentBackend, *, concurrency: int = 3) -> None:
         self.backend = backend
         self.concurrency = concurrency
         self.selector = MemorySelector()
@@ -88,6 +88,8 @@ class QualificationRunner:
                 "turn_id": result.turn_id,
                 "status": result.status,
                 "completed_items": result.completed_items,
+                "model_configuration": result.model_configuration,
+                "error": result.error,
                 "input_sha256": hashlib.sha256(task.prompt.encode("utf-8")).hexdigest(),
             },
         )
@@ -134,6 +136,8 @@ class QualificationRunner:
             "turn_id": result.turn_id,
             "status": result.status,
             "completed_items": result.completed_items,
+            "model_configuration": result.model_configuration,
+            "error": result.error,
             "response": result.final_response,
             "usage": result.usage,
             "duration_ms": result.duration_ms,
@@ -195,8 +199,7 @@ class QualificationRunner:
         candidate_bundle: Path,
         cwd: Path,
     ) -> tuple[list[ArmOutcome], list[ArmOutcome], dict[str, list[dict[str, Any]]]]:
-        owns_backend = self.backend is None
-        backend = self.backend or OpenAICodexBackend()
+        backend = self.backend
         trials: dict[str, list[dict[str, Any]]] = {}
 
         async def run_task(task: QualificationTask) -> tuple[ArmOutcome, ArmOutcome]:
@@ -215,13 +218,7 @@ class QualificationRunner:
             ]
             return incumbent, candidate
 
-        try:
-            if owns_backend:
-                await backend.__aenter__()  # type: ignore[attr-defined]
-            pairs = await asyncio.gather(*(run_task(task) for task in tasks))
-        finally:
-            if owns_backend:
-                await backend.__aexit__(None, None, None)  # type: ignore[attr-defined]
+        pairs = await asyncio.gather(*(run_task(task) for task in tasks))
         return [pair[0] for pair in pairs], [pair[1] for pair in pairs], trials
 
 
@@ -232,9 +229,10 @@ async def run_live_gate(
     candidate_bundle: Path,
     cwd: Path,
     source_failure_ids: list[str],
+    backend: AgentBackend,
     concurrency: int = 3,
 ) -> tuple[GateDecision, dict[str, Any]]:
-    runner = QualificationRunner(concurrency=concurrency)
+    runner = QualificationRunner(backend, concurrency=concurrency)
     incumbent, candidate, trials = await runner.run(
         tasks=tasks,
         incumbent_bundle=incumbent_bundle,
@@ -272,6 +270,9 @@ def _total_tokens(usage: dict[str, Any]) -> int:
 
 def _budget_violations(result) -> list[str]:
     violations: list[str] = []
+    configuration = result.model_configuration
+    if configuration and (configuration.get("requested") != configuration.get("resolved") or configuration.get("reroutes")):
+        violations.append("model configuration changed from the explicitly requested matched budget")
     action_types = {"commandExecution", "fileChange", "mcpToolCall", "webSearch", "collabAgentToolCall"}
     actions = [
         item
@@ -306,8 +307,7 @@ def _gate_metrics(
     candidate_bytes = _bundle_size(candidate_bundle)
     return {
         "fixed_budget": {
-            "model": "gpt-5.6-sol",
-            "reasoning_effort": "xhigh",
+            "model_configurations": [item.trace.get("model_configuration", {}) for item in incumbent + candidate],
             "model_seed": "not_exposed_by_openai-codex-0.147.0",
             "bootstrap_seed": 260824876,
             "turns_per_attempt": 1,

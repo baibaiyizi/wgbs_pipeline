@@ -1,0 +1,828 @@
+{
+  "previous_bundled_runtime_probe": {
+    "requested": {
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra"
+    },
+    "scope": "真实 SDK start/resume；不证明原生子角色热加载",
+    "runs": [
+      {
+        "stage": "start",
+        "thread_id": "01a14205-3623-7eb2-9b7d-7906ba8c694b",
+        "turn_id": "01a14205-3ee2-7c00-bfa7-b6c3e57d8a03",
+        "status": "failed",
+        "response": null,
+        "model_configuration": {
+          "requested": {
+            "model": "gpt-6-astra",
+            "reasoning_effort": "ultra"
+          },
+          "resolved": {
+            "model": "gpt-6-astra",
+            "reasoning_effort": "ultra"
+          },
+          "reroutes": []
+        },
+        "usage": {},
+        "error": {
+          "additionalDetails": null,
+          "codexErrorInfo": "other",
+          "message": "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6-astra' model requires a newer version of Codex. Please upgrade to the latest app or CLI and try again.\"}}"
+        }
+      },
+      {
+        "stage": "resume",
+        "thread_id": "01a14205-3623-7eb2-9b7d-7906ba8c694b",
+        "turn_id": "01a14205-5502-71a2-9ab4-38fee45dc837",
+        "status": "failed",
+        "response": null,
+        "model_configuration": {
+          "requested": {
+            "model": "gpt-6-astra",
+            "reasoning_effort": "ultra"
+          },
+          "resolved": {
+            "model": "gpt-6-astra",
+            "reasoning_effort": "ultra"
+          },
+          "reroutes": []
+        },
+        "usage": {},
+        "error": {
+          "additionalDetails": null,
+          "codexErrorInfo": "other",
+          "message": "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6-astra' model requires a newer version of Codex. Please upgrade to the latest app or CLI and try again.\"}}"
+        }
+      }
+    ],
+    "status": "failed"
+  },
+  "scope": "真实SDK start/resume与两组新父会话原生SCI调用链；不证明已有会话热加载",
+  "runtime": "codex-cli 0.162.1",
+  "runs": [
+    {
+      "stage": "start",
+      "thread_id": "01a14206-937f-7450-a4ce-db040e607612",
+      "turn_id": "01a14206-945a-7723-8e1d-a3efe41f5361",
+      "status": "completed",
+      "response": "OK",
+      "model_configuration": {
+        "requested": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        },
+        "resolved": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        },
+        "reroutes": []
+      },
+      "error": null,
+      "usage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 0,
+          "inputTokens": 18961,
+          "outputTokens": 5,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 18966
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 0,
+          "inputTokens": 18961,
+          "outputTokens": 5,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 18966
+        }
+      }
+    },
+    {
+      "stage": "resume",
+      "thread_id": "01a14206-937f-7450-a4ce-db040e607612",
+      "turn_id": "01a14206-cfc3-7b10-bc97-c100b47615a7",
+      "status": "completed",
+      "response": "OK",
+      "model_configuration": {
+        "requested": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        },
+        "resolved": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        },
+        "reroutes": []
+      },
+      "error": null,
+      "usage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 18816,
+          "inputTokens": 25013,
+          "outputTokens": 5,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 25018
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 18816,
+          "inputTokens": 43974,
+          "outputTokens": 10,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 43984
+        }
+      }
+    }
+  ],
+  "status": "passed",
+  "checks": {
+    "harness_pytest": {
+      "passed": 68,
+      "failed": 0
+    },
+    "sci_configuration_unittest": {
+      "passed": 15,
+      "failed": 0
+    },
+    "offline_doctor": "complete",
+    "parent_settings_simulation": [
+      [
+        "parent-a",
+        "medium"
+      ],
+      [
+        "parent-b",
+        "ultra"
+      ]
+    ],
+    "native_child_chain": "passed: medium and ultra; parent -> sci -> writer/reviewer",
+    "global_model_and_permission_defaults": "unchanged",
+    "online_doctor": "complete",
+    "pre_generation_model_validation": "passed: start/resume reject model mismatch, effort mismatch, and unverified None before turn_start",
+    "sdk_raw_notifications": "passed: public UnknownNotification.params preserved; live parent plus writer turn completed"
+  },
+  "native_chains": {
+    "medium": {
+      "requested": {
+        "model": "gpt-6-astra",
+        "effort": "medium"
+      },
+      "model_configuration": {
+        "requested": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "medium"
+        },
+        "resolved": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "medium"
+        },
+        "reroutes": []
+      },
+      "status": "passed",
+      "nodes": [
+        {
+          "thread_id": "01a14208-f8c3-7632-b8f5-c1c858276326",
+          "session_file": "/home/h1028/.codex/sessions/2026/10/16/rollout-2026-10-16T08-07-26-01a14208-f8c3-7632-b8f5-c1c858276326.jsonl",
+          "metadata": {
+            "id": "01a14208-f8c3-7632-b8f5-c1c858276326",
+            "source": "vscode",
+            "agent_role": null
+          },
+          "turn_contexts": [
+            {
+              "turn_id": "01a14208-f99f-7751-bdc7-5672491ae3b0",
+              "model": "gpt-6-astra",
+              "effort": "medium"
+            }
+          ],
+          "spawn_calls": [
+            {
+              "task_name": "sci_check",
+              "agent_type": "sci",
+              "fork_turns": "none"
+            }
+          ],
+          "children": [
+            "01a14209-660c-72c2-8ad7-992a68565a62"
+          ],
+          "turn_statuses": [
+            "completed"
+          ]
+        },
+        {
+          "thread_id": "01a14209-660c-72c2-8ad7-992a68565a62",
+          "session_file": "/home/h1028/.codex/sessions/2026/10/16/rollout-2026-10-16T08-07-54-01a14209-660c-72c2-8ad7-992a68565a62.jsonl",
+          "metadata": {
+            "id": "01a14209-660c-72c2-8ad7-992a68565a62",
+            "source": {
+              "subagent": {
+                "thread_spawn": {
+                  "parent_thread_id": "01a14208-f8c3-7632-b8f5-c1c858276326",
+                  "depth": 1,
+                  "agent_path": "/root/sci_check",
+                  "agent_nickname": "Confucius",
+                  "agent_role": "sci"
+                }
+              }
+            },
+            "agent_role": "sci"
+          },
+          "turn_contexts": [
+            {
+              "turn_id": "01a14209-6690-7140-806b-0423e56872af",
+              "model": "gpt-6-astra",
+              "effort": "medium"
+            }
+          ],
+          "spawn_calls": [
+            {
+              "task_name": "writer_check",
+              "agent_type": "sci_writer",
+              "fork_turns": "none"
+            },
+            {
+              "task_name": "reviewer_check",
+              "agent_type": "sci_reviewer",
+              "fork_turns": "none"
+            }
+          ],
+          "children": [
+            "01a14209-7af3-7c93-8ebe-877d51ce16ca",
+            "01a14209-9ff8-71f2-be06-cba7dacac38f"
+          ],
+          "turn_statuses": [
+            "completed"
+          ]
+        },
+        {
+          "thread_id": "01a14209-7af3-7c93-8ebe-877d51ce16ca",
+          "session_file": "/home/h1028/.codex/sessions/2026/10/16/rollout-2026-10-16T08-07-59-01a14209-7af3-7c93-8ebe-877d51ce16ca.jsonl",
+          "metadata": {
+            "id": "01a14209-7af3-7c93-8ebe-877d51ce16ca",
+            "source": {
+              "subagent": {
+                "thread_spawn": {
+                  "parent_thread_id": "01a14209-660c-72c2-8ad7-992a68565a62",
+                  "depth": 2,
+                  "agent_path": "/root/sci_check/writer_check",
+                  "agent_nickname": "James",
+                  "agent_role": "sci_writer"
+                }
+              }
+            },
+            "agent_role": "sci_writer"
+          },
+          "turn_contexts": [
+            {
+              "turn_id": "01a14209-7b2f-7853-a5f4-a4557712986c",
+              "model": "gpt-6-astra",
+              "effort": "medium"
+            }
+          ],
+          "spawn_calls": [],
+          "children": [],
+          "turn_statuses": [
+            "completed"
+          ]
+        },
+        {
+          "thread_id": "01a14209-9ff8-71f2-be06-cba7dacac38f",
+          "session_file": "/home/h1028/.codex/sessions/2026/10/16/rollout-2026-10-16T08-08-09-01a14209-9ff8-71f2-be06-cba7dacac38f.jsonl",
+          "metadata": {
+            "id": "01a14209-9ff8-71f2-be06-cba7dacac38f",
+            "source": {
+              "subagent": {
+                "thread_spawn": {
+                  "parent_thread_id": "01a14209-660c-72c2-8ad7-992a68565a62",
+                  "depth": 2,
+                  "agent_path": "/root/sci_check/reviewer_check",
+                  "agent_nickname": "Euler",
+                  "agent_role": "sci_reviewer"
+                }
+              }
+            },
+            "agent_role": "sci_reviewer"
+          },
+          "turn_contexts": [
+            {
+              "turn_id": "01a14209-a030-79e3-be1b-bff368be009c",
+              "model": "gpt-6-astra",
+              "effort": "medium"
+            }
+          ],
+          "spawn_calls": [],
+          "children": [],
+          "turn_statuses": [
+            "completed"
+          ]
+        }
+      ],
+      "generated_turns": 4
+    },
+    "ultra": {
+      "requested": {
+        "model": "gpt-6-astra",
+        "effort": "ultra"
+      },
+      "model_configuration": {
+        "requested": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        },
+        "resolved": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        },
+        "reroutes": []
+      },
+      "status": "passed",
+      "nodes": [
+        {
+          "thread_id": "01a14209-e5b4-7531-8650-5b0334db6b11",
+          "session_file": "/home/h1028/.codex/sessions/2026/10/16/rollout-2026-10-16T08-08-27-01a14209-e5b4-7531-8650-5b0334db6b11.jsonl",
+          "metadata": {
+            "id": "01a14209-e5b4-7531-8650-5b0334db6b11",
+            "source": "vscode",
+            "agent_role": null
+          },
+          "turn_contexts": [
+            {
+              "turn_id": "01a14209-e68c-71d2-aada-bfffca92122b",
+              "model": "gpt-6-astra",
+              "effort": "ultra"
+            }
+          ],
+          "spawn_calls": [
+            {
+              "task_name": "sci_check",
+              "agent_type": "sci",
+              "fork_turns": "none"
+            }
+          ],
+          "children": [
+            "01a1420a-02c3-7811-848e-8b903ba54871"
+          ],
+          "turn_statuses": [
+            "completed"
+          ]
+        },
+        {
+          "thread_id": "01a1420a-02c3-7811-848e-8b903ba54871",
+          "session_file": "/home/h1028/.codex/sessions/2026/10/16/rollout-2026-10-16T08-08-34-01a1420a-02c3-7811-848e-8b903ba54871.jsonl",
+          "metadata": {
+            "id": "01a1420a-02c3-7811-848e-8b903ba54871",
+            "source": {
+              "subagent": {
+                "thread_spawn": {
+                  "parent_thread_id": "01a14209-e5b4-7531-8650-5b0334db6b11",
+                  "depth": 1,
+                  "agent_path": "/root/sci_check",
+                  "agent_nickname": "Gibbs",
+                  "agent_role": "sci"
+                }
+              }
+            },
+            "agent_role": "sci"
+          },
+          "turn_contexts": [
+            {
+              "turn_id": "01a1420a-0348-7ab3-8569-63be1bfda853",
+              "model": "gpt-6-astra",
+              "effort": "ultra"
+            }
+          ],
+          "spawn_calls": [
+            {
+              "task_name": "writer_check",
+              "agent_type": "sci_writer",
+              "fork_turns": "none"
+            },
+            {
+              "task_name": "reviewer_check",
+              "agent_type": "sci_reviewer",
+              "fork_turns": "none"
+            }
+          ],
+          "children": [
+            "01a1420a-16da-7523-b59e-c706b766f899",
+            "01a1420a-34d1-70f0-a68d-6422626b910c"
+          ],
+          "turn_statuses": [
+            "completed"
+          ]
+        },
+        {
+          "thread_id": "01a1420a-16da-7523-b59e-c706b766f899",
+          "session_file": "/home/h1028/.codex/sessions/2026/10/16/rollout-2026-10-16T08-08-39-01a1420a-16da-7523-b59e-c706b766f899.jsonl",
+          "metadata": {
+            "id": "01a1420a-16da-7523-b59e-c706b766f899",
+            "source": {
+              "subagent": {
+                "thread_spawn": {
+                  "parent_thread_id": "01a1420a-02c3-7811-848e-8b903ba54871",
+                  "depth": 2,
+                  "agent_path": "/root/sci_check/writer_check",
+                  "agent_nickname": "Kant",
+                  "agent_role": "sci_writer"
+                }
+              }
+            },
+            "agent_role": "sci_writer"
+          },
+          "turn_contexts": [
+            {
+              "turn_id": "01a1420a-1711-7a72-b98d-f9d454867041",
+              "model": "gpt-6-astra",
+              "effort": "ultra"
+            }
+          ],
+          "spawn_calls": [],
+          "children": [],
+          "turn_statuses": [
+            "completed"
+          ]
+        },
+        {
+          "thread_id": "01a1420a-34d1-70f0-a68d-6422626b910c",
+          "session_file": "/home/h1028/.codex/sessions/2026/10/16/rollout-2026-10-16T08-08-47-01a1420a-34d1-70f0-a68d-6422626b910c.jsonl",
+          "metadata": {
+            "id": "01a1420a-34d1-70f0-a68d-6422626b910c",
+            "source": {
+              "subagent": {
+                "thread_spawn": {
+                  "parent_thread_id": "01a1420a-02c3-7811-848e-8b903ba54871",
+                  "depth": 2,
+                  "agent_path": "/root/sci_check/reviewer_check",
+                  "agent_nickname": "Peirce",
+                  "agent_role": "sci_reviewer"
+                }
+              }
+            },
+            "agent_role": "sci_reviewer"
+          },
+          "turn_contexts": [
+            {
+              "turn_id": "01a1420a-350a-75d1-8401-2a6b0c878d02",
+              "model": "gpt-6-astra",
+              "effort": "ultra"
+            }
+          ],
+          "spawn_calls": [],
+          "children": [],
+          "turn_statuses": [
+            "completed"
+          ]
+        }
+      ],
+      "generated_turns": 4
+    }
+  },
+  "resume_with_subagent_history": {
+    "thread_id": "01a14209-e5b4-7531-8650-5b0334db6b11",
+    "turn_id": "01a1420c-dcb7-7663-8f7b-720c9d38cc1f",
+    "status": "completed",
+    "response": "OK",
+    "model_configuration": {
+      "requested": {
+        "model": "gpt-6-astra",
+        "reasoning_effort": "ultra"
+      },
+      "resolved": {
+        "model": "gpt-6-astra",
+        "reasoning_effort": "ultra"
+      },
+      "reroutes": []
+    },
+    "error": null
+  },
+  "infrastructure_turns": {
+    "completed": 13,
+    "failed_old_bundled_runtime": 2,
+    "writing_evaluation_budget_used": 0
+  },
+  "native_spawn_notification_validation": {
+    "status": "passed",
+    "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+    "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+    "response": "OK",
+    "model_configuration": {
+      "requested": {
+        "model": "gpt-6-astra",
+        "reasoning_effort": "ultra"
+      },
+      "resolved": {
+        "model": "gpt-6-astra",
+        "reasoning_effort": "ultra"
+      },
+      "reroutes": []
+    },
+    "error": null,
+    "completed_items": [
+      {
+        "clientId": null,
+        "content": [
+          {
+            "text": "这是原生子agent通知流的短功能验证。通过原生spawn_agent启动agent_type=sci_writer（不要覆盖model或reasoning_effort），任务只有回复OK，不读写文件，不读取技能，不启动其他子agent。等待它完成，你也只回复OK。必须实际委派一次。",
+            "text_elements": [],
+            "type": "text"
+          }
+        ],
+        "id": "01a14212-ab42-74a2-adbf-ba816fff7ef8",
+        "type": "userMessage"
+      },
+      {
+        "agentPath": "/root/notification_smoke",
+        "agentThreadId": "01a14212-bec3-7ea3-bd63-6e2c8a2d2b95",
+        "id": "call_1673bf252a274243b1fbea98c926c4e4",
+        "kind": "started",
+        "type": "subAgentActivity"
+      },
+      {
+        "type": "subAgentActivity",
+        "model": null,
+        "reasoningEffort": null,
+        "id": "subagent-completed-01a14212-bf48-74c2-9351-9d36f84ad9f6",
+        "kind": "completed",
+        "agentThreadId": "01a14212-bec3-7ea3-bd63-6e2c8a2d2b95",
+        "agentPath": "/root/notification_smoke"
+      },
+      {
+        "agentsStates": {},
+        "id": "call_a73aff82da4a4346bec24eab3037c2fe",
+        "model": null,
+        "prompt": null,
+        "reasoningEffort": null,
+        "receiverThreadIds": [],
+        "senderThreadId": "01a14212-a0af-7273-8798-2c273580d4fe",
+        "status": "completed",
+        "tool": "wait",
+        "type": "collabAgentToolCall"
+      },
+      {
+        "id": "msg_03db63cf7e138b81016ad16d464d1c8191aa517e601c46e3b1",
+        "memoryCitation": null,
+        "phase": "final_answer",
+        "text": "OK",
+        "type": "agentMessage"
+      }
+    ],
+    "events": [
+      {
+        "event": "model/resolved",
+        "payload": {
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "requested": {
+            "model": "gpt-6-astra",
+            "reasoning_effort": "ultra"
+          },
+          "resolved": {
+            "model": "gpt-6-astra",
+            "reasoning_effort": "ultra"
+          },
+          "reroutes": []
+        }
+      },
+      {
+        "event": "turn/started",
+        "payload": {
+          "method": "turn/started",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6"
+        }
+      },
+      {
+        "event": "item/started",
+        "payload": {
+          "method": "item/started",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6"
+        }
+      },
+      {
+        "event": "item/completed",
+        "payload": {
+          "method": "item/completed",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+          "item_id": "01a14212-ab42-74a2-adbf-ba816fff7ef8",
+          "item_type": "userMessage",
+          "item_status": "completed"
+        }
+      },
+      {
+        "event": "item/started",
+        "payload": {
+          "method": "item/started",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6"
+        }
+      },
+      {
+        "event": "item/completed",
+        "payload": {
+          "method": "item/completed",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+          "item_id": "call_1673bf252a274243b1fbea98c926c4e4",
+          "item_type": "subAgentActivity",
+          "item_status": "completed"
+        }
+      },
+      {
+        "event": "thread/tokenUsage/updated",
+        "payload": {
+          "method": "thread/tokenUsage/updated",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+          "usage": {
+            "threadId": "01a14212-a0af-7273-8798-2c273580d4fe",
+            "tokenUsage": {
+              "last": {
+                "cacheWriteInputTokens": 0,
+                "cachedInputTokens": 0,
+                "inputTokens": 19078,
+                "outputTokens": 79,
+                "reasoningOutputTokens": 0,
+                "totalTokens": 19157
+              },
+              "modelContextWindow": 258400,
+              "total": {
+                "cacheWriteInputTokens": 0,
+                "cachedInputTokens": 0,
+                "inputTokens": 19078,
+                "outputTokens": 79,
+                "reasoningOutputTokens": 0,
+                "totalTokens": 19157
+              }
+            },
+            "turnId": "01a14212-a17e-7052-b1f0-f39bfac9ced6"
+          }
+        }
+      },
+      {
+        "event": "item/started",
+        "payload": {
+          "method": "item/started",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6"
+        }
+      },
+      {
+        "event": "item/started",
+        "payload": {
+          "method": "item/started",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6"
+        }
+      },
+      {
+        "event": "item/completed",
+        "payload": {
+          "method": "item/completed",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+          "item_id": "subagent-completed-01a14212-bf48-74c2-9351-9d36f84ad9f6",
+          "item_type": "subAgentActivity",
+          "item_status": "completed"
+        }
+      },
+      {
+        "event": "item/completed",
+        "payload": {
+          "method": "item/completed",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+          "item_id": "call_a73aff82da4a4346bec24eab3037c2fe",
+          "item_type": "collabAgentToolCall",
+          "item_status": "completed"
+        }
+      },
+      {
+        "event": "thread/tokenUsage/updated",
+        "payload": {
+          "method": "thread/tokenUsage/updated",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+          "usage": {
+            "threadId": "01a14212-a0af-7273-8798-2c273580d4fe",
+            "tokenUsage": {
+              "last": {
+                "cacheWriteInputTokens": 0,
+                "cachedInputTokens": 18944,
+                "inputTokens": 19180,
+                "outputTokens": 21,
+                "reasoningOutputTokens": 0,
+                "totalTokens": 19201
+              },
+              "modelContextWindow": 258400,
+              "total": {
+                "cacheWriteInputTokens": 0,
+                "cachedInputTokens": 18944,
+                "inputTokens": 38258,
+                "outputTokens": 100,
+                "reasoningOutputTokens": 0,
+                "totalTokens": 38358
+              }
+            },
+            "turnId": "01a14212-a17e-7052-b1f0-f39bfac9ced6"
+          }
+        }
+      },
+      {
+        "event": "item/started",
+        "payload": {
+          "method": "item/started",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6"
+        }
+      },
+      {
+        "event": "item/agentMessage/delta",
+        "payload": {
+          "method": "item/agentMessage/delta",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6"
+        }
+      },
+      {
+        "event": "item/completed",
+        "payload": {
+          "method": "item/completed",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+          "item_id": "msg_03db63cf7e138b81016ad16d464d1c8191aa517e601c46e3b1",
+          "item_type": "agentMessage",
+          "item_status": "completed"
+        }
+      },
+      {
+        "event": "thread/tokenUsage/updated",
+        "payload": {
+          "method": "thread/tokenUsage/updated",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+          "usage": {
+            "threadId": "01a14212-a0af-7273-8798-2c273580d4fe",
+            "tokenUsage": {
+              "last": {
+                "cacheWriteInputTokens": 0,
+                "cachedInputTokens": 18944,
+                "inputTokens": 19265,
+                "outputTokens": 5,
+                "reasoningOutputTokens": 0,
+                "totalTokens": 19270
+              },
+              "modelContextWindow": 258400,
+              "total": {
+                "cacheWriteInputTokens": 0,
+                "cachedInputTokens": 37888,
+                "inputTokens": 57523,
+                "outputTokens": 105,
+                "reasoningOutputTokens": 0,
+                "totalTokens": 57628
+              }
+            },
+            "turnId": "01a14212-a17e-7052-b1f0-f39bfac9ced6"
+          }
+        }
+      },
+      {
+        "event": "turn/completed",
+        "payload": {
+          "method": "turn/completed",
+          "thread_id": "01a14212-a0af-7273-8798-2c273580d4fe",
+          "turn_id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+          "turn": {
+            "completedAt": 1792109894,
+            "durationMs": 14833,
+            "error": null,
+            "id": "01a14212-a17e-7052-b1f0-f39bfac9ced6",
+            "items": [
+              {
+                "id": "msg_03db63cf7e138b81016ad16d464d1c8191aa517e601c46e3b1",
+                "memoryCitation": null,
+                "phase": "final_answer",
+                "text": "OK",
+                "type": "agentMessage"
+              }
+            ],
+            "itemsView": "summary",
+            "startedAt": 1792109879,
+            "status": "completed"
+          }
+        }
+      }
+    ],
+    "children": [
+      {
+        "thread_id": "01a14212-bec3-7ea3-bd63-6e2c8a2d2b95",
+        "turn_statuses": [
+          "completed"
+        ]
+      }
+    ]
+  }
+}

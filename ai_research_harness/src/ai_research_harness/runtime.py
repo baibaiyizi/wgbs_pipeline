@@ -9,13 +9,20 @@ from pathlib import Path
 from .checkers import default_registry
 from .memory import MemorySelector, load_bundle_cards, load_bundle_settings
 from .models import Goal, GoalStatus, TraceRecord, WorkingMemory
-from .sdk_adapter import AgentBackend, OpenAICodexBackend, SDKRunResult
+from .sdk_adapter import AgentBackend, SDKRunResult
 from .storage import MemoryStore, RunStore, atomic_write, model_sha256, sha256_file
 
 
 PACKAGE_ROOT = Path(__file__).resolve().parent
 ASSETS = PACKAGE_ROOT / "assets"
-DEFAULT_AGENT_CONFIG = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")).expanduser() / "agents/ai_research.toml"
+HARNESS_CONTRACTS = ("sci_core_contract.md", "sci_ai_contract.md", "sci_harness_contract.md")
+SCI_ROLES = {
+    "sci", "sci_analyst", "sci_evidence", "sci_writer", "sci_reviewer", "sci_ml",
+    "sci_transcriptomics", "sci_singlecell", "sci_spatialomics", "sci_metabolomics",
+    "sci_epigenomics", "sci_multiomics", "sci_network_pharmacology", "sci_molecular_modeling",
+    "sci_evaluation", "sci_engineer", "sci_systems", "sci_theory", "sci_security", "sci_hci",
+    "sci_memory_evolver",
+}
 ARTIFACT_CLAIM_MARKERS = (
     "创建文件",
     "生成文件",
@@ -32,9 +39,32 @@ def global_memory_root() -> Path:
     return Path(configured).expanduser() if configured else Path.home() / ".codex" / "ai_research_memory"
 
 
-def load_orchestrator_instructions(path: Path = DEFAULT_AGENT_CONFIG) -> str:
+def agent_directory() -> Path:
+    default = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")).expanduser() / "agents"
+    return Path(os.environ.get("SCI_AGENT_DIR", default)).expanduser().resolve()
+
+
+def load_agent_config(name: str, directory: Path | None = None) -> dict:
+    """Read the selected role and the contracts needed by an explicit AI Harness task."""
+    if name not in SCI_ROLES:
+        raise ValueError(f"unknown SCI role: {name}")
+    directory = (directory or agent_directory()).resolve()
+    path = directory / f"{name}.toml"
     data = tomllib.loads(path.read_text(encoding="utf-8"))
-    return str(data["developer_instructions"])
+    if data.get("name") != name:
+        raise ValueError(f"agent name does not match {path.name}")
+    for key in ("name", "description", "developer_instructions"):
+        if not isinstance(data.get(key), str) or not data[key].strip():
+            raise ValueError(f"missing agent field {key}: {path}")
+    default_directory = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")).expanduser() / "agents"
+    instructions = data["developer_instructions"].replace(str(default_directory), str(directory))
+    for filename in HARNESS_CONTRACTS:
+        contract = directory / filename
+        text = contract.read_text(encoding="utf-8")
+        if not text.strip():
+            raise ValueError(f"empty Harness contract: {contract}")
+        instructions += f"\n\n--- {contract} ---\n{text.replace(str(default_directory), str(directory))}"
+    return {**data, "developer_instructions": instructions}
 
 
 def ensure_seed_memories(store: MemoryStore) -> tuple[str, str]:
@@ -73,7 +103,7 @@ def initialize_project(project_root: Path) -> dict[str, str]:
 
 
 class HarnessRuntime:
-    def __init__(self, backend: AgentBackend | None = None) -> None:
+    def __init__(self, backend: AgentBackend) -> None:
         self.backend = backend
         self.registry = default_registry()
         self.selector = MemorySelector()
@@ -159,7 +189,8 @@ class HarnessRuntime:
             )
         )
 
-        instructions = load_orchestrator_instructions() + "\n\n本任务通过完整 Harness 启动，已明确授权 ai_research 按共享契约使用必要专科；最多三个并行专科。"
+        config = load_agent_config("sci")
+        instructions = config["developer_instructions"] + "\n\n本任务通过 AI 专用 Harness 启动，由 sci 按共享契约使用必要专科；遵守当前会话并发限制。资格范围仍为 AI/计算机研究，不能据此宣称医学任务准入。"
         instructions += "\n\n当前 working memory（只读上下文，状态由 Harness 提交）：\n" + json.dumps(
             state.model_dump(mode="json"), ensure_ascii=False, sort_keys=True
         )
@@ -179,11 +210,8 @@ class HarnessRuntime:
                 )
             )
 
-        owns_backend = self.backend is None
-        backend = self.backend or OpenAICodexBackend()
+        backend = self.backend
         try:
-            if owns_backend:
-                await backend.__aenter__()  # type: ignore[attr-defined]
             result = await backend.execute(
                 prompt=prompt,
                 cwd=Path(state.project_root),
@@ -210,10 +238,8 @@ class HarnessRuntime:
                 )
             )
             raise
-        finally:
-            if owns_backend:
-                await backend.__aexit__(None, None, None)  # type: ignore[attr-defined]
 
+        atomic_write(store.run_dir(state.run_id) / "model.json", json.dumps(result.model_configuration, ensure_ascii=False, indent=2) + "\n")
         state.thread_id = result.thread_id
         state.turn_ids.append(result.turn_id)
         if "phase_boundary" in policy.get("events", []):

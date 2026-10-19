@@ -1,0 +1,58 @@
+{
+  "status": "source_inventory_completed",
+  "scan_scope": "15 top-level capability modules plus integration submodules; literal plotting API scan; 8 islet project-specific sources; all 8 public set run/prepare scripts and shared figurekit/public_data helpers mapped to existing capabilities",
+  "excluded_directories": [
+    ".cache",
+    ".git",
+    ".pytest_cache",
+    ".venv",
+    "__pycache__",
+    "examples",
+    "history",
+    "previews",
+    "result",
+    "tests"
+  ],
+  "scan_pattern": "ggplot\\(|plt\\.|sns\\.|Heatmap\\(|pheatmap\\(|plotly\\.|savefig\\(|ggsave\\(|pdf\\(|png\\(",
+  "source_file_count": 136,
+  "dispositions": {
+    "catalogued_renderer": 5,
+    "module_bound_producer": 76,
+    "module_helper": 25,
+    "module_orchestrator": 1,
+    "project_specific_example": 8,
+    "public_analysis_preparation": 9,
+    "public_figure_producer": 8,
+    "shared_export_or_data_helper": 2,
+    "shared_export_or_style": 2
+  },
+  "catalog_rows": 914,
+  "kind_counts": {
+    "analysis": 18,
+    "panel": 44,
+    "figure": 13,
+    "reference": 839
+  },
+  "interpretation": "源码文件数不等于模板数；静态定位不等于真实数据执行或算法验证。第三方 798 条教程与 32 类资产逐条以 reference 登记，可在同一目录检索；未复制代码或宣称已复现。",
+  "upstream_assets": {
+    "bizard": {
+      "entries": 798,
+      "status": "reference_only",
+      "license": "CC-BY-NC",
+      "source": "https://openbiox.github.io/Bizard/",
+      "indexed_reference_entries": 798
+    },
+    "academic_figure_skill": {
+      "asset_directories": 32,
+      "status": "reference_only",
+      "indexed_reference_entries": 32
+    },
+    "scientific_visualization": {
+      "status": "retained_assets_reference_only"
+    },
+    "codex_panel_reproduce": {
+      "status": "workflow_reference_only"
+    }
+  },
+  "public_figure_count": 8
+}

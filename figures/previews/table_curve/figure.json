@@ -1,0 +1,47 @@
+{
+  "receipt_schema": "table-figure-v1",
+  "status": "COMPLETED",
+  "statistics_recomputed": false,
+  "data_kind": "synthetic_fixture",
+  "visual_review": "NOT_CHECKED",
+  "scientific_validation": "NOT_CHECKED",
+  "input_sha256": {
+    "input.tsv": "9e058f8bd45c2d9da6779b1546d067908ec7e797a009d0f581b9f23c5ee685e6",
+    "source.tsv": "0791f087bc77f2eb3f7770ed1c30713cc9b207cb06a409e108768afd774d7a20"
+  },
+  "script_sha256": "61103212bce80413430d8b5795d1e84f0fa5fc0ff74f5066a9e43d94bcdb26d7",
+  "font_sha256": "36efda825bcd7d1de846204c3adad51ced9d9b5cb7df571fb33edc21207e324a",
+  "font_path": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+  "dpi": 300,
+  "input_rows": 8,
+  "plotted_rows": 8,
+  "display_transformation": "sort by series and x; display supplied bounds unchanged",
+  "parameters": {
+    "kind": "curve",
+    "input": "/home/h1028/workspace/templates/figures/examples/table_curve.tsv",
+    "outdir": "/home/h1028/workspace/templates/figures/previews/table_curve",
+    "title": "Synthetic example: curve",
+    "value_label": "Synthetic task accuracy (%)",
+    "x_label": "Synthetic token budget (tokens / task)",
+    "interval_label": "Supplied synthetic bounds",
+    "scope": "benchmark_summary",
+    "data_kind": "synthetic_fixture",
+    "p_column": null,
+    "p_cutoff": null,
+    "effect_cutoff": null,
+    "top": 20,
+    "width_mm": 160,
+    "height_mm": 110,
+    "font": "Liberation Sans"
+  },
+  "versions": {
+    "python": "3.13.2",
+    "matplotlib": "3.10.6",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3"
+  },
+  "outputs": {
+    "figure.pdf": "9e807c5a6c698d4807b85f9e457d04718241e9a0c1bd0c848a84b98554b13f58",
+    "figure.png": "0c134107ed43bae52bc2318bc145c5c05aba4cf67938299eac46c8e10abd285c"
+  }
+}

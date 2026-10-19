@@ -1,0 +1,236 @@
+task,dataset,method,metric,score,time_seconds,upstream
+norm,sc_CELseq2,none,silhouette_mean,0.184352045032394,,no imputation
+norm,sc_CELseq2,scran,silhouette_mean,0.744597965966767,,no imputation
+norm,sc_CELseq2,DESeq2,silhouette_mean,0.461163708639897,,no imputation
+norm,sc_CELseq2,TMM,silhouette_mean,0.154125274090868,,no imputation
+norm,sc_CELseq2,logCPM,silhouette_mean,0.29999049590376,,no imputation
+norm,sc_CELseq2,Linnorm,silhouette_mean,0.68128386169538,,no imputation
+norm,sc_CELseq2,scone,silhouette_mean,0.701705693270668,,no imputation
+norm,sc_CELseq2,SCnorm,silhouette_mean,0.593667714083614,,no imputation
+norm,sc_10x,none,silhouette_mean,0.670334000923009,,no imputation
+norm,sc_10x,scran,silhouette_mean,0.842662478870867,,no imputation
+norm,sc_10x,DESeq2,silhouette_mean,0.840436009448306,,no imputation
+norm,sc_10x,TMM,silhouette_mean,0.637864569469606,,no imputation
+norm,sc_10x,logCPM,silhouette_mean,0.854039726914177,,no imputation
+norm,sc_10x,Linnorm,silhouette_mean,0.843022471098928,,no imputation
+norm,sc_10x,scone,silhouette_mean,0.843034855083983,,no imputation
+norm,sc_10x,SCnorm,silhouette_mean,0.823700705152028,,no imputation
+norm,sc_Droseq,none,silhouette_mean,0.256432245196006,,no imputation
+norm,sc_Droseq,scran,silhouette_mean,0.725616577267893,,no imputation
+norm,sc_Droseq,DESeq2,silhouette_mean,0.676475906380318,,no imputation
+norm,sc_Droseq,TMM,silhouette_mean,0.187199504263327,,no imputation
+norm,sc_Droseq,logCPM,silhouette_mean,0.550956651733919,,no imputation
+norm,sc_Droseq,Linnorm,silhouette_mean,0.742423231979908,,no imputation
+norm,sc_Droseq,scone,silhouette_mean,0.725458405668438,,no imputation
+norm,sc_Droseq,SCnorm,silhouette_mean,0.714279403317666,,no imputation
+norm,sc_10x_5cl,none,silhouette_mean,0.152156796817907,,no imputation
+norm,sc_10x_5cl,scran,silhouette_mean,0.644136870970003,,no imputation
+norm,sc_10x_5cl,DESeq2,silhouette_mean,0.497784310512444,,no imputation
+norm,sc_10x_5cl,TMM,silhouette_mean,0.117214755999217,,no imputation
+norm,sc_10x_5cl,logCPM,silhouette_mean,0.577013454646165,,no imputation
+norm,sc_10x_5cl,Linnorm,silhouette_mean,0.640415310895615,,no imputation
+norm,sc_10x_5cl,scone,silhouette_mean,0.662896859518849,,no imputation
+norm,sc_10x_5cl,SCnorm,silhouette_mean,0.577888014027006,,no imputation
+norm,sc_Celseq2_5cl_p1,none,silhouette_mean,0.142551161027345,,no imputation
+norm,sc_Celseq2_5cl_p1,scran,silhouette_mean,0.519127966402618,,no imputation
+norm,sc_Celseq2_5cl_p1,DESeq2,silhouette_mean,0.518286912218266,,no imputation
+norm,sc_Celseq2_5cl_p1,TMM,silhouette_mean,0.0960999623239877,,no imputation
+norm,sc_Celseq2_5cl_p1,logCPM,silhouette_mean,0.452190485335576,,no imputation
+norm,sc_Celseq2_5cl_p1,Linnorm,silhouette_mean,0.465317489147852,,no imputation
+norm,sc_Celseq2_5cl_p1,scone,silhouette_mean,0.529693553495421,,no imputation
+norm,sc_Celseq2_5cl_p1,SCnorm,silhouette_mean,0.486898303090215,,no imputation
+norm,sc_Celseq2_5cl_p2,none,silhouette_mean,0.27196362760104,,no imputation
+norm,sc_Celseq2_5cl_p2,scran,silhouette_mean,0.563578822865523,,no imputation
+norm,sc_Celseq2_5cl_p2,DESeq2,silhouette_mean,0.536509696680568,,no imputation
+norm,sc_Celseq2_5cl_p2,TMM,silhouette_mean,0.194570378622424,,no imputation
+norm,sc_Celseq2_5cl_p2,logCPM,silhouette_mean,0.425979674094931,,no imputation
+norm,sc_Celseq2_5cl_p2,Linnorm,silhouette_mean,0.541662844036167,,no imputation
+norm,sc_Celseq2_5cl_p2,scone,silhouette_mean,0.547945583504109,,no imputation
+norm,sc_Celseq2_5cl_p2,SCnorm,silhouette_mean,0.543675177994448,,no imputation
+norm,sc_Celseq2_5cl_p3,none,silhouette_mean,0.191587332562027,,no imputation
+norm,sc_Celseq2_5cl_p3,scran,silhouette_mean,0.531580011967061,,no imputation
+norm,sc_Celseq2_5cl_p3,DESeq2,silhouette_mean,0.519048049489546,,no imputation
+norm,sc_Celseq2_5cl_p3,TMM,silhouette_mean,0.115045741984381,,no imputation
+norm,sc_Celseq2_5cl_p3,logCPM,silhouette_mean,0.509952959057387,,no imputation
+norm,sc_Celseq2_5cl_p3,Linnorm,silhouette_mean,0.5616549257041,,no imputation
+norm,sc_Celseq2_5cl_p3,scone,silhouette_mean,0.576697252282344,,no imputation
+norm,sc_Celseq2_5cl_p3,SCnorm,silhouette_mean,0.435411291552924,,no imputation
+norm,sc_CELseq2,BASiCS,silhouette_mean,0.581781592760818,,no imputation
+norm,sc_Celseq2_5cl_p1,BASiCS,silhouette_mean,0.506897730356115,,no imputation
+norm,sc_Celseq2_5cl_p2,BASiCS,silhouette_mean,0.532393012978386,,no imputation
+norm,sc_Celseq2_5cl_p3,BASiCS,silhouette_mean,0.584567042569142,,no imputation
+norm,cellmix1,none,silhouette_mean,-0.465150777641493,,no imputation
+norm,cellmix1,scran,silhouette_mean,-0.265325444246982,,no imputation
+norm,cellmix1,DESeq2,silhouette_mean,-0.315433135185948,,no imputation
+norm,cellmix1,TMM,silhouette_mean,-0.504357599680023,,no imputation
+norm,cellmix1,logCPM,silhouette_mean,-0.419993963132705,,no imputation
+norm,cellmix1,Linnorm,silhouette_mean,-0.298401550412398,,no imputation
+norm,cellmix1,scone,silhouette_mean,-0.300938231158053,,no imputation
+norm,cellmix1,SCnorm,silhouette_mean,-0.432898366946266,,no imputation
+norm,cellmix2,none,silhouette_mean,-0.452879436880518,,no imputation
+norm,cellmix2,scran,silhouette_mean,-0.265919736969483,,no imputation
+norm,cellmix2,DESeq2,silhouette_mean,-0.283683510127052,,no imputation
+norm,cellmix2,TMM,silhouette_mean,-0.475250843871714,,no imputation
+norm,cellmix2,logCPM,silhouette_mean,-0.388715254636127,,no imputation
+norm,cellmix2,Linnorm,silhouette_mean,-0.267045325143672,,no imputation
+norm,cellmix2,scone,silhouette_mean,-0.295548099693018,,no imputation
+norm,cellmix2,SCnorm,silhouette_mean,-0.385153115363753,,no imputation
+norm,cellmix3,none,silhouette_mean,-0.470979419386595,,no imputation
+norm,cellmix3,scran,silhouette_mean,-0.260020686795146,,no imputation
+norm,cellmix3,DESeq2,silhouette_mean,-0.281065717990857,,no imputation
+norm,cellmix3,TMM,silhouette_mean,-0.503343481314958,,no imputation
+norm,cellmix3,logCPM,silhouette_mean,-0.418015251992713,,no imputation
+norm,cellmix3,Linnorm,silhouette_mean,-0.282389684267026,,no imputation
+norm,cellmix3,scone,silhouette_mean,-0.318343571597746,,no imputation
+norm,cellmix4,none,silhouette_mean,-0.391002404075888,,no imputation
+norm,cellmix4,scran,silhouette_mean,-0.232279625029969,,no imputation
+norm,cellmix4,DESeq2,silhouette_mean,-0.253097970440768,,no imputation
+norm,cellmix4,TMM,silhouette_mean,-0.413424673372148,,no imputation
+norm,cellmix4,logCPM,silhouette_mean,-0.350637648793204,,no imputation
+norm,cellmix4,Linnorm,silhouette_mean,-0.244864028670514,,no imputation
+norm,cellmix4,scone,silhouette_mean,-0.278855268626259,,no imputation
+norm,cellmix4,SCnorm,silhouette_mean,-0.32563532045101,,no imputation
+norm,cellmix1,BASiCS,silhouette_mean,-0.336148149331286,,no imputation
+norm,cellmix2,BASiCS,silhouette_mean,-0.322244606068117,,no imputation
+norm,cellmix3,BASiCS,silhouette_mean,-0.306701573103015,,no imputation
+norm,cellmix4,BASiCS,silhouette_mean,-0.255506332677487,,no imputation
+norm,RNAmix_CELseq2,none,silhouette_mean,-0.0411138243069479,,no imputation
+norm,RNAmix_CELseq2,scran,silhouette_mean,0.5380093892537,,no imputation
+norm,RNAmix_CELseq2,DESeq2,silhouette_mean,0.569290204004861,,no imputation
+norm,RNAmix_CELseq2,TMM,silhouette_mean,-0.0610744474009692,,no imputation
+norm,RNAmix_CELseq2,logCPM,silhouette_mean,0.0248915689449074,,no imputation
+norm,RNAmix_CELseq2,Linnorm,silhouette_mean,0.589058395925671,,no imputation
+norm,RNAmix_CELseq2,scone,silhouette_mean,0.389734621906202,,no imputation
+norm,RNAmix_CELseq2,SCnorm,silhouette_mean,0.0758174863839945,,no imputation
+norm,RNAmix_Sortseq,none,silhouette_mean,-0.041075236301331,,no imputation
+norm,RNAmix_Sortseq,scran,silhouette_mean,0.190329525273674,,no imputation
+norm,RNAmix_Sortseq,DESeq2,silhouette_mean,0.160247864433366,,no imputation
+norm,RNAmix_Sortseq,TMM,silhouette_mean,-0.0711862571818817,,no imputation
+norm,RNAmix_Sortseq,logCPM,silhouette_mean,0.0282942432163872,,no imputation
+norm,RNAmix_Sortseq,Linnorm,silhouette_mean,0.663406314144362,,no imputation
+norm,RNAmix_Sortseq,scone,silhouette_mean,0.143957388701175,,no imputation
+norm,RNAmix_Sortseq,SCnorm,silhouette_mean,0.0708947602839498,,no imputation
+norm,RNAmix_CELseq2,BASiCS,silhouette_mean,0.104135032684333,,no imputation
+norm,RNAmix_Sortseq,BASiCS,silhouette_mean,0.114660980386548,,no imputation
+cluster,cellmix1,Seurat_0.6,ARI,0.0990325356826139,4.90899999999999,scran; no imputation
+cluster,cellmix1,Seurat_1.6,ARI,0.139746961515119,4.88699999999994,scran; no imputation
+cluster,cellmix1,RaceID3,ARI,0.0822534410547187,2.08400000000006,scran; no imputation
+cluster,cellmix1,RCA,ARI,0.0376189047768414,0.48700000000008,scran; no imputation
+cluster,cellmix2,Seurat_0.6,ARI,0.0979921364920848,4.86200000000008,scran; no imputation
+cluster,cellmix2,Seurat_1.6,ARI,0.140992770025561,4.88699999999994,scran; no imputation
+cluster,cellmix2,RaceID3,ARI,0.0648580644620661,1.79300000000012,scran; no imputation
+cluster,cellmix2,RCA,ARI,0.0540155635601423,0.473999999999933,scran; no imputation
+cluster,cellmix3,Seurat_0.6,ARI,0.0968888061964095,4.79899999999998,scran; no imputation
+cluster,cellmix3,Seurat_1.6,ARI,0.152245990459241,4.79099999999994,scran; no imputation
+cluster,cellmix3,RaceID3,ARI,0.0817881158328311,2.23299999999995,scran; no imputation
+cluster,cellmix3,RCA,ARI,0.0480829595142203,0.491000000000213,scran; no imputation
+cluster,cellmix4,Seurat_0.6,ARI,0.133677414389969,4.80000000000018,scran; no imputation
+cluster,cellmix4,Seurat_1.6,ARI,0.168905755094656,4.81399999999985,scran; no imputation
+cluster,cellmix4,RaceID3,ARI,0.0753769430579342,2.01700000000028,scran; no imputation
+cluster,cellmix4,RCA,ARI,0.0498456047013669,0.516999999999825,scran; no imputation
+cluster,cellmix1,SC3,ARI,0.0971154791668846,0.330000000000837,scran; no imputation
+cluster,cellmix1,clusterExperiment,ARI,0.0668076533343802,1203.325,scran; no imputation
+cluster,cellmix2,SC3,ARI,0.0938533503496138,0.340000000000146,scran; no imputation
+cluster,cellmix2,clusterExperiment,ARI,0.11695719761657,1012.473,scran; no imputation
+cluster,cellmix3,SC3,ARI,0.0884720452634834,0.381000000001222,scran; no imputation
+cluster,cellmix3,clusterExperiment,ARI,0.0657641797448326,1614.844,scran; no imputation
+cluster,cellmix4,SC3,ARI,0.0803064923862207,0.347999999998137,scran; no imputation
+cluster,cellmix4,clusterExperiment,ARI,0.113554897852135,1740.572,scran; no imputation
+cluster,sc_CELseq2,Seurat_0.6,ARI,1,3.41899999999998,scran; no imputation
+cluster,sc_CELseq2,Seurat_1.6,ARI,0.809230941399349,3.44799999999998,scran; no imputation
+cluster,sc_CELseq2,RaceID3,ARI,0.719742589173882,2.90899999999999,scran; no imputation
+cluster,sc_CELseq2,RCA,ARI,,,scran; no imputation
+cluster,sc_10x,Seurat_0.6,ARI,0.549770212262888,4.60799999999995,scran; no imputation
+cluster,sc_10x,Seurat_1.6,ARI,0.354847615353456,4.625,scran; no imputation
+cluster,sc_10x,RaceID3,ARI,0.474670447723931,28.4190000000001,scran; no imputation
+cluster,sc_10x,RCA,ARI,,,scran; no imputation
+cluster,sc_Droseq,Seurat_0.6,ARI,0.932150716563751,3.37099999999964,scran; no imputation
+cluster,sc_Droseq,Seurat_1.6,ARI,0.754787303038126,3.39499999999998,scran; no imputation
+cluster,sc_Droseq,RaceID3,ARI,0.576755036502235,1.92200000000003,scran; no imputation
+cluster,sc_Droseq,RCA,ARI,,,scran; no imputation
+cluster,sc_10x_5cl,Seurat_0.6,ARI,0.586138778967118,18.3150000000005,scran; no imputation
+cluster,sc_10x_5cl,Seurat_1.6,ARI,0.361159080146245,18.3829999999998,scran; no imputation
+cluster,sc_10x_5cl,RaceID3,ARI,0.689454253145253,793.311,scran; no imputation
+cluster,sc_10x_5cl,RCA,ARI,0.362642603656903,13.4549999999999,scran; no imputation
+cluster,sc_Celseq2_5cl_p1,Seurat_0.6,ARI,0.824157391396764,3.51900000000023,scran; no imputation
+cluster,sc_Celseq2_5cl_p1,Seurat_1.6,ARI,0.756099337655929,3.56100000000151,scran; no imputation
+cluster,sc_Celseq2_5cl_p1,RaceID3,ARI,0.913302714592198,2.83399999999892,scran; no imputation
+cluster,sc_Celseq2_5cl_p1,RCA,ARI,,,scran; no imputation
+cluster,sc_Celseq2_5cl_p2,Seurat_0.6,ARI,0.758392534553336,3.49799999999959,scran; no imputation
+cluster,sc_Celseq2_5cl_p2,Seurat_1.6,ARI,0.669127719540064,3.49799999999959,scran; no imputation
+cluster,sc_Celseq2_5cl_p2,RaceID3,ARI,0.778593847685726,3.52300000000105,scran; no imputation
+cluster,sc_Celseq2_5cl_p2,RCA,ARI,,,scran; no imputation
+cluster,sc_Celseq2_5cl_p3,Seurat_0.6,ARI,0.907923242493817,3.46499999999651,scran; no imputation
+cluster,sc_Celseq2_5cl_p3,Seurat_1.6,ARI,0.605919030807453,3.47800000000279,scran; no imputation
+cluster,sc_Celseq2_5cl_p3,RaceID3,ARI,0.554585169664787,2.74000000000524,scran; no imputation
+cluster,sc_Celseq2_5cl_p3,RCA,ARI,,,scran; no imputation
+cluster,RNAmix_CELseq2,Seurat_0.6,ARI,0.911318510063677,3.541,scran; no imputation
+cluster,RNAmix_CELseq2,Seurat_1.6,ARI,0.779365770125383,3.53200000000001,scran; no imputation
+cluster,RNAmix_CELseq2,RaceID3,ARI,0.758523764140257,2.57499999999999,scran; no imputation
+cluster,RNAmix_CELseq2,RCA,ARI,0.399871712325775,0.557000000000016,scran; no imputation
+cluster,RNAmix_Sortseq,Seurat_0.6,ARI,0.791388068120998,3.46000000000004,scran; no imputation
+cluster,RNAmix_Sortseq,Seurat_1.6,ARI,0.758512329059225,3.45100000000002,scran; no imputation
+cluster,RNAmix_Sortseq,RaceID3,ARI,0.629149877866906,2.28899999999999,scran; no imputation
+cluster,RNAmix_Sortseq,RCA,ARI,0.421491098160118,0.506000000000085,scran; no imputation
+cluster,RNAmix_CELseq2,SC3,ARI,0.427233346827727,0.451000000000931,scran; no imputation
+cluster,RNAmix_CELseq2,clusterExperiment,ARI,0.532738824462323,1056.56000000001,scran; no imputation
+cluster,RNAmix_Sortseq,SC3,ARI,0.429795989635658,0.361999999993714,scran; no imputation
+cluster,RNAmix_Sortseq,clusterExperiment,ARI,0.577256407358051,792.307000000001,scran; no imputation
+cluster,sc_CELseq2,SC3,ARI,0.656762200173424,0.421000000002095,scran; no imputation
+cluster,sc_CELseq2,clusterExperiment,ARI,0.176469863136691,837.449000000008,scran; no imputation
+cluster,sc_10x,SC3,ARI,0.456124079173628,2.25,scran; no imputation
+cluster,sc_10x,clusterExperiment,ARI,,,scran; no imputation
+cluster,sc_Droseq,SC3,ARI,0.770653483554064,0.274999999994179,scran; no imputation
+cluster,sc_Droseq,clusterExperiment,ARI,0.254660202020655,468.559999999998,scran; no imputation
+cluster,sc_10x_5cl,SC3,ARI,0.602772111333831,39.3209999999963,scran; no imputation
+cluster,sc_10x_5cl,clusterExperiment,ARI,,,scran; no imputation
+cluster,sc_Celseq2_5cl_p1,SC3,ARI,0.918483392398345,0.38399999999092,scran; no imputation
+cluster,sc_Celseq2_5cl_p1,clusterExperiment,ARI,0.340855525296972,785.524000000005,scran; no imputation
+cluster,sc_Celseq2_5cl_p2,SC3,ARI,0.732380018434846,0.375,scran; no imputation
+cluster,sc_Celseq2_5cl_p2,clusterExperiment,ARI,0.469023608776669,771.076000000001,scran; no imputation
+cluster,sc_Celseq2_5cl_p3,SC3,ARI,0.724587749663357,0.372999999992317,scran; no imputation
+cluster,sc_Celseq2_5cl_p3,clusterExperiment,ARI,0.285968371723211,865.837,scran; no imputation
+trajectory,RNAmix_CELseq2,Monocle2_DDRTree,traj_corr,0.954660038806187,7.363,scran; no imputation
+trajectory,RNAmix_CELseq2,TSCAN,traj_corr,0.952258362160971,1.42199999999997,scran; no imputation
+trajectory,RNAmix_CELseq2,DPT,traj_corr,0.662230513404754,0.94599999999997,scran; no imputation
+trajectory,RNAmix_CELseq2,Slingshot,traj_corr,0.84569615971268,2.51900000000001,scran; no imputation
+trajectory,RNAmix_CELseq2,SLICER,traj_corr,0.628502019081007,35.857,scran; no imputation
+trajectory,RNAmix_Sortseq,Monocle2_DDRTree,traj_corr,0.866571018678496,5.14599999999996,scran; no imputation
+trajectory,RNAmix_Sortseq,TSCAN,traj_corr,0.931505301444674,1.30700000000002,scran; no imputation
+trajectory,RNAmix_Sortseq,DPT,traj_corr,0.903874487093534,0.795000000000073,scran; no imputation
+trajectory,RNAmix_Sortseq,Slingshot,traj_corr,0.910537692974225,7.0630000000001,scran; no imputation
+trajectory,RNAmix_Sortseq,SLICER,traj_corr,0.245303594414614,33.1689999999999,scran; no imputation
+trajectory,cellmix1,Monocle2_DDRTree,traj_corr,0.913760271143006,4.09900000000002,scran; no imputation
+trajectory,cellmix1,TSCAN,traj_corr,,,scran; no imputation
+trajectory,cellmix1,DPT,traj_corr,0.688279041200215,0.311999999999983,scran; no imputation
+trajectory,cellmix1,Slingshot,traj_corr,,1.041,scran; no imputation
+trajectory,cellmix1,SLICER,traj_corr,0.281252437424054,7.678,scran; no imputation
+trajectory,cellmix2,Monocle2_DDRTree,traj_corr,0.905361573947231,5.46799999999996,scran; no imputation
+trajectory,cellmix2,TSCAN,traj_corr,,,scran; no imputation
+trajectory,cellmix2,DPT,traj_corr,0.782736664994014,0.328999999999951,scran; no imputation
+trajectory,cellmix2,Slingshot,traj_corr,0.931177615627989,1.50599999999997,scran; no imputation
+trajectory,cellmix2,SLICER,traj_corr,0.0666898216378889,6.51999999999998,scran; no imputation
+trajectory,cellmix3,Monocle2_DDRTree,traj_corr,0.904636194743226,5.74299999999994,scran; no imputation
+trajectory,cellmix3,TSCAN,traj_corr,0.709556943708994,0.669000000000096,scran; no imputation
+trajectory,cellmix3,DPT,traj_corr,0.761896362281703,0.346000000000004,scran; no imputation
+trajectory,cellmix3,Slingshot,traj_corr,0.912720881010056,1.82400000000007,scran; no imputation
+trajectory,cellmix3,SLICER,traj_corr,0.0973784280793653,8.93299999999999,scran; no imputation
+trajectory,cellmix4,Monocle2_DDRTree,traj_corr,0.910197852868297,5.75600000000009,scran; no imputation
+trajectory,cellmix4,TSCAN,traj_corr,0.74632150892194,0.680000000000064,scran; no imputation
+trajectory,cellmix4,DPT,traj_corr,0.770362324368945,0.347999999999956,scran; no imputation
+trajectory,cellmix4,Slingshot,traj_corr,0.922562961553615,1.88800000000015,scran; no imputation
+trajectory,cellmix4,SLICER,traj_corr,0.536783026833649,9.55099999999993,scran; no imputation
+integration,RNAmix,no_int,silhouette_dr,0.113723564191474,0.0740000000000691,scran; no imputation
+integration,RNAmix,Seurat,silhouette_dr,0.173195662148394,48.721,scran; no imputation
+integration,RNAmix,scMerge_s,silhouette_dr,0.242681244024124,16.711,scran; no imputation
+integration,RNAmix,scMerge_us,silhouette_dr,0.174119313470521,17.2859999999999,scran; no imputation
+integration,RNAmix,MNNs,silhouette_dr,0.553381015498159,1.09100000000001,scran; no imputation
+integration,RNAmix,mixOmics_mint,silhouette_dr,0.498214125879893,3.476,scran; no imputation
+integration,RNAmix,scanorama,silhouette_dr,0.513398593634038,1.246,scran; no imputation
+integration,single_cell,scanorama,silhouette_dr,0.53918062245419,12.777,scran; no imputation
+integration,single_cell,no_int,silhouette_dr,-0.0070001890323328,0.384000000000015,scran; no imputation
+integration,single_cell,Seurat,silhouette_dr,0.395590993765522,217.49,scran; no imputation
+integration,single_cell,scMerge_s,silhouette_dr,0.0928192837517564,1163.153,scran; no imputation
+integration,single_cell,scMerge_us,silhouette_dr,0.14008378702071,1163.991,scran; no imputation
+integration,single_cell,MNNs,silhouette_dr,0.566781667410302,62.7980000000007,scran; no imputation
+integration,single_cell,mixOmics_mint,silhouette_dr,0.655172336835905,19.8090000000011,scran; no imputation

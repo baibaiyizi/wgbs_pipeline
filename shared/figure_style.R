@@ -53,7 +53,7 @@ pfos_theme <- function() {
       legend.text = ggplot2::element_text(size = s$tick_pt),
       legend.title = ggplot2::element_text(size = s$text_pt),
       strip.text = ggplot2::element_text(size = s$text_pt),
-      plot.title = ggplot2::element_text(size = s$text_pt),
+      plot.title = ggplot2::element_text(size = 9),
       axis.line = ggplot2::element_line(linewidth = s$line_mm),
       axis.ticks = ggplot2::element_line(linewidth = s$line_mm),
       panel.grid = ggplot2::element_blank(), panel.border = ggplot2::element_blank(),
@@ -61,78 +61,24 @@ pfos_theme <- function() {
       plot.margin = ggplot2::margin(8, 12, 8, 8, unit = "pt"))
 }
 
-pfos_style_plot <- function(plot) {
-  # 分别处理子图，保留各自的空轴、隐藏标题、旋转和布局。
-  s <- pfos_figure_style
-  if (inherits(plot,"patchwork")) plot$patches$plots <- lapply(plot$patches$plots,pfos_style_plot)
-  elements <- list(text=ggplot2::element_text(family=s$family,size=s$text_pt),
-    panel.grid=ggplot2::element_blank(),panel.border=ggplot2::element_blank(),
-    plot.background=ggplot2::element_rect(fill="white",color=NA),
-    panel.background=ggplot2::element_rect(fill="white",color=NA),
-    legend.background=ggplot2::element_rect(fill="white",color=NA),
-    legend.key=ggplot2::element_rect(fill="white",color=NA),
-    strip.background=ggplot2::element_rect(fill="white",color=NA))
-  # 普通笛卡尔图补回缺失轴线；保留显式无轴布局、既有自定义轴及矩阵/流图。
-  ordinary <- inherits(plot$coordinates, "CoordCartesian") &&
-    !(length(plot$layers) && inherits(plot$layers[[1]]$geom, c("GeomTile", "GeomRaster"))) &&
-    !any(vapply(plot$layers, function(layer)
-      inherits(layer$geom, c("GeomAlluvium", "GeomStratum", "GeomFlow")), logical(1)))
-  if (ordinary) {
-    full <- ggplot2::theme_get() + plot$theme
-    line <- ggplot2::element_line(colour="#333333", linewidth=s$line_mm, inherit.blank=TRUE)
-    repaired <- character()
-    for (axis in c("x", "y")) {
-      side <- if (axis == "x") "bottom" else "left"
-      suffix <- paste(axis, side, sep=".")
-      visible <- vapply(paste0(c("axis.text.", "axis.ticks."), suffix), function(n) {
-        value <- ggplot2::calc_element(n, full)
-        !is.null(value) && !inherits(value, "element_blank")
-      }, logical(1))
-      title <- plot$labels[[axis]]
-      title_visible <- !is.null(title) && length(title)>0 && !identical(title,"") &&
-        !inherits(ggplot2::calc_element(paste0("axis.title.",axis),full),"element_blank")
-      if ((!any(visible) && !title_visible) || !inherits(ggplot2::calc_element(paste0("axis.line.",suffix),full),"element_blank")) next
-      for (prefix in c("axis.line", "axis.ticks")) {
-        for (n in c(prefix, paste(prefix,axis,sep="."), paste(prefix,suffix,sep=".")))
-          if (inherits(ggplot2::calc_element(n,full),"element_blank")) elements[[n]] <- line
-      }
-      elements[[paste0("axis.ticks.",suffix)]] <- line
-      repaired <- c(repaired,suffix)
-    }
-    if (length(repaired)) for (suffix in setdiff(c("x.bottom","x.top","y.left","y.right"),repaired)) {
-      for (prefix in c("axis.line.","axis.ticks.")) {
-        n <- paste0(prefix,suffix)
-        if (inherits(ggplot2::calc_element(n,full),"element_blank")) elements[[n]] <- ggplot2::element_blank()
-      }
-    }
-  }
-  sizes <- c(axis.text=s$tick_pt,axis.text.x=s$tick_pt,axis.text.y=s$tick_pt,
-    axis.title=s$text_pt,axis.title.x=s$text_pt,axis.title.y=s$text_pt,
-    legend.text=s$tick_pt,legend.title=s$text_pt,strip.text=s$text_pt,plot.title=s$text_pt)
-  for(n in names(sizes)) {
-    element<-ggplot2::calc_element(n,plot$theme)
-    if(!inherits(element,"element_blank"))elements[[n]]<-ggplot2::element_text(family=s$family,size=unname(sizes[n]))
-  }
-  plot+do.call(ggplot2::theme,elements)
-}
-
-pfos_save <- function(plot, pdf, height_mm = 140) {
-  stopifnot(is.finite(height_mm), height_mm > 0, grepl("\\.pdf$", pdf))
+pfos_save <- function(plot, pdf, width_mm, height_mm) {
+  stopifnot(is.finite(width_mm), width_mm > 0, is.finite(height_mm), height_mm > 0, grepl("\\.pdf$", pdf))
   Sys.setenv(MAGICK_THREAD_LIMIT="1")
   if (!requireNamespace("magick", quietly = TRUE)) stop("成图需要已安装的 magick，以核验并写出 RGB PNG")
   s <- pfos_figure_style
   dir.create(dirname(pdf), recursive = TRUE, showWarnings = FALSE)
   png <- sub("\\.pdf$", ".png", pdf)
-  if (inherits(plot, "ggplot")) plot <- pfos_style_plot(plot)
   draw <- function() {
-    if (is.function(plot)) plot() else if (inherits(plot, c("gtable", "grob"))) {
+    if (inherits(plot, c("Heatmap", "HeatmapList"))) {
+      ComplexHeatmap::draw(plot, merge_legends = TRUE, heatmap_legend_side = "bottom", annotation_legend_side = "bottom")
+    } else if (is.function(plot)) plot() else if (inherits(plot, c("gtable", "grob"))) {
       grid::grid.newpage(); grid::grid.draw(plot)
     } else print(plot)
   }
-  grDevices::cairo_pdf(pdf, width = s$width_mm / 25.4, height = height_mm / 25.4,
+  grDevices::cairo_pdf(pdf, width = width_mm / 25.4, height = height_mm / 25.4,
                       family = s$family, pointsize = s$text_pt, bg = "white")
   tryCatch(draw(), finally = grDevices::dev.off())
-  grDevices::png(png, width = s$width_mm, height = height_mm, units = "mm", res = s$dpi,
+  grDevices::png(png, width = width_mm, height = height_mm, units = "mm", res = s$dpi,
                 type = "cairo-png", bg = "white", pointsize = s$text_pt)
   tryCatch(draw(), finally = grDevices::dev.off())
   im <- magick::image_read(png)

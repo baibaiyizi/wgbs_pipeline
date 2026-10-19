@@ -1,0 +1,123 @@
+sample,track,event,event_class
+TCGA-A8-A097,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-A8-A097,TTN,Missense Mutation (putative passenger),Missense passenger
+TCGA-A8-A097,TP53,sv_rec,Structural variant
+TCGA-A8-A097,SYNE1,sv,Structural variant
+TCGA-AR-A256,FLG,Amplification,Amplification
+TCGA-AR-A256,HMCN1,Amplification,Amplification
+TCGA-AR-A256,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-AR-A256,MUC16,Missense Mutation (putative passenger),Missense passenger
+TCGA-AR-A256,TP53,sv_rec,Structural variant
+TCGA-A7-A2KD,TP53,homdel_rec,Deep deletion
+TCGA-A7-A2KD,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-A7-A2KD,HMCN1,Missense Mutation (putative passenger),Missense passenger
+TCGA-A7-A2KD,TP53,mRNA Low,mRNA low
+TCGA-E2-A9RU,TP53,homdel_rec,Deep deletion
+TCGA-E2-A9RU,TP53,Missense Mutation (putative driver),Missense driver
+TCGA-E2-A9RU,PIK3CA,Missense Mutation (putative driver),Missense driver
+TCGA-E2-A9RU,PIK3CA,mRNA Low,mRNA low
+TCGA-AO-A1KS,TP53,homdel_rec,Deep deletion
+TCGA-AO-A1KS,TP53,mRNA Low,mRNA low
+TCGA-AO-A1KS,PTEN,mRNA High,mRNA high
+TCGA-A8-A06R,TP53,homdel_rec,Deep deletion
+TCGA-A8-A06R,GATA3,amp_rec,Amplification
+TCGA-A8-A06R,RYR2,Amplification,Amplification
+TCGA-A8-A06R,SYNE1,Amplification,Amplification
+TCGA-A8-A06R,PIK3CA,Missense Mutation (putative driver),Missense driver
+TCGA-A8-A06R,MUC16,Truncating mutation (putative passenger),Truncating passenger
+TCGA-A8-A06R,SYNE1,Missense Mutation (putative passenger),Missense passenger
+TCGA-A8-A06R,PTEN,Truncating mutation (putative driver),Truncating driver
+TCGA-A8-A06R,FLG,mRNA Low,mRNA low
+TCGA-GI-A2C8,TP53,homdel_rec,Deep deletion
+TCGA-GI-A2C8,TTN,Missense Mutation (putative passenger),Missense passenger
+TCGA-GI-A2C8,CDH1,Missense Mutation (putative passenger),Missense passenger
+TCGA-AC-A3W5,TP53,homdel_rec,Deep deletion
+TCGA-AC-A3W5,TTN,Missense Mutation (putative passenger),Missense passenger
+TCGA-AC-A3W5,USH2A,Missense Mutation (putative passenger),Missense passenger
+TCGA-B6-A0RT,TP53,homdel_rec,Deep deletion
+TCGA-B6-A0RT,GATA3,amp_rec,Amplification
+TCGA-B6-A0RT,FLG,Amplification,Amplification
+TCGA-B6-A0RT,RYR2,Amplification,Amplification
+TCGA-A8-A08G,TP53,homdel_rec,Deep deletion
+TCGA-A8-A08G,GATA3,Truncating mutation (putative driver),Truncating driver
+TCGA-A8-A08G,FLG,Missense Mutation (putative passenger),Missense passenger
+TCGA-A2-A0CU,TP53,homdel_rec,Deep deletion
+TCGA-B6-A0WX,FLG,Amplification,Amplification
+TCGA-B6-A0WX,RYR2,Amplification,Amplification
+TCGA-B6-A0WX,USH2A,Amplification,Amplification
+TCGA-B6-A0WX,HMCN1,Amplification,Amplification
+TCGA-B6-A0WX,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-B6-A0WX,TP53,mRNA High,mRNA high
+TCGA-B6-A0WX,MUC16,mRNA High,mRNA high
+TCGA-E9-A226,PIK3CA,amp_rec,Amplification
+TCGA-E9-A226,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-E9-A226,PIK3CA,Missense Mutation (putative driver),Missense driver
+TCGA-E9-A226,KMT2C,Truncating mutation (putative driver),Truncating driver
+TCGA-E9-A226,TP53,mRNA Low,mRNA low
+TCGA-E9-A226,PIK3CA,mRNA High,mRNA high
+TCGA-E9-A226,RYR2,mRNA Low,mRNA low
+TCGA-A8-A06U,PIK3CA,amp_rec,Amplification
+TCGA-A8-A06U,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-A8-A06U,PIK3CA,Missense Mutation (putative driver),Missense driver
+TCGA-A8-A06U,TTN,Truncating mutation (putative passenger),Truncating passenger
+TCGA-A8-A06U,USH2A,splice,Splice
+TCGA-A8-A06U,HMCN1,Truncating mutation (putative passenger),Truncating passenger
+TCGA-A8-A06U,TP53,mRNA Low,mRNA low
+TCGA-A8-A06U,KMT2C,sv_rec,Structural variant
+TCGA-A8-A08P,PIK3CA,amp_rec,Amplification
+TCGA-A8-A08P,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-A8-A08P,PIK3CA,Missense Mutation (putative driver),Missense driver
+TCGA-A8-A08P,KMT2C,Truncating mutation (putative driver),Truncating driver
+TCGA-A8-A08P,TP53,mRNA Low,mRNA low
+TCGA-AO-A124,PIK3CA,amp_rec,Amplification
+TCGA-AO-A124,RYR2,Amplification,Amplification
+TCGA-AO-A124,SYNE1,Amplification,Amplification
+TCGA-AO-A124,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-AO-A124,MUC16,Missense Mutation (putative passenger),Missense passenger
+TCGA-AO-A124,RYR2,Missense Mutation (putative passenger),Missense passenger
+TCGA-AO-A124,SYNE1,Missense Mutation (putative passenger),Missense passenger
+TCGA-AO-A124,TP53,mRNA Low,mRNA low
+TCGA-AO-A124,PIK3CA,mRNA High,mRNA high
+TCGA-AO-A124,PTEN,mRNA Low,mRNA low
+TCGA-AO-A124,KMT2C,sv_rec,Structural variant
+TCGA-AO-A0J6,PIK3CA,amp_rec,Amplification
+TCGA-AO-A0J6,PTEN,homdel_rec,Deep deletion
+TCGA-AO-A0J6,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-AO-A0J6,TTN,Missense Mutation (putative passenger),Missense passenger
+TCGA-AO-A0J6,USH2A,Missense Mutation (putative passenger),Missense passenger
+TCGA-AO-A0J6,TP53,mRNA Low,mRNA low
+TCGA-AO-A0J6,MUC16,mRNA High,mRNA high
+TCGA-AO-A0J6,RYR2,mRNA High,mRNA high
+TCGA-AO-A0J6,PTEN,mRNA Low,mRNA low
+TCGA-OL-A5RW,PIK3CA,amp_rec,Amplification
+TCGA-OL-A5RW,KMT2C,homdel_rec,Deep deletion
+TCGA-OL-A5RW,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-OL-A5RW,RYR2,Missense Mutation (putative passenger),Missense passenger
+TCGA-OL-A5RW,TP53,mRNA Low,mRNA low
+TCGA-OL-A5RW,KMT2C,mRNA Low,mRNA low
+TCGA-OL-A5RW,SYNE1,mRNA Low,mRNA low
+TCGA-A8-A07B,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-A8-A07B,PIK3CA,Missense Mutation (putative driver),Missense driver
+TCGA-A8-A07B,CDH1,Truncating mutation (putative driver),Truncating driver
+TCGA-A8-A07B,TP53,mRNA Low,mRNA low
+TCGA-A8-A07B,CDH1,mRNA Low,mRNA low
+TCGA-A8-A07B,RYR2,mRNA High,mRNA high
+TCGA-BH-A202,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-BH-A202,PIK3CA,Missense Mutation (putative driver),Missense driver
+TCGA-BH-A202,KMT2C,Truncating mutation (putative driver),Truncating driver
+TCGA-BH-A202,USH2A,Missense Mutation (putative passenger),Missense passenger
+TCGA-BH-A202,TP53,mRNA Low,mRNA low
+TCGA-AR-A24K,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-AR-A24K,PIK3CA,Missense Mutation (putative driver),Missense driver
+TCGA-AR-A24K,TP53,mRNA Low,mRNA low
+TCGA-AR-A24K,KMT2C,mRNA High,mRNA high
+TCGA-AR-A5QQ,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-AR-A5QQ,PIK3CA,Missense Mutation (putative driver),Missense driver
+TCGA-AR-A5QQ,PTEN,Missense Mutation (putative driver),Missense driver
+TCGA-AR-A5QQ,TP53,mRNA Low,mRNA low
+TCGA-AR-A5QQ,KMT2C,mRNA Low,mRNA low
+TCGA-A2-A0CW,TP53,Truncating mutation (putative driver),Truncating driver
+TCGA-A2-A0CW,PIK3CA,Missense Mutation (putative driver),Missense driver
+TCGA-A2-A0CW,RYR2,Missense Mutation (putative passenger),Missense passenger
+TCGA-A2-A0CW,USH2A,Missense Mutation (putative passenger),Missense passenger
+TCGA-A2-A0CW,TP53,mRNA Low,mRNA low

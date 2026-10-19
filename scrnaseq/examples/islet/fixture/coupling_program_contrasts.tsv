@@ -1,0 +1,16 @@
+variant	cell_type	cluster	program_id	program_label	program_family	case	control	case_mean_score	control_mean_score	delta_mean_score	case_n_cells	control_n_cells	score_type	status
+raw	beta	all	PHYS_pdh	PDH complex	physiology	Treat	Ref	-0.04999999999999999	0.1	-0.15	100	100	scanpy_score_genes	descriptive
+raw	beta	all	PHYS_katp_calcium	KATP / calcium	physiology	Treat	Ref	0.22	0.1	0.12	100	100	scanpy_score_genes	descriptive
+raw	beta	all	PHYS_exocytosis	Exocytosis	physiology	Treat	Ref	0.18	0.1	0.08	100	100	scanpy_score_genes	descriptive
+raw	beta	all	PHYS_beta_identity	Beta identity	physiology	Treat	Ref	0.11	0.1	0.01	100	100	scanpy_score_genes	descriptive
+raw	beta	all	PHYS_autophagy	Autophagy genes	physiology	Treat	Ref	0.060000000000000005	0.1	-0.04	100	100	scanpy_score_genes	descriptive
+state_standardized	beta	all	PHYS_pdh	PDH complex	physiology	Treat	Ref	-0.04999999999999999	0.1	-0.15	100	100	scanpy_score_genes	descriptive
+state_standardized	beta	all	PHYS_katp_calcium	KATP / calcium	physiology	Treat	Ref	0.22	0.1	0.12	100	100	scanpy_score_genes	descriptive
+state_standardized	beta	all	PHYS_exocytosis	Exocytosis	physiology	Treat	Ref	0.18	0.1	0.08	100	100	scanpy_score_genes	descriptive
+state_standardized	beta	all	PHYS_beta_identity	Beta identity	physiology	Treat	Ref	0.11	0.1	0.01	100	100	scanpy_score_genes	descriptive
+state_standardized	beta	all	PHYS_autophagy	Autophagy genes	physiology	Treat	Ref	0.060000000000000005	0.1	-0.04	100	100	scanpy_score_genes	descriptive
+depth_supported	beta	all	PHYS_pdh	PDH complex	physiology	Treat	Ref	-0.04999999999999999	0.1	-0.15	100	100	scanpy_score_genes	descriptive
+depth_supported	beta	all	PHYS_katp_calcium	KATP / calcium	physiology	Treat	Ref	0.22	0.1	0.12	100	100	scanpy_score_genes	descriptive
+depth_supported	beta	all	PHYS_exocytosis	Exocytosis	physiology	Treat	Ref	0.18	0.1	0.08	100	100	scanpy_score_genes	descriptive
+depth_supported	beta	all	PHYS_beta_identity	Beta identity	physiology	Treat	Ref	0.11	0.1	0.01	100	100	scanpy_score_genes	descriptive
+depth_supported	beta	all	PHYS_autophagy	Autophagy genes	physiology	Treat	Ref	0.060000000000000005	0.1	-0.04	100	100	scanpy_score_genes	descriptive

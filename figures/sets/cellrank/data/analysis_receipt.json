@@ -1,0 +1,76 @@
+{
+  "analysis_status": "recomputed_from_public_preprocessed_object",
+  "input_url": "https://ndownloader.figshare.com/files/41676384",
+  "input_sha256": "fdc0df0ac288316f9355187bacdbf8a64691aec3d62806f551481247fd3b1e83",
+  "input_bytes": 1264677197,
+  "data_license": "CC BY 4.0",
+  "paper": "https://doi.org/10.1038/s41592-024-02303-9",
+  "code_repository": "https://github.com/theislab/cellrank2_reproducibility",
+  "code_commit": "8020e797c0afcde5ba9b8c2f0182b1c25d56f11f",
+  "code_license": "BSD-3-Clause",
+  "source_notebook": "notebooks/pseudotime_kernel/hematopoiesis/dpt.ipynb",
+  "input_md5_verified": "40cfc673d5743c5095171802872f66a0",
+  "max_probability_row_sum_error": 1.6888103249179665e-08,
+  "n_cells": 24440,
+  "cell_types": [
+    "HSC",
+    "MK/E prog",
+    "Proerythroblast",
+    "Erythroblast",
+    "Normoblast",
+    "G/M prog",
+    "CD14+ Mono",
+    "cDC2",
+    "pDC"
+  ],
+  "terminal_states": [
+    "pDC",
+    "cDC2",
+    "CD14+ Mono",
+    "Normoblast"
+  ],
+  "recovered_macrostates": [
+    "MK/E prog",
+    "pDC",
+    "CD14+ Mono",
+    "cDC2",
+    "Normoblast",
+    "Erythroblast"
+  ],
+  "root_cell": "s1d1:TATGTGATCCCTCAAC",
+  "parameters": {
+    "seed": 0,
+    "n_neighbors": 15,
+    "diffmap_components": 15,
+    "root_diffmap_column_zero_based": 5,
+    "n_dcs": 6,
+    "threshold_scheme": "soft",
+    "macrostates": 6,
+    "fate_solver": "gmres",
+    "fate_tol": 1e-10,
+    "fate_preconditioner": null,
+    "fate_use_petsc": false
+  },
+  "dpt_checkpoint_used": false,
+  "dpt_checkpoint_sha256": "e0875648541eaa814fc7700bd77dc4bd361c07ebc3c44fa8bf76ae16fe23ab28",
+  "scope": "DPT/UMAP/PseudotimeKernel/GPCCA rerun; MultiVI and gene-trend GAM not rerun",
+  "versions": {
+    "cellrank": "2.3.3",
+    "scanpy": "1.12.4",
+    "anndata": "0.13.4",
+    "numpy": "2.5.4",
+    "scipy": "1.16.3",
+    "pygpcca": "1.0.4",
+    "petsc4py": "3.26.0",
+    "slepc4py": "3.26.0"
+  },
+  "outputs": {
+    "cells.tsv.gz": "19a302344c8b76a5af5a3ff55438db99bc943778f6a89de32e6667828637f4fc",
+    "cell_types.tsv": "f6016fe214919f5ee0dd7e7c4341c9e88c7577061c0db1eba6e0ee643133502a",
+    "mean_fates.tsv": "3e5ffb14b1756f8bd6443ad951b1700bce9e3944ee6f4cbaa8e42cee969a0fbf"
+  },
+  "analysis_producer_sha256": "ed36b12e4b810c2fa8538d63ed470bebd4d28193957c9d583d54e009451a29b2",
+  "started_at_utc": "2026-10-16T09:17:45.661081+00:00",
+  "completed_at_utc": "2026-10-16T09:20:12.208039+00:00",
+  "producer_identity_status": "captured_at_execution_start_and_verified_at_completion"
+}

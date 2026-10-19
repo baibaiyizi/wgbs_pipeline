@@ -13,4 +13,5 @@ Rscript "$ROOT/scripts/render_examples.R"
 "$PYTHON_BIN" "$ROOT/scripts/dense_recipes.py" --kind calibration --input "$ROOT/examples/permutation_null.tsv" --tests "$ROOT/examples/permutation_tests.tsv" --output "$ROOT/previews/python_calibration"
 "$PYTHON_BIN" "$ROOT/scripts/dense_recipes.py" --kind locus --input "$ROOT/examples/shared_locus.tsv" --output "$ROOT/previews/python_locus"
 bash "$ROOT/run_mechanism_examples.sh"
-"$PYTHON_BIN" "$ROOT/scripts/update_previews.py"
+bash "$ROOT/run_public_effect_example.sh"
+"$PYTHON_BIN" "$ROOT/run_table_examples.py" --replace

@@ -1,0 +1,238 @@
+{
+  "status": "PASS_WITH_STALE_HISTORICAL_PREVIEWS",
+  "checked_utc": "2026-10-16T09:30:09.522394+00:00",
+  "scope": "统一现有模板目录；8套公开Figure；可组合原生绘图与紧凑布局；单一skill路由；来源学习与离线复制验收",
+  "catalog": {
+    "entries": 914,
+    "kinds": {
+      "reference": 839,
+      "panel": 44,
+      "figure": 13,
+      "analysis": 18
+    },
+    "source_files": 136,
+    "sha256": "3cffea4ae85f5c2c4f7c08ee97703706a40bc3f1f8bfeb1760bb0dd2ed97fb91",
+    "reference_tutorials_executed": false
+  },
+  "public_figures": [
+    {
+      "id": "figure_cellbench",
+      "domain": "biomedical",
+      "readme": "figures/sets/cellbench/README.md",
+      "entrypoint": "figures/sets/cellbench/run.py",
+      "analysis_status": "author_result_reanalysis",
+      "execution": "COMPLETED",
+      "visual": "PASS",
+      "width_mm": 183.0,
+      "height_mm": 140.0,
+      "figure_receipt_sha256": "9feb0a29fd0197d5258ea71c27ceb5ef03da2773cf4280270b3d15a549619eb8",
+      "png_sha256": "a6b9990e0f74a63165e8955fa4ea17d7328bceb8406b3b0e818cdbf74cb77bbb",
+      "pdf_sha256": "b63eea354388668d519b43899bdc8e4ae8dbd9cd82d538879696a925fac8e8bf",
+      "producer_sha256": "f1858fd98e0149e94388a34dbd431b4474cb8f61546d474ada8cba010a209961",
+      "review_sha256": "e3cfaf488ad419fad8b9800f80bda3f5c4c3e707044d4d3379db0f06c90a650f"
+    },
+    {
+      "id": "figure_clinical",
+      "domain": "biomedical",
+      "readme": "figures/sets/clinical/README.md",
+      "entrypoint": "figures/sets/clinical/run.py",
+      "analysis_status": "public_data_analysis_rerun",
+      "execution": "COMPLETED",
+      "visual": "PASS",
+      "width_mm": 183.0,
+      "height_mm": 142.0,
+      "figure_receipt_sha256": "dde36321d2f8f3216d689ee4134bfcc2e5f51494e9adbb25c1374b4ed358d99a",
+      "png_sha256": "dcf8ed95784edc37f29d368347b9073ca8fe762b25340c80ee794718b2115bad",
+      "pdf_sha256": "aedcd41f2ebcf57e803e56849beefffb12c2449154cfce364e1746c80c60b23c",
+      "producer_sha256": "c2541f1a4aaae8ad338b63eb7b1428e27c54e3cf480dd2a827d84f866281d1eb",
+      "review_sha256": "d4e9028f95c01dca15ce52057d5c05cbe113c13ebf0e3742ca2e1cb5e09933bb"
+    },
+    {
+      "id": "figure_tcga",
+      "domain": "biomedical",
+      "readme": "figures/sets/tcga/README.md",
+      "entrypoint": "figures/sets/tcga/run.py",
+      "analysis_status": "author_processed_data_redraw",
+      "execution": "COMPLETED",
+      "visual": "PASS",
+      "width_mm": 183.0,
+      "height_mm": 153.0,
+      "figure_receipt_sha256": "d52a268c474e82b2976a32139713325c0b7e46decbc21499504a1cbb8735e101",
+      "png_sha256": "92334320f34a9b53bd4a96d81e771e3e481857adc3b4b5c4676f7a487da83c11",
+      "pdf_sha256": "ff8b359063ddd26a82a7d712a330629323788a52e074147ed1e9d74559d3f96d",
+      "producer_sha256": "ba53ca0e475e6c525b41b7643927308c28b2f5daa41fcdcf46d58118a062c0b2",
+      "review_sha256": "5e6ee71eb8260f4a73706bb3a59aa51188f5aec2cce32f90c0a3330f5991ee28"
+    },
+    {
+      "id": "figure_mowgli",
+      "domain": "biomedical",
+      "readme": "figures/sets/mowgli/README.md",
+      "entrypoint": "figures/sets/mowgli/run.py",
+      "analysis_status": "author_result_redraw",
+      "execution": "COMPLETED",
+      "visual": "PASS",
+      "width_mm": 183.0,
+      "height_mm": 95.0,
+      "figure_receipt_sha256": "edd040c050ea41235fa0d2171e2d02118a4981955ecc0ab94de01d2131e88589",
+      "png_sha256": "e8173eb593b5d0dd7bb1c794e55c637cec3faa44deacca6b49f8bfc9ef5f9171",
+      "pdf_sha256": "4422cbb4c5de0dd6de5435e6ef5dc1b217451a4461a96aba1835e5e79cf01f81",
+      "producer_sha256": "1cc99cf708176c11bd5c06a14dbb3083ea833b25e56a7ca77c004403427d9856",
+      "review_sha256": "9be267f8438ea54631a61ec0aeaa7e490cb8b9a1e6bfc7a678d8131a411e031d"
+    },
+    {
+      "id": "figure_diamond",
+      "domain": "ai",
+      "readme": "figures/sets/diamond/README.md",
+      "entrypoint": "figures/sets/diamond/run.py",
+      "analysis_status": "author_result_reanalysis",
+      "execution": "COMPLETED",
+      "visual": "PASS",
+      "width_mm": 183.0,
+      "height_mm": 151.0,
+      "figure_receipt_sha256": "b271cdbfdead736a5c7930b6ec7d127d3188fe02a3508e7344b859015c3dca31",
+      "png_sha256": "5ba175e620d75549b007038b40c588a439cb0983a1cfafbc49620bae2faebbde",
+      "pdf_sha256": "1ae09517fda29ac9c4504fcf88aa1a0e69d1b3741b766b09013b28d1675e8a54",
+      "producer_sha256": "b04dc45399f7b184ccb1368ca2f162f779ef949b1b74111dbe6bbb0e58e6924e",
+      "review_sha256": "3af2e6fdc3b1a1f0323e6da41d3b82567e1991e835e381fab4924144c301d034"
+    },
+    {
+      "id": "figure_ladder",
+      "domain": "ai",
+      "readme": "figures/sets/ladder/README.md",
+      "entrypoint": "figures/sets/ladder/run.py",
+      "analysis_status": "author_result_redraw",
+      "execution": "COMPLETED",
+      "visual": "PASS",
+      "width_mm": 183.0,
+      "height_mm": 153.0,
+      "figure_receipt_sha256": "d6175b68b90b90206c869f30e3ac95d4b2c9e05b25751d471a18992ec20a488c",
+      "png_sha256": "1baa16c18be2a24b56ce557cdc5a6581fa0153b72322dd48880c2dc13ba5c260",
+      "pdf_sha256": "34bcceda4a1f61f46c32fcb73c03d8a00f3d4affc1b43b19e0a6094d34785c79",
+      "producer_sha256": "099f057ff97349a67256947cc5b44f60dcd83ff2575b88fc70518b73d62c9d18",
+      "review_sha256": "972249b9687cb746bbc1c8d647fba65a475c784afa03c65ba1c0dd0922b945ab"
+    },
+    {
+      "id": "figure_cellrank",
+      "domain": "biomedical",
+      "readme": "figures/sets/cellrank/README.md",
+      "entrypoint": "figures/sets/cellrank/run.py",
+      "analysis_status": "recomputed_from_public_preprocessed_object",
+      "execution": "COMPLETED",
+      "visual": "PASS",
+      "width_mm": 183.0,
+      "height_mm": 220.0,
+      "figure_receipt_sha256": "93bd50ebf36bb003aca39e0f3fe849f9968856130b4d8b9d86947e9322b6d4a0",
+      "png_sha256": "73ed3422592afc9f1a837c7498f01eb4de58f48e71b9f8a3664c0a7229843ecf",
+      "pdf_sha256": "dabc2dd1d21daeaa90f49995a6431a959620b23fb1f63404d91178add4a71c15",
+      "producer_sha256": "ebe0520e5d56f5bdb34ddef0d0723f28a8d3a54a4d7927b0960ab01a2a518462",
+      "review_sha256": "fbb046e9f7e7b47ebb9b966a631b8165d19d8d3a93c6a0fd3ffc1f067a7bfe12"
+    },
+    {
+      "id": "figure_liana",
+      "domain": "biomedical",
+      "readme": "figures/sets/liana/README.md",
+      "entrypoint": "figures/sets/liana/run.py",
+      "analysis_status": "recomputed_public_spatial_objects",
+      "execution": "COMPLETED",
+      "visual": "PASS",
+      "width_mm": 183.0,
+      "height_mm": 190.0,
+      "figure_receipt_sha256": "a75756e3e664b12e77a18f1eda86c655949574ad2940112b32cb9da0f73b4b45",
+      "png_sha256": "bcfe8fdec9c527346cd0c82c1ef1bd3a8f95bb3a221e8c0973688c47fc63b3ae",
+      "pdf_sha256": "543c01b26867b5867d6d1b6942f427ecdf4ed27b30fe4c0c30229b4c9ca6794b",
+      "producer_sha256": "c8cd3f947aff3be8552d64ea27314282c586911b1adf5cd2e12341d884ca46d4",
+      "review_sha256": "f681e6c18e0f9cb7bb98cff6b8d0a43e8bdee50528ec1c88a7baecbe2e13a994"
+    }
+  ],
+  "verification": {
+    "python_tests": {
+      "command": "python3 -m pytest figures/tests tests/test_sci_agent_config.py -q",
+      "cwd": "templates",
+      "passed": 68
+    },
+    "r_native_composition": "已实际验证ggplot对象/patchwork输出、Heatmap+Heatmap组合、marker角度保留；临时产物已清理",
+    "copy_replay": "template_audit/validation/figure_copy_replay.json",
+    "copy_replay_sets": 8,
+    "copy_replay_network": "socket connect and DNS blocked",
+    "copy_png_equal_to_center": 8,
+    "copy_replay_sha256": "d74d2eb0591af721e3681e55f9ee66bb9c1de79d8373cde308dafe040a22fa4f",
+    "catalog_query_and_gallery_tests": 19,
+    "readme_link_check": {
+      "files": 21,
+      "local_links": 78,
+      "broken": 0
+    },
+    "skill_quick_validate": "PASS",
+    "shared_skill_clients": [
+      "Codex",
+      "CodeBuddy",
+      "OpenCode"
+    ],
+    "learning_catalogue_check": "PASS"
+  },
+  "independent_review": {
+    "agent": "/root/figure_library_review",
+    "core_findings_addressed": [
+      "cache source identity and integrity",
+      "copy boundary",
+      "external Axes for dense primitives",
+      "adjusted P range",
+      "CellBench endpoint clipping",
+      "analysis producer signatures",
+      "removed unprotected DPT resume"
+    ],
+    "six_light_original_source_files_verified": 37,
+    "clinical_acceptance_max_abs_error": 1.33e-15,
+    "clinical_gender_difference_max_abs_error": 3.48e-15,
+    "cellrank_trend_max_abs_error": 4.68e-11,
+    "cellrank_type_mean_max_abs_error": 1.36e-10,
+    "liana_misty_aggregation": "independently recalculated; matches frozen table",
+    "scope": "来源、输入/输出一致性、有限范围估计与视觉；不等于整篇论文复现或投稿验收",
+    "final_status": "pass",
+    "current_blockers": [],
+    "liana_archive_members_matched_to_actual_inputs": 28
+  },
+  "layout_comparison": {
+    "record": "figures/result/layout_comparison/comparison.json",
+    "source_studies": 13,
+    "same_frozen_values_and_intervals": true,
+    "type_sizes_pt": [
+      8,
+      7
+    ],
+    "before_mm": [
+      183,
+      140
+    ],
+    "after_mm": [
+      89,
+      86.5
+    ],
+    "canvas_area_reduction_fraction": 0.6995976346583213
+  },
+  "learning": {
+    "new_repository_cards": 7,
+    "updated_repository_cards": 1,
+    "updated_existing_synthesis": "sci_learning/biomedical/syntheses/2026-10-13-analysis-aware-figure-recipes.md",
+    "domains": [
+      "biomedical",
+      "ai"
+    ],
+    "coverage": "按样板README记录的选定论文段落、图注和作者源码；CellBench未取得完整正文/Methods"
+  },
+  "skill": {
+    "path": "/home/h1028/skills/scientific-visualization/SKILL.md",
+    "version": "3.0",
+    "sha256": "14a6880d65ae8e37b4294c82d19b6cca1422416bb0a115de2a04b6109efee185",
+    "default_query_limit": 3
+  },
+  "boundaries": {
+    "historical_previews_stale": 24,
+    "historical_receipts_rewritten_in_this_consolidation": false,
+    "actual_study_data_rerun": false,
+    "full_papers_reproduced": false,
+    "gpu_benchmark_retested": false,
+    "author_model_retraining": false,
+    "committed_or_pushed": false
+  }
+}

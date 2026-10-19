@@ -1,0 +1,47 @@
+{
+  "receipt_schema": "table-figure-v1",
+  "status": "COMPLETED",
+  "statistics_recomputed": false,
+  "data_kind": "synthetic_fixture",
+  "visual_review": "NOT_CHECKED",
+  "scientific_validation": "NOT_CHECKED",
+  "input_sha256": {
+    "input.tsv": "33b72992eafd3eef2ccdb69813e8efaf4ddb3e42f384173395014edf14621920",
+    "source.tsv": "c09d9afff78b1d0c6b00b47095334959159958372dc1fe2aef8eff83a9a88031"
+  },
+  "script_sha256": "61103212bce80413430d8b5795d1e84f0fa5fc0ff74f5066a9e43d94bcdb26d7",
+  "font_sha256": "36efda825bcd7d1de846204c3adad51ced9d9b5cb7df571fb33edc21207e324a",
+  "font_path": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+  "dpi": 300,
+  "input_rows": 5,
+  "plotted_rows": 5,
+  "display_transformation": "select top absolute effects and sort for display",
+  "parameters": {
+    "kind": "effect",
+    "input": "/home/h1028/workspace/templates/figures/examples/table_effect.tsv",
+    "outdir": "/home/h1028/workspace/templates/figures/previews/table_effect",
+    "title": "Synthetic example: effect",
+    "value_label": "Synthetic log2 ratio",
+    "x_label": null,
+    "interval_label": null,
+    "scope": "descriptive",
+    "data_kind": "synthetic_fixture",
+    "p_column": null,
+    "p_cutoff": null,
+    "effect_cutoff": 0.58,
+    "top": 20,
+    "width_mm": 160,
+    "height_mm": 110,
+    "font": "Liberation Sans"
+  },
+  "versions": {
+    "python": "3.13.2",
+    "matplotlib": "3.10.6",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3"
+  },
+  "outputs": {
+    "figure.pdf": "63800d2b1d5916bbdabe69fdbb94f280a0e3632b7604c363d4cfd0a121292146",
+    "figure.png": "fec911387946b106daa60739007b3c0c03758196ed80123b80dcfaa498753fb2"
+  }
+}

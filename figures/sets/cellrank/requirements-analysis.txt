@@ -1,0 +1,2 @@
+# PETSc / SLEPc Python bindings should be installed with conda-forge first.
+cellrank==2.3.3

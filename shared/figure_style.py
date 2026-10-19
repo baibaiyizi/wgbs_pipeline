@@ -40,12 +40,23 @@ def configure_profile(profile_path):
 configure_profile(Path(__file__).resolve().parent / PROFILE_RELATIVE)
 
 
+def resolve_font(family=FONT):
+    """发现已安装的指定字体；过期 Matplotlib 缓存不应触发字体替代。"""
+    from matplotlib import font_manager
+    try:
+        return font_manager.findfont(family, fallback_to_default=False)
+    except ValueError:
+        for path in font_manager.findSystemFonts():
+            if font_manager.FontProperties(fname=path).get_name() == family:
+                font_manager.fontManager.addfont(path)
+        return font_manager.findfont(family, fallback_to_default=False)
+
+
 def apply_style():
     import matplotlib as mpl
-    from matplotlib import font_manager
-    font_manager.findfont(FONT, fallback_to_default=False)
+    resolve_font(FONT)
     mpl.rcParams.update({
-        "font.family": FONT, "font.size": TEXT_PT, "axes.titlesize": TEXT_PT,
+        "font.family": FONT, "font.size": TEXT_PT, "axes.titlesize": 9,
         "axes.labelsize": TEXT_PT, "xtick.labelsize": TICK_PT,
         "ytick.labelsize": TICK_PT, "legend.fontsize": TICK_PT,
         "legend.title_fontsize": TEXT_PT, "axes.grid": False,
@@ -57,27 +68,16 @@ def apply_style():
     })
 
 
-def save_figure(fig, pdf, height_mm=None):
-    import matplotlib.text
+def save_figure(fig, pdf):
+    """按已经绘制的物理尺寸导出；尺寸和字级由绘图/组合阶段决定。"""
     from PIL import Image
-    apply_style()
     pdf = Path(pdf)
     if pdf.suffix != ".pdf":
         raise ValueError("矢量主文件必须使用 .pdf")
     pdf.parent.mkdir(parents=True, exist_ok=True)
-    if height_mm is None:
-        height_mm = WIDTH_MM * fig.get_figheight() / fig.get_figwidth()
-    fig.set_size_inches(WIDTH_MM / 25.4, height_mm / 25.4, forward=True)
-    for item in fig.findobj(match=matplotlib.text.Text):
-        item.set_fontfamily(FONT)
-        item.set_fontsize(max(TICK_PT, min(TEXT_PT, item.get_fontsize())))
-    for ax in fig.axes:
-        ax.grid(False)
-        ax.spines["top"].set_visible(False)
-        ax.spines["right"].set_visible(False)
-    fig.savefig(pdf, facecolor="white", transparent=False)
+    fig.savefig(pdf, facecolor="white", transparent=False, bbox_inches=None)
     png = pdf.with_suffix(".png")
-    fig.savefig(png, dpi=DPI, facecolor="white", transparent=False)
+    fig.savefig(png, dpi=DPI, facecolor="white", transparent=False, bbox_inches=None)
     with Image.open(png) as source:
         rgb = source.convert("RGB")
         rgb.save(png, dpi=(DPI, DPI))

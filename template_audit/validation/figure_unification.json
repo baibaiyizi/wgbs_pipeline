@@ -1,0 +1,289 @@
+{
+  "date": "2026-10-16",
+  "status": "PASS",
+  "scope": "unified figure routing, input contracts, example rendering and source traceability; not real study or publication validation",
+  "recipe_count": 26,
+  "preview_pairs": 24,
+  "existing_preview_pairs": 17,
+  "synthetic_preview_pairs": 7,
+  "not_run_native_recipes": [
+    "effect_heatmap",
+    "embedding"
+  ],
+  "installed_files": [
+    {
+      "path": "/home/h1028/skills/scientific-visualization/SKILL.md",
+      "before_sha256": "d63d0d42d93cd4417b0d0bffe69184dca070fc7db50f199fd17a7240499a8e6a",
+      "after_sha256": "64bc691a00da109a0ed62302b95f87fafd11e2ead9e5f727d1842c2f9eb39fe7"
+    },
+    {
+      "path": "/home/h1028/skills/bizard/SKILL.md",
+      "before_sha256": "bee2c82064a392968d353a7eb5acda173c7aa9c0554e48aad405071de961c4a5",
+      "after_sha256": "21d4a4bad880f06755c975a3244c5ee4d16a0cf2c2d7e471e16e7434a16e6fd2"
+    },
+    {
+      "path": "/home/h1028/skills/academic-figure-skill/SKILL.md",
+      "before_sha256": "ae592d4f514af1d18d7b900bea2e7591815424d906cd3a151f90ff8a5b0fdec3",
+      "after_sha256": "d625ebab11ad3ceb6412d1af65d75104cd8e32e6086dc326d72da492572b63c8"
+    },
+    {
+      "path": "/home/h1028/.codex/agents/sci_figure_contract.md",
+      "before_sha256": "f57afedd827d7d951e96f1efa6268bc6171b26f0e45a89eab6bb2a7000d022fb",
+      "after_sha256": "86ea528d372e263109a3aea0ed34572d651d830bd7b94763ebb3bd54d2b08d08"
+    }
+  ],
+  "installed_skill_bytes": 3433,
+  "link_checks": {
+    "status": "PASS",
+    "count": 149
+  },
+  "tests": [
+    {
+      "command": "python3 -m pytest templates/figures/tests/test_table_inputs.py skills/tests/test_workflow_tools.py -q",
+      "passed": 52
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s templates/figures/tests -q",
+      "passed": 22
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s templates/tests -p test_sci_agent_config.py -q",
+      "passed": 15
+    }
+  ],
+  "independent_review": {
+    "decision": "pass",
+    "scenarios": 3,
+    "fixed_issues": [
+      "TSV row width / implicit index",
+      "preview kind and recipe binding"
+    ],
+    "targeted_regression_passed": 15,
+    "note": "15 targeted checks overlap primary suites; do not add to total"
+  },
+  "learning_catalogue_check": {
+    "status": "PASS",
+    "records": 392,
+    "changed": []
+  },
+  "packaging_audit": {
+    "status": "PASS",
+    "owned_skills": 13,
+    "sources": 42
+  },
+  "gallery_filter_check": {
+    "status": "PASS",
+    "scope": "Actual generated JavaScript with minimal DOM; browser rendering not run",
+    "cases": [
+      {
+        "query": "",
+        "domain": "",
+        "count": 26,
+        "ids": [
+          "python_volcano",
+          "python_ora",
+          "r_ora",
+          "python_marker",
+          "r_marker",
+          "python_effect",
+          "effect_heatmap--frozen_row_z",
+          "embedding--frozen_coordinates",
+          "python_composition",
+          "python_program_matrix",
+          "r_program_matrix",
+          "python_program_nes",
+          "python_calibration",
+          "python_locus",
+          "r_violin",
+          "mechanism_drivers",
+          "mechanism_regulatory",
+          "mechanism_cpg",
+          "mechanism_reactions",
+          "table_effect",
+          "table_volcano",
+          "table_heatmap",
+          "table_composition",
+          "table_embedding",
+          "table_enrichment",
+          "table_curve"
+        ]
+      },
+      {
+        "query": "成本 质量",
+        "domain": "ai",
+        "count": 1,
+        "ids": [
+          "table_curve"
+        ]
+      },
+      {
+        "query": "sample category count",
+        "domain": "biomedical",
+        "count": 1,
+        "ids": [
+          "table_composition"
+        ]
+      },
+      {
+        "query": "no_matching_recipe_123",
+        "domain": "",
+        "count": 0,
+        "ids": []
+      }
+    ]
+  },
+  "independent_project_replay": [
+    {
+      "case": "composition",
+      "status": "COMPLETED",
+      "data_kind": "synthetic_fixture",
+      "source_hash": {
+        "input.tsv": "f4ae4c07b6d5783c93de208bed2e1e3a3116a4d9badc0d0cb17618be9aa4ba84",
+        "source.tsv": "6e767e5cd917c105a21c729573a789a98ff9cb26d5ef76a3ad9b158d009e1c7b"
+      },
+      "code_hash": "61103212bce80413430d8b5795d1e84f0fa5fc0ff74f5066a9e43d94bcdb26d7",
+      "output_hash": {
+        "figure.pdf": "55252baaca3b987b57816892c40700e7f2a8a18e0f8dfed9c5697ccafd5bb4eb",
+        "figure.png": "56cfddf6a964c6760eebeb543151d1c84b4dcf7e1d9265f4bd9457e9e65580cd"
+      },
+      "cwd": "/",
+      "center_runtime_dependency": false
+    },
+    {
+      "case": "curve",
+      "status": "COMPLETED",
+      "data_kind": "synthetic_fixture",
+      "source_hash": {
+        "input.tsv": "9e058f8bd45c2d9da6779b1546d067908ec7e797a009d0f581b9f23c5ee685e6",
+        "source.tsv": "0791f087bc77f2eb3f7770ed1c30713cc9b207cb06a409e108768afd774d7a20"
+      },
+      "code_hash": "61103212bce80413430d8b5795d1e84f0fa5fc0ff74f5066a9e43d94bcdb26d7",
+      "output_hash": {
+        "figure.pdf": "b215497f530d34701bc099e720e7f2e374058ad03a5b784f36494d92bc67bd25",
+        "figure.png": "5b493abe2134ed5fc2d802c6c0d88b49b64445af61e4dc8b67bb605db992f62a"
+      },
+      "cwd": "/",
+      "center_runtime_dependency": false
+    }
+  ],
+  "new_png_visual_review": [
+    {
+      "recipe": "table_composition",
+      "png_sha256": "d9668d9381f3037bf3bb87857c7fa665755ea107d7e7ceda733c4cc1e52c87bd",
+      "visual_review": "PASS",
+      "scope": "PNG labels, legends, clipping and source label reviewed; full publication/color-vision validation not run"
+    },
+    {
+      "recipe": "table_curve",
+      "png_sha256": "0c134107ed43bae52bc2318bc145c5c05aba4cf67938299eac46c8e10abd285c",
+      "visual_review": "PASS",
+      "scope": "PNG labels, legends, clipping and source label reviewed; full publication/color-vision validation not run"
+    },
+    {
+      "recipe": "table_effect",
+      "png_sha256": "fec911387946b106daa60739007b3c0c03758196ed80123b80dcfaa498753fb2",
+      "visual_review": "PASS",
+      "scope": "PNG labels, legends, clipping and source label reviewed; full publication/color-vision validation not run"
+    },
+    {
+      "recipe": "table_embedding",
+      "png_sha256": "49959048d0601882f3d03941ea9e690bff352e9fc9a43a2b8a3aeb10f74367f7",
+      "visual_review": "PASS",
+      "scope": "PNG labels, legends, clipping and source label reviewed; full publication/color-vision validation not run"
+    },
+    {
+      "recipe": "table_enrichment",
+      "png_sha256": "ccfd9f25ce9a44e23d6505d35fbf44756103853662bef73181f306ea1a343ee4",
+      "visual_review": "PASS",
+      "scope": "PNG labels, legends, clipping and source label reviewed; full publication/color-vision validation not run"
+    },
+    {
+      "recipe": "table_heatmap",
+      "png_sha256": "8c900200638ded5e50e8d95284840dba8d02aaae08c6f579f4982a47b8c15021",
+      "visual_review": "PASS",
+      "scope": "PNG labels, legends, clipping and source label reviewed; full publication/color-vision validation not run"
+    },
+    {
+      "recipe": "table_volcano",
+      "png_sha256": "a9e789303eaad08cd8b7f86d72667cd8fa9408021ba86447170459158afc3c64",
+      "visual_review": "PASS",
+      "scope": "PNG labels, legends, clipping and source label reviewed; full publication/color-vision validation not run"
+    }
+  ],
+  "preserved_existing_asset_hashes": {
+    "mechanism_cpg/figure.pdf": "fab3ffe032e9130e13e1c5c779f031d3316daaac82a8b51fe636f11d3b05696e",
+    "mechanism_cpg/figure.json": "47161eca03b453822e138156b91b428a31147102507bbc0fc3a70b4c0031830a",
+    "mechanism_cpg/source.tsv": "25db3bd4df2dc690ab6d05d1152007bd90d2519a25c5c03b9c11c75ffea9023d",
+    "mechanism_cpg/figure.png": "9e57d7bc699071f35d979ef1642240a34538bf7f7eb15394a10e934b903d5cf5",
+    "python_volcano/figure.pdf": "999d45d5bda47a63ef7a869699b8d75286c06b1cead5c435c179eb4d221540f4",
+    "python_volcano/figure.json": "7460f484c0183eee60dd6dd5e5eeecf792112fa29986371798d74b077663950d",
+    "python_volcano/source.tsv": "ea8ec280ec804a68bb563d5233247eff09ca363691fef075699200876f1fd7be",
+    "python_volcano/figure.png": "372def4e88f9065d9a12f13ba70cd14d5c0354629812c3b3f1d2998c02b5fa98",
+    "r_ora/figure.pdf": "3f40986337d073c0d9c0a9ab622c0dbad9861692297678f29111def066dee775",
+    "r_ora/figure.json": "f1374737be5b58e86cd1233c1f1fcf5ed4af9ec6af498ef2176ae8c375f4460e",
+    "r_ora/figure.png": "31086d3f1f6b7ddb788ed8633432f6a24fec69f1d948dcc05436c1d3d5b39aa0",
+    "python_calibration/figure.pdf": "fa762535d2a0daddbc77ca3a4799039d5dd427e9ec24935465cc5bdd0745b0e5",
+    "python_calibration/figure.json": "a09ad3dbc024ce31fe77de989c9d5921487abe1344a0f5f32d6ca072253363ac",
+    "python_calibration/source.tsv": "a0b565356d0820296c1e67e064f241ec023043c1bdb6e1cdce9c481b2202f955",
+    "python_calibration/tests.tsv": "cb9c4ebed84f6d7b5f9f197b2eb18e4a0eedf7349fc88234092bf8ab36e6f4bf",
+    "python_calibration/figure.png": "019018bd5db7fcf8544e619fa52605ccedc2b74b7af314919635d17d7999ccbf",
+    "r_violin/figure.pdf": "ebac7da692286bb3ebba2d2ee25fa5b6d748e7ee69d686df9df3d25407aaaaf2",
+    "r_violin/figure.json": "63addc66216466a884cdcf09bf72ddd083e5ee9399faed8dbe98be5abc2fb78b",
+    "r_violin/figure.png": "1efe4ce5545c0f11896a74a35390d39f8104c746814ff39b12f143904a4efb46",
+    "mechanism_drivers/figure.pdf": "b6c5f2580e68aff5fc6b225b0c1e6cbb931f8f685048203d49a019ed51e0b048",
+    "mechanism_drivers/figure.json": "932323eb67def558cd85a1c5315f51382582f4f8b409debbd4c317147f136c82",
+    "mechanism_drivers/source.tsv": "0a92f904b6f9f9477390733e4fd913192d3af2d8399152bdce8928956df935da",
+    "mechanism_drivers/secondary.tsv": "185a488039d730f50634b801635c5013cf461fcf6d9364320778585ed4223d42",
+    "mechanism_drivers/figure.png": "d726aabd3e903c4b07a3b21b173a4b40c9727c08a85b8d8b3fb4143f5d7f91d9",
+    "mechanism_regulatory/figure.pdf": "533c21641b6d4e0a23c2f23d148054fa6f40bc255f7b7f54b503a3cc2e965351",
+    "mechanism_regulatory/figure.json": "0baef72ad3645db5e7610360a9ce3c531cf6dbf6236c5c9a932a5c39c7904e96",
+    "mechanism_regulatory/source.tsv": "724a3f5a4f907240f05fd0df11bd3e07ec3693e4bfe7581b8526fa34679439ee",
+    "mechanism_regulatory/figure.png": "74ff45178550274b3888c2fa2f59085e868cd5d0187f83ee640850451aef0f21",
+    "python_program_nes/figure.pdf": "a1d291fbc05d82b196f37630ef8100394d37ce1f4b61dbf182618c07431dd4a3",
+    "python_program_nes/figure.json": "38a3343cb7aedb884a765af5a4a5c73a09142acde1cd0d38daa016377b182fdc",
+    "python_program_nes/source.tsv": "c208c2daea89f5e2ed366e108144371fd872837ecff08be24c086193846b444b",
+    "python_program_nes/figure.png": "c9560327f19de6c2aa2c6f19f46dd0988c23ccf8040e5f88ddeb85856d6d53f4",
+    "python_program_matrix/figure.pdf": "c4feb2c69d05d30cd1a2c5e30c1e560e37411b313876537d298db0567062eb7c",
+    "python_program_matrix/figure.json": "99857a4bb4d1b63616e788f194c0661c63d49abc8ea33cc6953d04a49cf1bac4",
+    "python_program_matrix/source.tsv": "6f8830547bd618e1316a444b1bb17889d1b39042f143dac660dd6168263135fc",
+    "python_program_matrix/figure.png": "47c84f53df37075c8d35fab85cf0686e8c6bd23fcf4ed913a6bbe17b5fd1334c",
+    "r_program_matrix/figure.pdf": "a90bfa0311013f1fc5c054e2557baf1310e99749db8022ae1db1a75082bb783f",
+    "r_program_matrix/figure.json": "7abfab9a958d744e9d7517a6674f619a228f287e16a5403ba6e62114d786b71f",
+    "r_program_matrix/figure.png": "a9a75b904d33e23a74476b21e6d78fd064ba9190aaac12f0713b160eb4462d9a",
+    "python_locus/figure.pdf": "44a986bef4815b9cd5135abb8b5eb4df6c4ddb765662f6d4b8244924cabed4b8",
+    "python_locus/figure.json": "fe1332e4aa02eb6b53bf7db759b0391884b4724dc372e1ee2d70ccaad32a77c0",
+    "python_locus/source.tsv": "4ebb76dfa2f4a6407628132d0d4ca12bcbb257325b4fbb77c5d148dfc5e9ffa5",
+    "python_locus/figure.png": "c6d9ee9c350862009dfcb87f773374116825f5cbc0e16934ca3f868d7b71bbdb",
+    "python_effect/figure.pdf": "7037bd7f08b1d2c842e4998cd05421699605c598d02e8d334a615bd14ca530fc",
+    "python_effect/figure.json": "c30daa16abac039a1e93849bf32930a398974a62d6e40b688d8d2863523b84da",
+    "python_effect/source.tsv": "e5ddb44d6c228993ae7a5249b3527d56818be476e0e1e0ffe49d67a7f59a240f",
+    "python_effect/figure.png": "7680503ee9a4def9a5d046ce806416e427dfc6f6ee4073354ca31f504578e512",
+    "python_ora/figure.pdf": "69fc61a72bd7891d1dbfc375d3a3593bbaa02839440893726dbebde5b02273eb",
+    "python_ora/figure.json": "668b5ba762a9f2d5f7d380e186d6990835c44165c181f9ce189754be064b61b9",
+    "python_ora/source.tsv": "afcec81713627576729e9b0ef6e3440335f150daf2ef24dc59e7790d4dd50837",
+    "python_ora/figure.png": "ac4e4427409ddea0736fb0ec191fd156c4178db2a09042ad5d1639da63d1c71e",
+    "r_marker/figure.pdf": "57b1d3c29da6cc6d995501dd5783332bf4db6e26a41ba4cc32210ab3ebe8ed9c",
+    "r_marker/figure.json": "da2145984230fc9c67ffde44e20c3cb133ee2aa432c79a7f47cc470061b05a87",
+    "r_marker/figure.png": "2cffeaeed980152e2259beefce0bb303e88eee03876daf4c5d6b3464cf160c13",
+    "mechanism_reactions/figure.pdf": "d1aa03c8aa020271aa98f28b248febaada11b6f459ce48b0c1ca14bfcb8cb428",
+    "mechanism_reactions/figure.json": "bbd9870903f9ca3b4bfc392bebe48c778088e2764fc93cfcda988b766ba1e731",
+    "mechanism_reactions/source.tsv": "32d9351ab96789dae492d7aef20430a4b1b428340eaf686b0769c7f5980115ec",
+    "mechanism_reactions/secondary.tsv": "7fdf9b6eee83bdfaeb2d5baba2adf1581d28dc420804159ba9471e87643d67bc",
+    "mechanism_reactions/figure.png": "a6bbfc682dda2818b82920b82336d2c86e999b73e7fa34d1e6ac673218402f6b",
+    "python_composition/figure.pdf": "ffe5d27ef1e9fca624bf84e705ae84c9237ea868d02824fb0aed57a98bb1141a",
+    "python_composition/figure.json": "3628188a15bb77144d6dd5ed960dbe238a1870794622db8890ce94e6ce5f9c03",
+    "python_composition/source.tsv": "05110e95b5442a589e2fe221e5f12420aea6850adbbbf8380e6a6662061008b0",
+    "python_composition/figure.png": "2ce8b0e55507f603a7ae1e5581ef109304d1d058ccf30b214cec7025145b9281",
+    "python_marker/figure.pdf": "e8507ce52fb62006105e886fca05f6ac92457b0b5df648871847dd5553a36dd4",
+    "python_marker/figure.json": "6975e09044d75849417c49a47eec74d9fc56bc9f28bede9662a860dc3e369253",
+    "python_marker/source.tsv": "70181b6d55d29c40fccc21ac2a4672f8de698cb9024e038d14ca12fd6afb1a1e",
+    "python_marker/figure.png": "192a07aee4d45f5a62634bbc2dfa42e8c626fe62d32ee8f9eb5d97cfd7c6c5ba"
+  },
+  "limits": [
+    "No real project analysis rerun",
+    "No upstream inference model or confidence interval recomputed",
+    "No full biomedical publication validator or color-vision validation for synthetic fixtures",
+    "No browser rendering engine available; gallery filter JavaScript checked with minimal DOM",
+    "Two existing native variants remain source_audited/not_run"
+  ]
+}

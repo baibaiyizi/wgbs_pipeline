@@ -1,0 +1,22 @@
+{
+  "rna": "examples/public_aorta/.cache/rna.tsv",
+  "protein": "examples/public_aorta/.cache/protein.tsv",
+  "source_metadata": "examples/public_aorta/.cache/source.json",
+  "figure_scripts": "../../figures/scripts",
+  "output": "examples/public_aorta/result",
+  "metadata": {
+    "pairing": "unpaired",
+    "alpha": 0.05,
+    "expected_protein_fraction": "whole_tissue_lysate",
+    "rna": {
+      "tissue": "aorta", "species": "Mus musculus", "contrast": "30_months_vs_6_months",
+      "direction": "30_minus_6_months", "effect_scale": "log2_fold_change",
+      "fraction": "total_RNA", "model": "author_DESeq2"
+    },
+    "protein": {
+      "tissue": "aorta", "species": "Mus musculus", "contrast": "30_months_vs_6_months",
+      "direction": "30_minus_6_months", "effect_scale": "log2_fold_change",
+      "fraction": "whole_tissue_lysate", "model": "author_limma"
+    }
+  }
+}

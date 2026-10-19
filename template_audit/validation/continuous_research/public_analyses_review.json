@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "reviewer": "native fresh-context sci_reviewer /root/review_public_analyses",
+  "scope": "Three specified public analyses, source/number mapping, current signature guards, redraw failure protection and actual figures; not full original-paper reproduction or submission package",
+  "tests_independently_executed": {
+    "composition_state": 13,
+    "stage_response": 8,
+    "effect_integration": 9
+  },
+  "source_checks": {
+    "kang_pseudobulk_integer_values_checked": 4561280,
+    "kang_all_equal": true,
+    "maeda_max_absolute_error": 1.78e-15,
+    "aorta_all_4519_effect_fdr_symbol_matches_checked": true,
+    "stage_numeric_claim_locations": 42,
+    "aorta_numeric_claim_locations": 27
+  },
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "major",
+      "issue": "Results-only checks allowed changed live inputs, configuration and statistical producer",
+      "status": "addressed",
+      "verification": "Read-only fault injection rejects input/config/producer drift; frozen composition config also checked"
+    },
+    {
+      "id": "R2",
+      "severity": "major",
+      "issue": "Composition direct redraw could overwrite a valid first media file before a later export failed",
+      "status": "addressed",
+      "verification": "Injected PNG failure after candidate PDF write leaves existing delivery byte-identical and removes temporary directories"
+    },
+    {
+      "id": "R3",
+      "severity": "minor",
+      "issue": "Stage program and aorta FDR classes relied on color alone",
+      "status": "addressed",
+      "verification": "Actual revised PNGs have matching marker identities and readable labels/legends"
+    },
+    {
+      "id": "R4",
+      "severity": "minor",
+      "issue": "Generic paired module hardcoded Kang/stimulation labels and interpretation",
+      "status": "addressed",
+      "verification": "Independent targeted custom-condition/source/interpretation test passed; implementation full rerun verified 12 prior tables and PNG byte-identical, PDF text/pixels/geometry identical"
+    },
+    {
+      "id": "R5",
+      "severity": "minor",
+      "issue": "Generic effect comparison reports hardcoded public aorta tissue, age contrast, FDR threshold and candidate count",
+      "status": "addressed",
+      "verification": "Independent targeted complete analysis/report test passed with liver, treatment/control, alpha 0.1, three candidates and custom model/fraction; plotting mocked in that regression; public example separately rerun"
+    }
+  ],
+  "not_run": [
+    "Independent reviewer did not refit all Kang DESeq2 models; implementation agent/root did actual full reruns",
+    "Raw FASTQ and original raw proteomics pipelines",
+    "Full submission package and entire formal SCI manifest audit"
+  ],
+  "figure_review": "Actual PNG review, PDF page geometry/font/text/embedding checks; implementation agents additionally inspected color-vision simulations",
+  "reviewed_png_sha256": {
+    "composition_state": "81f70e595ce896ddabe340088210bc8be60255d4dca2cee7932435c529d16440",
+    "stage_response": "26a173abefbfa4bd3719e7656345caee909ec1e1ddc2354736d1a5fbcfa6497f",
+    "effect_multiomics": "8739dbcd78abd39de0ef431a9edaf5e98ce7a893d8626a0ae63cedc14e01e65f"
+  },
+  "supplemental_independent_tests": {
+    "composition_custom_labels": 1,
+    "effect_custom_metadata": 1
+  },
+  "final_checks_by_root": {
+    "stage_numeric_claim_locations": 42,
+    "aorta_numeric_claim_locations": 29,
+    "all_values_match_located_cells": true,
+    "final_test_counts_reported_by_implementers": {
+      "composition_state": 14,
+      "stage_response": 8,
+      "effect_integration": 10
+    }
+  }
+}

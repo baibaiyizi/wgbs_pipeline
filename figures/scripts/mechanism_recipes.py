@@ -271,7 +271,7 @@ def main():
     other = pd.read_csv(args.secondary, sep="\t") if args.secondary else None
     figure = RENDERERS[args.kind](data, other)
     args.output.mkdir(parents=True, exist_ok=True)
-    outputs = save_figure(figure, args.output / "figure.pdf", height_mm=figure.get_figheight() * 25.4)
+    outputs = save_figure(figure, args.output / "figure.pdf")
     plt.close(figure)
     inputs = {}
     for source, name in [(args.input, "source.tsv"), (args.secondary, "secondary.tsv")]:

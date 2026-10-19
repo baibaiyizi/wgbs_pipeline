@@ -1,0 +1,112 @@
+{
+  "schema": "public-figure-input-v1",
+  "prepared_utc": "2026-10-16T08:56:44.969417+00:00",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/LuyiTian/sc_mixology/7d00ffb0bd043467f365a9358d7312f294f13c9f/LICENSE",
+      "repository": "LuyiTian/sc_mixology",
+      "commit": "7d00ffb0bd043467f365a9358d7312f294f13c9f",
+      "path": "LICENSE",
+      "sha256": "1dc34a077f2939e12a76392be9002e74a11ed3419e71bc2bf7a84d6e4f3df81b",
+      "bytes": 1066,
+      "license": "MIT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LuyiTian/sc_mixology/7d00ffb0bd043467f365a9358d7312f294f13c9f/script/manuscript_figure/plot_summary.R",
+      "repository": "LuyiTian/sc_mixology",
+      "commit": "7d00ffb0bd043467f365a9358d7312f294f13c9f",
+      "path": "script/manuscript_figure/plot_summary.R",
+      "sha256": "2e481c50c3c214a797832d7d2b071c31b7ce405363a70a044f8347c53e63e19f",
+      "bytes": 26423,
+      "license": "MIT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LuyiTian/sc_mixology/7d00ffb0bd043467f365a9358d7312f294f13c9f/data/benchmark_results/normalization_imputation/norm_evaluation_result.Rds",
+      "repository": "LuyiTian/sc_mixology",
+      "commit": "7d00ffb0bd043467f365a9358d7312f294f13c9f",
+      "path": "data/benchmark_results/normalization_imputation/norm_evaluation_result.Rds",
+      "sha256": "f173ff4fd849e0f06c99743150af69a18798f30f3bf343fe09c9a93afa92a534",
+      "bytes": 14544,
+      "license": "MIT repository; paper data"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LuyiTian/sc_mixology/7d00ffb0bd043467f365a9358d7312f294f13c9f/data/benchmark_results/normalization_imputation/norm_timing_result.Rds",
+      "repository": "LuyiTian/sc_mixology",
+      "commit": "7d00ffb0bd043467f365a9358d7312f294f13c9f",
+      "path": "data/benchmark_results/normalization_imputation/norm_timing_result.Rds",
+      "sha256": "8177c90f4da42e156eea51a3acc4e06c4130b988e0d21deca9130f047e70bd42",
+      "bytes": 5146,
+      "license": "MIT repository; paper data"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LuyiTian/sc_mixology/7d00ffb0bd043467f365a9358d7312f294f13c9f/data/benchmark_results/clustering/cluster_evaluation_result.Rds",
+      "repository": "LuyiTian/sc_mixology",
+      "commit": "7d00ffb0bd043467f365a9358d7312f294f13c9f",
+      "path": "data/benchmark_results/clustering/cluster_evaluation_result.Rds",
+      "sha256": "1008f2f427538a1ad5dc945946065363788f701f681ae56aeaed8f5933cb1306",
+      "bytes": 57148,
+      "license": "MIT repository; paper data"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LuyiTian/sc_mixology/7d00ffb0bd043467f365a9358d7312f294f13c9f/data/benchmark_results/clustering/cluster_timing_result.Rds",
+      "repository": "LuyiTian/sc_mixology",
+      "commit": "7d00ffb0bd043467f365a9358d7312f294f13c9f",
+      "path": "data/benchmark_results/clustering/cluster_timing_result.Rds",
+      "sha256": "52c1c1dd9aba25f723162bbf651ba29902808cc3b80ed47b6d5587cf23b95f56",
+      "bytes": 27486,
+      "license": "MIT repository; paper data"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LuyiTian/sc_mixology/7d00ffb0bd043467f365a9358d7312f294f13c9f/data/benchmark_results/trajectory/trajectory_evaluation_result.Rds",
+      "repository": "LuyiTian/sc_mixology",
+      "commit": "7d00ffb0bd043467f365a9358d7312f294f13c9f",
+      "path": "data/benchmark_results/trajectory/trajectory_evaluation_result.Rds",
+      "sha256": "51fb24bc56d250e5661a36c09a49425e98cc57c48bdd569f49782f7238558147",
+      "bytes": 10254,
+      "license": "MIT repository; paper data"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LuyiTian/sc_mixology/7d00ffb0bd043467f365a9358d7312f294f13c9f/data/benchmark_results/trajectory/trajectory_timing_result.Rds",
+      "repository": "LuyiTian/sc_mixology",
+      "commit": "7d00ffb0bd043467f365a9358d7312f294f13c9f",
+      "path": "data/benchmark_results/trajectory/trajectory_timing_result.Rds",
+      "sha256": "4f84b3e886eca482386201be4c5c50b45c00ff1f588565eefd5aabab98d86587",
+      "bytes": 9161,
+      "license": "MIT repository; paper data"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LuyiTian/sc_mixology/7d00ffb0bd043467f365a9358d7312f294f13c9f/data/benchmark_results/data_integration/res_int_eval_all.Rds",
+      "repository": "LuyiTian/sc_mixology",
+      "commit": "7d00ffb0bd043467f365a9358d7312f294f13c9f",
+      "path": "data/benchmark_results/data_integration/res_int_eval_all.Rds",
+      "sha256": "4693dfd7cd72140419d2d4d221289317021892093be0847828bf254526a3d1e1",
+      "bytes": 9965,
+      "license": "MIT repository; paper data"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LuyiTian/sc_mixology/7d00ffb0bd043467f365a9358d7312f294f13c9f/data/benchmark_results/data_integration/int_timing_result.Rds",
+      "repository": "LuyiTian/sc_mixology",
+      "commit": "7d00ffb0bd043467f365a9358d7312f294f13c9f",
+      "path": "data/benchmark_results/data_integration/int_timing_result.Rds",
+      "sha256": "b1bfee114c017c71ba6cfd8a01106345d2e9987c4e6e9833a1aeb25bd8aeee92",
+      "bytes": 6434,
+      "license": "MIT repository; paper data"
+    }
+  ],
+  "analysis": {
+    "status": "author_result_reanalysis",
+    "paper": "https://www.nature.com/articles/s41592-019-0425-8",
+    "independent_unit": "benchmark dataset/configuration; not patients",
+    "selection": "No imputation; scran fixed for downstream tasks. All available methods/datasets retained.",
+    "interval": "empirical interquartile range across datasets; not a confidence interval",
+    "time": "Author method_time; normalization total_time minus imputation method_time, as plot_summary.R"
+  },
+  "analysis_code": {
+    "prepare.py": "ccde977ba2bd6092b86adb31affa6ae81d188fd0eca54328f51e62ed17ea3f06",
+    "public_data.py": "acf5cdac2bb0d8a5e8339dcc1556851bedaae8026286f97f8133080307661275"
+  },
+  "tables": {
+    "points.csv": "d7d95beacacfb8f4b53e63072d718e6741078b09c6909ac05e99d1748b11fecc",
+    "summary.csv": "c9c7266c7eac3d14fa40e368e64b67ce69056610e5951c2bed7a466ccbc9e725"
+  }
+}

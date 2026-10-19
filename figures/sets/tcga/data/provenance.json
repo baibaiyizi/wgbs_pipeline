@@ -1,0 +1,104 @@
+{
+  "schema": "public-figure-input-v1",
+  "prepared_utc": "2026-10-16T08:56:36.728708+00:00",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/Marsilea-viz/marsilea-data/717a411219dc5119e8a019db130c2c5357b5591a/oncoprint/cna.csv",
+      "repository": "Marsilea-viz/marsilea-data",
+      "commit": "717a411219dc5119e8a019db130c2c5357b5591a",
+      "path": "oncoprint/cna.csv",
+      "sha256": "f60c6e07da7789a0c5db04435bb5c1f78bcded90b425e2f5de1801c9cd56b12f",
+      "bytes": 5389,
+      "license": "public cBioPortal TCGA teaching subset; separate data license not declared in repository"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Marsilea-viz/marsilea-data/717a411219dc5119e8a019db130c2c5357b5591a/oncoprint/mrna_exp.csv",
+      "repository": "Marsilea-viz/marsilea-data",
+      "commit": "717a411219dc5119e8a019db130c2c5357b5591a",
+      "path": "oncoprint/mrna_exp.csv",
+      "sha256": "5a28a9f72c833e178d10bb95355779e68fba4ddfdea843f4f62126eaf5522153",
+      "bytes": 843,
+      "license": "public cBioPortal TCGA teaching subset; separate data license not declared in repository"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Marsilea-viz/marsilea-data/717a411219dc5119e8a019db130c2c5357b5591a/oncoprint/methyl_exp.csv",
+      "repository": "Marsilea-viz/marsilea-data",
+      "commit": "717a411219dc5119e8a019db130c2c5357b5591a",
+      "path": "oncoprint/methyl_exp.csv",
+      "sha256": "0fe21fa71e742b85a0cc24f1d8a62e31260f3f395480a026d083d819d784bba4",
+      "bytes": 1203,
+      "license": "public cBioPortal TCGA teaching subset; separate data license not declared in repository"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Marsilea-viz/marsilea-data/717a411219dc5119e8a019db130c2c5357b5591a/oncoprint/clinical.csv",
+      "repository": "Marsilea-viz/marsilea-data",
+      "commit": "717a411219dc5119e8a019db130c2c5357b5591a",
+      "path": "oncoprint/clinical.csv",
+      "sha256": "fd106d84befc24c88f96c00f4b834d67290f95c1164441a87bb862536dab07be",
+      "bytes": 1810,
+      "license": "public cBioPortal TCGA teaching subset; separate data license not declared in repository"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Marsilea-viz/marsilea/05620dbe94415dddf3cc8d4abf7e4408deadbbe2/LICENSE",
+      "repository": "Marsilea-viz/marsilea",
+      "commit": "05620dbe94415dddf3cc8d4abf7e4408deadbbe2",
+      "path": "LICENSE",
+      "sha256": "4611c70ee3fad6acca99f1ed3905152d97c280c90ac7d3d7cf1ce42ed9808c7a",
+      "bytes": 1078,
+      "license": "MIT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Marsilea-viz/marsilea/05620dbe94415dddf3cc8d4abf7e4408deadbbe2/docs/examples/Gallery/plot_oncoprint.py",
+      "repository": "Marsilea-viz/marsilea",
+      "commit": "05620dbe94415dddf3cc8d4abf7e4408deadbbe2",
+      "path": "docs/examples/Gallery/plot_oncoprint.py",
+      "sha256": "e350a1ce9b5caa69f365eeed5d827247ffed58bd834775789d2b27f90fce149f",
+      "bytes": 2623,
+      "license": "MIT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Marsilea-viz/marsilea/05620dbe94415dddf3cc8d4abf7e4408deadbbe2/src/marsilea/dataset.py",
+      "repository": "Marsilea-viz/marsilea",
+      "commit": "05620dbe94415dddf3cc8d4abf7e4408deadbbe2",
+      "path": "src/marsilea/dataset.py",
+      "sha256": "2129b5f73bec4ec9f1ed5007602c9e0f77bd3f2650e29c5a507ff1f8e2689ba0",
+      "bytes": 4653,
+      "license": "MIT"
+    }
+  ],
+  "analysis": {
+    "status": "author_processed_data_redraw",
+    "paper": "https://doi.org/10.1186/s13059-024-03469-3",
+    "source_cohort": "Breast Invasive Carcinoma (TCGA, PanCancer Atlas), cBioPortal subset supplied by Marsilea",
+    "independent_unit": "23 selected patient sample identifiers; descriptive example, not a representative cohort",
+    "ordering": "genes by altered-sample count; patients lexicographically by event-presence vector and ID, same order for every track",
+    "event_mapping": {
+      "Amplification": "Amplification",
+      "amp_rec": "Amplification",
+      "homdel_rec": "Deep deletion",
+      "Truncating mutation (putative driver)": "Truncating driver",
+      "Truncating mutation (putative passenger)": "Truncating passenger",
+      "Missense Mutation (putative driver)": "Missense driver",
+      "Missense Mutation (putative passenger)": "Missense passenger",
+      "sv_rec": "Structural variant",
+      "sv": "Structural variant",
+      "splice": "Splice",
+      "mRNA High": "mRNA high",
+      "mRNA Low": "mRNA low"
+    },
+    "absence": "no event in provided table; not a claim of complete genomic normality",
+    "methylation": "author beta values; probes remain distinct from gene expression",
+    "scope": "Source example redraw, no differential analysis, survival estimate or mechanism inference"
+  },
+  "analysis_code": {
+    "prepare.py": "8157ad88680df3f4ed23f13bc7b3249977550eece8f1c5c4a16a6a80eb00c10e",
+    "public_data.py": "acf5cdac2bb0d8a5e8339dcc1556851bedaae8026286f97f8133080307661275"
+  },
+  "tables": {
+    "events.csv": "77895e7b4bd4e1bb326b4d797377645a1988562dec12390323257bf77d38b5fc",
+    "samples.csv": "d581503b7cf608ab418f8984edf13e13f76f49127394896105160441071bafdc",
+    "genes.csv": "fbaba2c656ce6cd6dec0a813220a22864a85f8eddf90c8835238a35518ba0f70",
+    "mrna_exp.csv": "983d19b2e9b619fb95b003c435d1bc7201e97e94f3db6a67af3115fdf94c87e6",
+    "methyl_exp.csv": "aeb51ae6541a3775993596f3769a3776f7fd283bd16345177b14d773328ec770"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "active_unit": null,
+  "anchor_sha256": "930d2dde53d97acf41fc9392b0eaf8d7e4287b34ee2bf2195fc92cce434f30ea",
+  "attempts": [
+    {
+      "auth_home": "/run/user/1002/sci-auth-g10kr8db",
+      "decision": {},
+      "evaluation": null,
+      "id": "attempt-01",
+      "input_anchor_sha256": "930d2dde53d97acf41fc9392b0eaf8d7e4287b34ee2bf2195fc92cce434f30ea",
+      "model_configuration": {
+        "requested": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        },
+        "reroutes": [],
+        "resolved": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        }
+      },
+      "parent": null,
+      "role": "sci_ml",
+      "source_sha256": {
+        "train.py": "18e72667e656cce029f4e85512985ca9d7a918664a24f16b14a34d74e6fbc480"
+      },
+      "started_at": 1792169219.1780233,
+      "status": "running",
+      "usage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 20864,
+          "inputTokens": 29866,
+          "outputTokens": 1030,
+          "reasoningOutputTokens": 516,
+          "totalTokens": 30896
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 39168,
+          "inputTokens": 69383,
+          "outputTokens": 1467,
+          "reasoningOutputTokens": 516,
+          "totalTokens": 70850
+        }
+      },
+      "worker_returncode": 2
+    }
+  ],
+  "current_attempt": null,
+  "deadline_at": 1792171617.3829699,
+  "effort": "ultra",
+  "error_counts": {},
+  "last_attempt": "attempt-01",
+  "launches": 1,
+  "model": "gpt-6-astra",
+  "next_role": "sci_ml",
+  "preflight": {
+    "deadline_probe_seconds": 0.72,
+    "detached_descendant_terminated": true,
+    "hanging_process_terminated": true,
+    "read_only_frozen_file": true,
+    "writable_candidate": true
+  },
+  "project": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification",
+  "reason": "explicit stop; attempt retained for reconciliation",
+  "review_count": 0,
+  "run_id": "continuous-7c1b977f4959",
+  "runner_unit": "sci-runner-a571136d3c1b.service",
+  "stagnation": 0,
+  "started_at": 1792169217.3829699,
+  "status": "stopped",
+  "updated_at": 1792169279.9474478,
+  "usage_by_turn": {
+    "01a1459c-1c91-72a1-b31d-2f272abceef5:01a1459c-221c-7753-bc95-a1d544ae6550": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 20864,
+      "inputTokens": 29866,
+      "outputTokens": 1030,
+      "reasoningOutputTokens": 516,
+      "totalTokens": 30896
+    }
+  },
+  "version": 1,
+  "remaining_seconds": 2336.5,
+  "remaining_attempts": 2,
+  "runner_active": false,
+  "usage_total": {
+    "cacheWriteInputTokens": 0,
+    "cachedInputTokens": 20864,
+    "inputTokens": 29866,
+    "outputTokens": 1030,
+    "reasoningOutputTokens": 516,
+    "totalTokens": 30896
+  }
+}

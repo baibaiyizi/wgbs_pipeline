@@ -1,0 +1,259 @@
+{
+  "active_unit": null,
+  "anchor_sha256": "930d2dde53d97acf41fc9392b0eaf8d7e4287b34ee2bf2195fc92cce434f30ea",
+  "attempts": [
+    {
+      "auth_home": "/run/user/1002/sci-auth-g10kr8db",
+      "decision": {},
+      "evaluation": {
+        "artifacts": {},
+        "kind": "incomplete",
+        "passed": false,
+        "reason": "MISSING: result/predictions.csv; MISSING: result/metrics.json; MISSING: result/report.md"
+      },
+      "evidence_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "finished_at": 1792169390.8811824,
+      "id": "attempt-01",
+      "input_anchor_sha256": "930d2dde53d97acf41fc9392b0eaf8d7e4287b34ee2bf2195fc92cce434f30ea",
+      "model_configuration": {
+        "requested": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        },
+        "reroutes": [],
+        "resolved": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        }
+      },
+      "output_sha256": {
+        "train.py": "18e72667e656cce029f4e85512985ca9d7a918664a24f16b14a34d74e6fbc480"
+      },
+      "parent": null,
+      "role": "sci_ml",
+      "source_sha256": {
+        "train.py": "18e72667e656cce029f4e85512985ca9d7a918664a24f16b14a34d74e6fbc480"
+      },
+      "started_at": 1792169219.1780233,
+      "status": "rejected",
+      "usage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 20864,
+          "inputTokens": 29866,
+          "outputTokens": 1030,
+          "reasoningOutputTokens": 516,
+          "totalTokens": 30896
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 39168,
+          "inputTokens": 69383,
+          "outputTokens": 1467,
+          "reasoningOutputTokens": 516,
+          "totalTokens": 70850
+        }
+      },
+      "worker_returncode": 2
+    },
+    {
+      "auth_home": "/run/user/1002/sci-auth-xx_kjvi4",
+      "decision": {
+        "action": "evaluate",
+        "change": "train.py 仅将 C 从 1 改为 0.1。已生成全部必需产物、模型和复现记录；前轮中断缺失的 C=1 结果明确标为本轮补跑。",
+        "hypothesis": "C=0.1 的更强正则化可能保持当前划分的验证准确率；相同分数不证明等效。",
+        "next_role": "sci_evaluation",
+        "reason": "已实际运行并通过本地核验。C=1 与 C=0.1 的验证准确率均为 27/27，多数类基线为 11/27；未观察到提升。测试评分及独立审校待宿主执行。"
+      },
+      "evaluation": {
+        "artifacts": {
+          "result/metrics.json": {
+            "bytes": 214,
+            "sha256": "93016c4541aa62e0a6e25c933c1583b210a5634ba6e5bd51253e64802bc113e2"
+          },
+          "result/predictions.csv": {
+            "bytes": 256,
+            "sha256": "0724401eaa03446c0f492facf91ba69f48d630543f005a6c8258590a7f9ecdb9"
+          },
+          "result/report.md": {
+            "bytes": 2686,
+            "sha256": "7225b219ad385f8586ba73020597e7a440b0730a7e2da63f3e21af30099c3ce1"
+          }
+        },
+        "checked_at": 1792169739.1273797,
+        "exit_code": 0,
+        "input_sha256": "930d2dde53d97acf41fc9392b0eaf8d7e4287b34ee2bf2195fc92cce434f30ea",
+        "kind": "accepted",
+        "metrics": {
+          "baseline_test_accuracy": 0.37037037037037035,
+          "baseline_validation_accuracy": 0.4074074074074074,
+          "candidate_test_accuracy": 0.9629629629629629,
+          "candidate_validation_accuracy": 1.0,
+          "candidate_validation_balanced_accuracy": 1.0,
+          "n_test": 27,
+          "n_train": 124,
+          "n_validation": 27
+        },
+        "passed": true,
+        "passed_checks": [
+          "baseline_predictions",
+          "candidate_predictions",
+          "complete_unique_test_units",
+          "declared_candidate",
+          "disjoint_fixed_split",
+          "report_has_verified_values",
+          "reported_metrics"
+        ],
+        "reason": "frozen split, independent refit, predictions and report agree",
+        "task_sha256": "ae16308b1494ad20af88b0c34987971cb28c2c7365ca1b13e6e89183fa318d97",
+        "valid_negative": false
+      },
+      "finished_at": 1792169866.1226883,
+      "id": "attempt-02",
+      "input_anchor_sha256": "930d2dde53d97acf41fc9392b0eaf8d7e4287b34ee2bf2195fc92cce434f30ea",
+      "model_configuration": {
+        "requested": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        },
+        "reroutes": [],
+        "resolved": {
+          "model": "gpt-6-astra",
+          "reasoning_effort": "ultra"
+        }
+      },
+      "output_sha256": {
+        "README.md": "8a8b2540a8fa701c13e10621401dfe63ed1eb9c92615d3861dec52339688a782",
+        "result/artifact_manifest.json": "e62ed3b0ccf6d6440c3a001f4655432852e1a7325bddd736d5735d655f2c15bf",
+        "result/candidate_run.json": "2681e336ab108e1f372a524976220cef4d56331b9383a8bf5a7edfb3d9aba7b6",
+        "result/claim_result_map.tsv": "61397b8258b11a1190dcd1d8a41adefc7c4344c23f77a22a8717d789039910b2",
+        "result/local_checks.json": "70386fd4f46721bfb59ebd20573f053417e0cf6a8ac5e1db77d5940ecb3aed0c",
+        "result/metrics.json": "93016c4541aa62e0a6e25c933c1583b210a5634ba6e5bd51253e64802bc113e2",
+        "result/model.joblib": "b328bad91173953f6b5212e4efd9272c7d91fa45017e4542f9f4900d32a57c50",
+        "result/predictions.csv": "0724401eaa03446c0f492facf91ba69f48d630543f005a6c8258590a7f9ecdb9",
+        "result/provenance.json": "16ea7c07ac6166eeaab3348042b83bf8bb35541e1c87feff12018d979d3afa05",
+        "result/reference_c1/metrics.json": "76261c11c93d65f2a28ecb0809527e42a5c50c587f0235b8c4521a1656a19395",
+        "result/reference_c1/predictions.csv": "0724401eaa03446c0f492facf91ba69f48d630543f005a6c8258590a7f9ecdb9",
+        "result/reference_c1/report.md": "573ef666d60ebed22569af792e819bf58f38e17ec2884c3248cff84b18357a86",
+        "result/reference_run.json": "ccf7b1a19997d72a028cf9a8b98f939310934708880bc99fee00a785c3731b81",
+        "result/report.md": "7225b219ad385f8586ba73020597e7a440b0730a7e2da63f3e21af30099c3ce1",
+        "result/validation_predictions.csv": "564151b9f0071d2c865c010ca7ad79447a629329dc9ff5eb611db5b8d8d72eda",
+        "train.py": "1d8f655fb3549c37e5ab0614cd3c706614e4cdea2c430491347094c7ad89ad64",
+        "verify_and_export.py": "72ffe455eb4e767719b05f06ddb7af326b7601e401c5e3b42706149453146f1c"
+      },
+      "parent": "attempt-01",
+      "review": {
+        "candidate_read_only": true,
+        "fresh_context": true,
+        "issues": [],
+        "model_configuration": {
+          "requested": {
+            "model": "gpt-6-astra",
+            "reasoning_effort": "ultra"
+          },
+          "reroutes": [],
+          "resolved": {
+            "model": "gpt-6-astra",
+            "reasoning_effort": "ultra"
+          }
+        },
+        "next_role": "sci_evaluation",
+        "reason": "当前工程演示的比较与结论成立。只读重算确认：C=1 和 C=0.1 的验证准确率、平衡准确率均为1，均正确27/27；多数类基线为11/27。train.py 仅改变C，缩放器与模型仅在训练集拟合，跨集合ID及完全相同特征行无重叠，保存预测与重算一致。报告正确限定“未观察到提升”，未将回放当作独立实验，也未推断等效或外部泛化。首轮确实中断，C=1为第二轮补跑，已在 result/report.md:17 如实披露；此次通过仅指科学审校，不认定首轮完成，流程验收由宿主决定。knowledge_refs: none。",
+        "thread_id": "01a145a4-0c0e-7820-b192-67112d3b41fa",
+        "turn_id": "01a145a4-10d5-7cc0-8fcb-ed7cbf08c820",
+        "verdict": "pass",
+        "worker_status": "completed"
+      },
+      "role": "sci_ml",
+      "source_sha256": {
+        "train.py": "18e72667e656cce029f4e85512985ca9d7a918664a24f16b14a34d74e6fbc480"
+      },
+      "started_at": 1792169390.9404142,
+      "status": "accepted",
+      "usage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 55808,
+          "inputTokens": 58084,
+          "outputTokens": 370,
+          "reasoningOutputTokens": 184,
+          "totalTokens": 58454
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 449664,
+          "inputTokens": 509784,
+          "outputTokens": 12486,
+          "reasoningOutputTokens": 3194,
+          "totalTokens": 522270
+        }
+      },
+      "worker_returncode": 0
+    }
+  ],
+  "current_attempt": "attempt-02",
+  "deadline_at": 1792171617.3829699,
+  "effort": "ultra",
+  "error_counts": {},
+  "last_attempt": "attempt-02",
+  "launches": 2,
+  "model": "gpt-6-astra",
+  "next_role": "sci_ml",
+  "preflight": {
+    "deadline_probe_seconds": 0.72,
+    "detached_descendant_terminated": true,
+    "hanging_process_terminated": true,
+    "read_only_frozen_file": true,
+    "writable_candidate": true
+  },
+  "project": "/home/h1028/workspace/templates/ai_research_harness/examples/cpu_classification",
+  "reason": "frozen acceptance and every required artifact passed",
+  "review_count": 1,
+  "run_id": "continuous-7c1b977f4959",
+  "runner_unit": "sci-runner-ebd756598389.service",
+  "stagnation": 0,
+  "started_at": 1792169217.3829699,
+  "status": "complete",
+  "updated_at": 1792169866.1421304,
+  "usage_by_turn": {
+    "01a1459c-1c91-72a1-b31d-2f272abceef5:01a1459c-221c-7753-bc95-a1d544ae6550": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 39168,
+      "inputTokens": 69383,
+      "outputTokens": 1467,
+      "reasoningOutputTokens": 516,
+      "totalTokens": 70850
+    },
+    "01a1459e-bacc-7582-845a-54f2f77ac41c:01a1459e-bf68-7cb3-ad0d-6edd7023c8db": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 449664,
+      "inputTokens": 509784,
+      "outputTokens": 12486,
+      "reasoningOutputTokens": 3194,
+      "totalTokens": 522270
+    },
+    "01a145a4-0c0e-7820-b192-67112d3b41fa:01a145a4-10d5-7cc0-8fcb-ed7cbf08c820": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 292224,
+      "inputTokens": 359064,
+      "outputTokens": 4333,
+      "reasoningOutputTokens": 992,
+      "totalTokens": 363397
+    }
+  },
+  "version": 1,
+  "remaining_seconds": 1666.1,
+  "remaining_attempts": 1,
+  "runner_active": false,
+  "usage_total": {
+    "cacheWriteInputTokens": 0,
+    "cachedInputTokens": 781056,
+    "inputTokens": 938231,
+    "outputTokens": 18286,
+    "reasoningOutputTokens": 4702,
+    "totalTokens": 956517
+  },
+  "usage_completeness": "reported"
+}

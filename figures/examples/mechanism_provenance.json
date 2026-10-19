@@ -22,9 +22,9 @@
     },
     {
       "original_path": "/home/h1028/workspace/projects/pfos/mouse/integration/result/07_mechanism/05_figures/cpg_mpc2_1/source.tsv",
-      "source_sha256": "46dc609c081455fb42b4e314b5faf4f41d74fb5ed9667a99f1739621ef5da15f",
+      "source_sha256": "25db3bd4df2dc690ab6d05d1152007bd90d2519a25c5c03b9c11c75ffea9023d",
       "example": "mechanism_cpg.tsv",
-      "example_sha256": "46dc609c081455fb42b4e314b5faf4f41d74fb5ed9667a99f1739621ef5da15f"
+      "example_sha256": "25db3bd4df2dc690ab6d05d1152007bd90d2519a25c5c03b9c11c75ffea9023d"
     },
     {
       "original_path": "/home/h1028/workspace/projects/pfos/mouse/integration/result/07_mechanism/05_figures/pyruvate_reactions/source.tsv",

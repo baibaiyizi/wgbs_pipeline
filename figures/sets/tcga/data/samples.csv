@@ -1,0 +1,24 @@
+sample,Mutation Count,Cancer Type Detailed,Tumor Type,position
+TCGA-AO-A124,135,Breast Invasive Carcinoma (NOS),Other,0
+TCGA-OL-A5RW,146,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,1
+TCGA-E9-A226,61,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,2
+TCGA-AO-A0J6,100,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,3
+TCGA-A2-A0CW,64,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,4
+TCGA-A8-A06R,58,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,5
+TCGA-A8-A07B,64,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,6
+TCGA-A8-A06U,63,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,7
+TCGA-BH-A202,26,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,8
+TCGA-AR-A5QQ,66,Breast Invasive Carcinoma (NOS),Other,9
+TCGA-A8-A08P,66,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,10
+TCGA-AR-A24K,29,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,11
+TCGA-E2-A9RU,64,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,12
+TCGA-B6-A0WX,27,Breast Invasive Carcinoma (NOS),Other,13
+TCGA-B6-A0RT,56,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,14
+TCGA-AC-A3W5,118,Breast Invasive Lobular Carcinoma,Infiltrating Lobular Carcinoma,15
+TCGA-AR-A256,171,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,16
+TCGA-A8-A08G,44,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,17
+TCGA-AO-A1KS,33,Breast Invasive Lobular Carcinoma,Infiltrating Lobular Carcinoma,18
+TCGA-A8-A097,89,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,19
+TCGA-GI-A2C8,105,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,20
+TCGA-A7-A2KD,31,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,21
+TCGA-A2-A0CU,43,Breast Invasive Ductal Carcinoma,Infiltrating Ductal Carcinoma,22

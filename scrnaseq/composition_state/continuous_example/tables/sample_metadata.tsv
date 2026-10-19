@@ -1,0 +1,17 @@
+sample_id	subject_id	condition	sample_batch	unit_type
+101_ctrl	101	ctrl	GSM2560248	individual
+101_stim	101	stim	GSM2560249	individual
+1015_ctrl	1015	ctrl	GSM2560248	individual
+1015_stim	1015	stim	GSM2560249	individual
+1016_ctrl	1016	ctrl	GSM2560248	individual
+1016_stim	1016	stim	GSM2560249	individual
+1039_ctrl	1039	ctrl	GSM2560248	individual
+1039_stim	1039	stim	GSM2560249	individual
+107_ctrl	107	ctrl	GSM2560248	individual
+107_stim	107	stim	GSM2560249	individual
+1244_ctrl	1244	ctrl	GSM2560248	individual
+1244_stim	1244	stim	GSM2560249	individual
+1256_ctrl	1256	ctrl	GSM2560248	individual
+1256_stim	1256	stim	GSM2560249	individual
+1488_ctrl	1488	ctrl	GSM2560248	individual
+1488_stim	1488	stim	GSM2560249	individual

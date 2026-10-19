@@ -57,3 +57,14 @@ def test_qualification_rejects_tool_and_token_budget_overrun() -> None:
     violations = _budget_violations(result)
     assert any("tool action" in violation for violation in violations)
     assert any("token budget" in violation for violation in violations)
+
+
+def test_qualification_rejects_resolved_model_changes_and_reroutes():
+    result = SDKRunResult(thread_id="t", turn_id="v", status="completed", final_response="x", receipts=[])
+    requested = {"model": "parent-model", "reasoning_effort": "ultra"}
+    result.model_configuration = {"requested": requested, "resolved": {**requested, "reasoning_effort": "medium"}, "reroutes": []}
+    assert any("model configuration" in item for item in _budget_violations(result))
+    result.model_configuration = {"requested": requested, "resolved": requested, "reroutes": [{"toModel": "different"}]}
+    assert any("model configuration" in item for item in _budget_violations(result))
+    result.model_configuration["reroutes"] = []
+    assert not _budget_violations(result)

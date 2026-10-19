@@ -1,0 +1,624 @@
+[
+  {
+    "method": "model/resolved",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "requested": {
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra"
+    },
+    "resolved": {
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra"
+    },
+    "reroutes": []
+  },
+  {
+    "method": "turn/started",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93",
+    "item_id": "01a145a2-e994-7651-978e-e4577dfdd054",
+    "item_type": "userMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93",
+    "item_id": "msg_0103dd61223a32f6016ad256c4d5c881918a23ec7003df8a08",
+    "item_type": "agentMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93",
+    "item_id": "exec-f3d350a3-b418-4e75-bb73-c7d434ce14e9",
+    "item_type": "commandExecution",
+    "item_status": "completed",
+    "action": {
+      "command": "/bin/bash -lc 'cat /tmp/sci-routing-live-7nrzk2rf/candidate/agents/sci_core_contract.md /home/h1028/.codex/skills/scientific-writing/SKILL.md'",
+      "cwd": "/tmp/sci-routing-live-7nrzk2rf/candidate/caption",
+      "exit_code": 0
+    }
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93",
+    "usage": {
+      "threadId": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 11264,
+          "inputTokens": 21057,
+          "outputTokens": 108,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 21165
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 11264,
+          "inputTokens": 21057,
+          "outputTokens": 108,
+          "reasoningOutputTokens": 0,
+          "totalTokens": 21165
+        }
+      },
+      "turnId": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+    }
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93",
+    "item_id": "rs_0103dd61223a32f6016ad256d22a2881919d8bbce41e8f3e82",
+    "item_type": "reasoning",
+    "item_status": "completed"
+  },
+  {
+    "method": "item/started",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/agentMessage/delta",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+  },
+  {
+    "method": "item/completed",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93",
+    "item_id": "msg_0103dd61223a32f6016ad256d22a288191897f7a637fc36dfd",
+    "item_type": "agentMessage",
+    "item_status": "completed"
+  },
+  {
+    "method": "thread/tokenUsage/updated",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93",
+    "usage": {
+      "threadId": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+      "tokenUsage": {
+        "last": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 20864,
+          "inputTokens": 25085,
+          "outputTokens": 377,
+          "reasoningOutputTokens": 314,
+          "totalTokens": 25462
+        },
+        "modelContextWindow": 258400,
+        "total": {
+          "cacheWriteInputTokens": 0,
+          "cachedInputTokens": 32128,
+          "inputTokens": 46142,
+          "outputTokens": 485,
+          "reasoningOutputTokens": 314,
+          "totalTokens": 46627
+        }
+      },
+      "turnId": "01a145a2-dee6-7470-a57a-098ec7ce2d93"
+    }
+  },
+  {
+    "method": "turn/completed",
+    "thread_id": "01a145a2-de12-7c13-9603-82a65f9e16e2",
+    "turn_id": "01a145a2-dee6-7470-a57a-098ec7ce2d93",
+    "turn": {
+      "completedAt": 1792169683,
+      "durationMs": 19534,
+      "error": null,
+      "id": "01a145a2-dee6-7470-a57a-098ec7ce2d93",
+      "items": [
+        {
+          "id": "msg_0103dd61223a32f6016ad256d22a288191897f7a637fc36dfd",
+          "memoryCitation": null,
+          "phase": "final_answer",
+          "text": "Each point represents a donor-by-condition pseudobulk sample from eight donors sampled before and after stimulation (16 points total; biological n = 8 donors). Conditions were compared using a paired model, with P values adjusted for multiple testing using the Benjamini–Hochberg procedure.",
+          "type": "agentMessage"
+        }
+      ],
+      "itemsView": "summary",
+      "startedAt": 1792169664,
+      "status": "completed"
+    }
+  }
+]

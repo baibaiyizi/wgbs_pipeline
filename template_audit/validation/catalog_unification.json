@@ -1,0 +1,36 @@
+{
+  "status": "PASS_WITH_STALE_HISTORICAL_PREVIEWS",
+  "catalog_count": 914,
+  "kind_counts": {
+    "analysis": 18,
+    "panel": 44,
+    "figure": 13,
+    "reference": 839
+  },
+  "query_tests": 7,
+  "gallery_tests": 12,
+  "test_commands": [
+    "python3 -m unittest discover -s figures/tests -p test_find_template.py -q",
+    "python3 -m unittest discover -s figures/tests -p test_*catalog*.py -q"
+  ],
+  "public_figure_pairs": 8,
+  "stale_public_figures": 0,
+  "visual_reviews_passed": 8,
+  "visual_binding": "review file SHA256 + PNG SHA256; PDF SHA256 when present",
+  "stale_historical_previews": 24,
+  "valid_current_previews": 8,
+  "historical_receipts_rewritten": false,
+  "source_file_count": 136,
+  "source_files_inventory": "template_audit/template_inventory.tsv",
+  "external_reference_inventory": "template_audit/reference_inventory.tsv",
+  "chinese_queries": [
+    "单细胞命运",
+    "空间通讯",
+    "多组学",
+    "临床统计",
+    "临床",
+    "方法比较",
+    "系统性能",
+    "AI评测"
+  ]
+}

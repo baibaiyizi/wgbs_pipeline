@@ -1,0 +1,96 @@
+{
+  "schema": "public-figure-input-v1",
+  "prepared_utc": "2026-10-16T08:56:48.598144+00:00",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/cantinilab/mowgli_reproducibility/af413dc6f208b28fb8fe1b34298403500b03234f/enrich/enrichment.csv",
+      "repository": "cantinilab/mowgli_reproducibility",
+      "commit": "af413dc6f208b28fb8fe1b34298403500b03234f",
+      "path": "enrich/enrichment.csv",
+      "sha256": "74000f8e9839cc4f0be68e702018ffc600783c36b4603d49c36ff9787e159a8a",
+      "bytes": 4181300,
+      "license": "repository license not declared; public author result table"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cantinilab/mowgli_reproducibility/af413dc6f208b28fb8fe1b34298403500b03234f/enrich/enrichment.py",
+      "repository": "cantinilab/mowgli_reproducibility",
+      "commit": "af413dc6f208b28fb8fe1b34298403500b03234f",
+      "path": "enrich/enrichment.py",
+      "sha256": "1aa9f3a99f7d351d9c410675f2eba8e64f5a74bb6c22d636a62a95d2326098c5",
+      "bytes": 2943,
+      "license": "not declared; inspected, implementation written independently"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cantinilab/mowgli_reproducibility/af413dc6f208b28fb8fe1b34298403500b03234f/visualize/visualize_biology.py",
+      "repository": "cantinilab/mowgli_reproducibility",
+      "commit": "af413dc6f208b28fb8fe1b34298403500b03234f",
+      "path": "visualize/visualize_biology.py",
+      "sha256": "425305062cb80c6b11072a513fb4413224df5ec1ab60575cd6176af098c4c1f1",
+      "bytes": 27342,
+      "license": "not declared; inspected, implementation written independently"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cantinilab/mowgli_reproducibility/af413dc6f208b28fb8fe1b34298403500b03234f/README.md",
+      "repository": "cantinilab/mowgli_reproducibility",
+      "commit": "af413dc6f208b28fb8fe1b34298403500b03234f",
+      "path": "README.md",
+      "sha256": "99fe103962569caf1438b9d8787dc3f21bf9288f277861815484eea9709a159e",
+      "bytes": 4366,
+      "license": "not declared; inspected, implementation written independently"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cantinilab/mowgli_reproducibility/af413dc6f208b28fb8fe1b34298403500b03234f/enrich/top_motifs_mowgli/motifs_2.csv",
+      "repository": "cantinilab/mowgli_reproducibility",
+      "commit": "af413dc6f208b28fb8fe1b34298403500b03234f",
+      "path": "enrich/top_motifs_mowgli/motifs_2.csv",
+      "sha256": "f797482466a48b430d4955e86aefaa6a30d7df053a4114ae903c7b8b0e3aa81c",
+      "bytes": 212673,
+      "license": "repository license not declared; public author result table"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cantinilab/mowgli_reproducibility/af413dc6f208b28fb8fe1b34298403500b03234f/enrich/top_motifs_mowgli/motifs_33.csv",
+      "repository": "cantinilab/mowgli_reproducibility",
+      "commit": "af413dc6f208b28fb8fe1b34298403500b03234f",
+      "path": "enrich/top_motifs_mowgli/motifs_33.csv",
+      "sha256": "702d4fa5dfa40a10eebbbc0ba1539b0df50ddc8d9737c9dd998470b29af70f80",
+      "bytes": 220038,
+      "license": "repository license not declared; public author result table"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cantinilab/mowgli_reproducibility/af413dc6f208b28fb8fe1b34298403500b03234f/enrich/top_motifs_mowgli/motifs_44.csv",
+      "repository": "cantinilab/mowgli_reproducibility",
+      "commit": "af413dc6f208b28fb8fe1b34298403500b03234f",
+      "path": "enrich/top_motifs_mowgli/motifs_44.csv",
+      "sha256": "be0355fdaa9ba14be7ffb3b5cf058f5e61c79b646484de5c43e5028f8f47ff2d",
+      "bytes": 203606,
+      "license": "repository license not declared; public author result table"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cantinilab/mowgli_reproducibility/af413dc6f208b28fb8fe1b34298403500b03234f/enrich/top_motifs_mowgli/motifs_49.csv",
+      "repository": "cantinilab/mowgli_reproducibility",
+      "commit": "af413dc6f208b28fb8fe1b34298403500b03234f",
+      "path": "enrich/top_motifs_mowgli/motifs_49.csv",
+      "sha256": "55d5b70d27d2e99c9298f2d0561ff47cd58fe26b7e845ee4f08e485e186d0171",
+      "bytes": 216523,
+      "license": "repository license not declared; public author result table"
+    }
+  ],
+  "analysis": {
+    "status": "author_result_redraw",
+    "paper": "https://www.nature.com/articles/s41467-023-43019-2",
+    "selection": "author compact_plot factors 2,33,44,49; union of top 3 Azimuth gene sets and top 3 MA motifs per factor, sorted by source adjusted p",
+    "gene_statistic": "g:Profiler p_value from author enrichment.py significance_threshold_method='bonferroni'; top 150 RNA genes per factor",
+    "motif_statistic": "source p.adjust; motif identities restricted to MA prefix as author's plot",
+    "independent_unit": "learned latent factor, not biological replicate",
+    "absence": "gene table contains significant reported entries only; absent cells remain missing, never p=1",
+    "scope": "No RNA/ADT weights or TEA matrices downloaded; enrichment association only, not proof of TF activity or mechanism"
+  },
+  "analysis_code": {
+    "prepare.py": "6958fc873976919eef6b1e4daf96cfc4511e7a06a9f31820f88b354eff2be7a0",
+    "public_data.py": "acf5cdac2bb0d8a5e8339dcc1556851bedaae8026286f97f8133080307661275"
+  },
+  "tables": {
+    "gene_sets.csv": "9a2bf487f0a2b783f7c07592e1c9f4c953bbe5dcfae6707e564c70d49f56b543",
+    "motifs.csv": "8f2b568cf1719a0d3d23d0e700156552b6e3e13ebb07d0f47e4471520a3df695"
+  }
+}

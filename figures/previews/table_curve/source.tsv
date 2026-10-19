@@ -1,0 +1,9 @@
+series	x	y	lower	upper
+Method A	1000	63	60	66
+Method A	2000	69	66	72
+Method A	4000	74	71	77
+Method A	8000	76	73	79
+Method B	1000	65	62	68
+Method B	2000	68	65	71
+Method B	4000	70	67	73
+Method B	8000	71	68	74

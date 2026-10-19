@@ -1,0 +1,29 @@
+{
+  "input_dir": "../examples/kang/data",
+  "control": "ctrl",
+  "case": "stim",
+  "min_cells": 20,
+  "min_gene_total_count": 10,
+  "min_pairs": 3,
+  "alpha": 0.05,
+  "n_cpus": 2,
+  "adjust_batch": false,
+  "figure_library": "../../../../../figures/scripts",
+  "interpretation": "exploratory condition association; capture library is confounded with condition",
+  "source": "Kang18_8vs8 / ExperimentHub EH2259 / GSE96583",
+  "display_genes": [
+    "ISG15",
+    "IFIT1",
+    "IFIT3",
+    "MX1",
+    "OAS1",
+    "STAT1",
+    "CXCL10",
+    "IFI6"
+  ],
+  "display_gene_policy": "fixed interferon-response illustration; not an unbiased discovery subset",
+  "display_pair": {
+    "gene": "ISG15",
+    "cell_type": "CD14+ Monocytes"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "scope": "Shared continuous execution/recovery layer; not scientific-quality or original-paper reproduction evidence",
+  "reviewer": "native fresh-context sci_reviewer /root/review_continuous_engine",
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "major",
+      "issue": "Mechanical pass published CURRENT before required review",
+      "status": "addressed",
+      "verification": "Unreviewed candidate remains checked; CURRENT absent"
+    },
+    {
+      "id": "R2",
+      "severity": "major",
+      "issue": "Missing SDK terminal receipt could be completed from artifacts",
+      "status": "addressed",
+      "verification": "Missing/exception-only receipt blocked; interrupted terminal receipt distinguished"
+    },
+    {
+      "id": "R3",
+      "severity": "major",
+      "issue": "Durable review result was rerun after recovery",
+      "status": "addressed",
+      "verification": "Existing review recovered with candidate hash; no new worker, no duplicate usage or review count"
+    },
+    {
+      "id": "R4",
+      "severity": "minor",
+      "issue": "Crashed systemd environment files remained",
+      "status": "addressed",
+      "verification": "Synthetic-key probe confirms old runner/active environment files removed on recovery"
+    },
+    {
+      "id": "R5",
+      "severity": "major",
+      "issue": "Resume ignored needs_decision or exhausted failed reviews",
+      "status": "addressed",
+      "verification": "Shared stop policy preserves needs_decision/review_failed; no extra candidate or worker"
+    }
+  ],
+  "independent_tests": {
+    "continuous_tests": 31,
+    "passed": 31,
+    "elapsed_seconds": 13.27,
+    "model_calls": 0,
+    "synthetic_fault_injection": true
+  },
+  "real_receipt_checked": "cpu_classification continuous-7c1b977f4959; frozen/source/artifact hashes; authoritative completed SDK worker; separate completed reviewer thread; CURRENT attempt-02",
+  "not_run_by_reviewer": [
+    "new live model calls",
+    "latest biomedical example",
+    "AI memory qualification gate"
+  ],
+  "source_sha256": {
+    "ai_research_harness/src/ai_research_harness/continuous.py": "443cfa49a7c2f910855024f10b0a567b58a8f63889ebcfddbf98ab9ed1d04a6e"
+  },
+  "evidence_boundary": "Historical live runs keep their actual source snapshots; subsequent recovery fixes verified with fault injection and regression tests, not relabeled as new live runs",
+  "supplemental_usage_review": {
+    "status": "PASS",
+    "scope": "Usage completeness label after original independent review",
+    "actual_tests_passed": 4,
+    "deselected": 28,
+    "model_calls": 0,
+    "verification": "Observed counts remain recorded; missing authoritative SDK terminal receipt or usage.total is partial for research and any started review; interrupted terminal and deduplication covered",
+    "continuous_py_sha256": "eb5e12d7427246490db3ae4055febadba7fdf35808967331582ef0a9a87f5746",
+    "original_31_test_review_preserved": true
+  }
+}
